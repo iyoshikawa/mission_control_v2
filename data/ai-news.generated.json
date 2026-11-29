@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-28T18:07:14.270Z",
+    "generatedAt": "2026-11-29T00:16:38.968Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,14 +12,64 @@
   },
   "newsFeed": [
     {
-      "headline": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "timestamp": "2026-11-28T15:00:00.000Z",
+      "headline": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter - Business Insider",
+      "source": "Business Insider",
+      "timestamp": "2026-11-28T21:11:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter &nbsp;&nbsp; Business Insider",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3c4SmFkQ1k4clRWVVpDSjd5M25qdncxVnhlb2xldUxBN2pRLU50TERKTkIyVEo3ck9nZnowOXdvaFZKS0laY1pRd0N3emRuSHg3UVF5T3dMTVZvX0ZIOWtfa2ZSMVRaZWJBb3prR05oTE5ONHRoeDMtUUNVeTlkNlVnNzFYWnMwUTRMTUR3RTFLUjg0eHdpRmVBZ1B5R3FtZmVTRldKc2JZcmJXMjN5Zkw0R2VyYVZXa1ZTS21mQWpjQlJTNnN0dXV2MA?oc=5"
+    },
+    {
+      "headline": "Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch",
+      "source": "TechCrunch",
+      "timestamp": "2026-11-28T20:45:00.000Z",
+      "impact": "LOW",
+      "category": "models",
+      "summary": "Anthropic denies that Claude is ‘trained to sabotage work’ &nbsp;&nbsp; TechCrunch",
+      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5"
+    },
+    {
+      "headline": "Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15% - Tom's Hardware",
+      "source": "Tom's Hardware",
+      "timestamp": "2026-11-28T20:03:04.000Z",
       "impact": "HIGH",
       "category": "ecosystem",
-      "summary": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it &nbsp;&nbsp; Yahoo Finance",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdE9xZl92M2Z6M1VKUmdBUWU4d1dmTHVaeG1TV2ZtWDlWX3M2UVE4ZDdiOEYtbW9GZHVuaHE0OV9Dd3VSckZIWGpmNTZ1R1ROZWJNMG90WGtWLUlBSDlzS1QxeXhISDg1MHFGWmxkaE1LX2pUR1VBUXFDMmZHN2ZhV241YnNsR0R6djhzQWRSUHFNekdqNkk1VDQ5X3VOOUxmX3gxbmFFSQ?oc=5"
+      "summary": "Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15% &nbsp;&nbsp; Tom's Hardware",
+      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWxMbTVZWWt4SDQ2dWFVY0lLMGZUR1dZSDNDY3Q4dlpmZmxPRDl4Z0FuaVlaQjJfVE5pbVRaUnNHNnFJWlQzSkRBSDJaVm5pR0RiT0Y5VXVDSWl2aTh5QW9GT2dRX3JIU3VaYkVxM2tXa0JSanRCTU9Pc2djcEpya21XNllkWExOSW1GTENLUTJZMzhyblVxN2FOVG00OWs1RVFQNWdsNmRxaFlWQkRnR2dPQlpDeDNsZlZCaUlId0NRd1k?oc=5"
+    },
+    {
+      "headline": "Meta’s AI Chips Need A Fleet Table Investors Can Audit - Forbes",
+      "source": "Forbes",
+      "timestamp": "2026-11-28T18:41:36.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Meta’s AI Chips Need A Fleet Table Investors Can Audit &nbsp;&nbsp; Forbes",
+      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5"
+    },
+    {
+      "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
+      "source": "BBC",
+      "timestamp": "2026-11-28T11:35:34.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "OpenAI counter-sues Apple over alleged theft of trade secrets &nbsp;&nbsp; BBC",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5"
+    },
+    {
+      "headline": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
+      "source": "The Decoder",
+      "timestamp": "2026-11-28T11:12:30.000Z",
+      "impact": "HIGH",
+      "category": "models",
+      "summary": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs &nbsp;&nbsp; The Decoder",
+      "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5"
     },
     {
       "headline": "Microsoft releases standalone AI Gateway with spending controls that depend on traffic routing - Superpower Daily",
@@ -52,26 +102,6 @@
       "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRWdBSWlhMEkxMFFieFdQZmFhbno4VG9lSFhVODN0ZjhXYVpNR0pJZk5JUlZudlVndEVVWjZHOUpaYmhpTlNxNGlRZnBJSTRUU2ZNZFJhbXB5d1cyNzZFd0xCY21Mdw?oc=5"
     },
     {
-      "headline": "A Merry Meta Deal: Score 25% Off Meta’s AI Glasses for Black Friday - PCMag",
-      "source": "PCMag",
-      "timestamp": "2026-11-27T19:23:55.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "A Merry Meta Deal: Score 25% Off Meta’s AI Glasses for Black Friday &nbsp;&nbsp; PCMag",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzhCa2doQW9Od25VZEVFVHRXb0VFMUlrbGpDaTVfSFpmTE52UEpkTUV1WTY3djJIbVc4MDdLMko5X2RxVnZCMFl1OE1jYjFRQS11MTItOFRabkRGY29ZalN5VVhreXg3eGp1dEZGYjg4QTFCY3l2Sm5udnVRWm84NVAyOEpONEpzTEg5aFNiSEttak92WEhB?oc=5"
-    },
-    {
-      "headline": "Anthropic Jumps 11% As Tech Stocks Rebound - Forbes",
-      "source": "Forbes",
-      "timestamp": "2026-11-27T18:44:57.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Anthropic Jumps 11% As Tech Stocks Rebound &nbsp;&nbsp; Forbes",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeW4tTWszM09YN2pmTl9ib2RndDFBODJEV0x6d2xOaGZCUW1mc09MR1RjWTZTUHdRNDBPUjJpTGFrQlRiU210bHZMRW9acVBlVnY0Qi1YbmxhMnJqeDlRVEIyNVdoRFppVjhvSXduV1puSjBTa1ZGOVBseVNEY0hQN0tXa181Y2tXV3ExUHNCcGZLdzI2T2owZUx5cTc?oc=5"
-    },
-    {
       "headline": "OpenAI countersues Apple for stealing trade secrets - Reuters",
       "source": "Reuters",
       "timestamp": "2026-11-27T18:28:00.000Z",
@@ -80,101 +110,71 @@
       "summary": "OpenAI countersues Apple for stealing trade secrets &nbsp;&nbsp; Reuters",
       "whyItMatters": "OpenAI item may affect compliance timing, governance, or customer requirements.",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5"
-    },
-    {
-      "headline": "Meet Mister Toad: can Meta’s AI assistant plan my family’s life? - The Times",
-      "source": "The Times",
-      "timestamp": "2026-11-27T16:00:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Meet Mister Toad: can Meta’s AI assistant plan my family’s life? &nbsp;&nbsp; The Times",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWU9aZTNMdkw4dHl3WmlvVUhwRWV2eDhnbkpVVVE0b1E1MXM3ZWx6ZEZrWnJ4Rjh0MVlpZlI0a21IbEFua2xva0JSdElSUkx5QkVFbjNvRnc1MFFXQkhOMnVERmZ3U3NIRTMtRG5seEUyR0xiWUdteElzcWl3c3drRlRkLVVUM2ZoeHE4WA?oc=5"
-    },
-    {
-      "headline": "Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles - Barron's",
-      "source": "Barron's",
-      "timestamp": "2026-11-27T11:00:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Anthropic and OpenAI Race to Embed Engineers as Faith in AI Buildout Wobbles &nbsp;&nbsp; Barron's",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOUjVBQmdpU09pZXdvRmNYTnpTRThRVUxldWJRVDR0dDk5RjVJM0c1WWN1SzU2LXNzakp4aHB5TVlsRjlkdldhWjVlOVRoMW9zZmNXelFKS0IxLVo4OG9JZ0hBcS1SbV95QXpxR0d1Rnh1VWxfNmxOZU85VkhtUGdNMERTdFdhRHhlOFpn?oc=5"
-    },
-    {
-      "headline": "How Is Accelerating Azure Growth Shaping Microsoft (NASDAQ:MSFT) as AI Spending Climbs? - Kalkine Media",
-      "source": "Kalkine Media",
-      "timestamp": "2026-11-27T06:42:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "How Is Accelerating Azure Growth Shaping Microsoft (NASDAQ:MSFT) as AI Spending Climbs? &nbsp;&nbsp; Kalkine Media",
-      "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQ3UzbXRoeU5DNUVyczF2ZzB1aHJPcXFQbGFENkRjWUEtRGtva0xocTBJZE1YN2VSZnBfY3RWWm1qMkF5MzkyNE9YRHAxNjRqWDdicXozQXZmRWxER1J6VTR5Rm5BNU9qNkxCT3VnWUNkaEJNZ3U1RUVXLVdPMEFIZXpCcXZwM3VqaEVrYXlXOEFVaXIyV21LMHYxQ1E4THA2cUZFaTY0YzlISHhDSDV6SXB1YS1hLWphX0hoMTZ0ejNfelpINVdtNQ?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "timestamp": "2026-11-28T15:00:00.000Z",
-        "impact": "HIGH",
-        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdE9xZl92M2Z6M1VKUmdBUWU4d1dmTHVaeG1TV2ZtWDlWX3M2UVE4ZDdiOEYtbW9GZHVuaHE0OV9Dd3VSckZIWGpmNTZ1R1ROZWJNMG90WGtWLUlBSDlzS1QxeXhISDg1MHFGWmxkaE1LX2pUR1VBUXFDMmZHN2ZhV241YnNsR0R6djhzQWRSUHFNekdqNkk1VDQ5X3VOOUxmX3gxbmFFSQ?oc=5",
-        "summary": "Inside Anthropic’s culture clash: Effective Altruists, IPO hopefuls, and an acrimonious breakup with the AI safety movement that helped create it &nbsp;&nbsp; Yahoo Finance"
-      },
-      {
-        "headline": "Microsoft releases standalone AI Gateway with spending controls that depend on traffic routing - Superpower Daily",
-        "source": "Superpower Daily",
-        "timestamp": "2026-11-28T09:06:58.000Z",
-        "impact": "HIGH",
-        "whyItMatters": "Microsoft Azure AI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHBMNVZCVVZ1SVNaeC1ZQWQwemxKQlhpelFWWkFYQVZSa3dfc056OWdoOXhIaGlZLWpoWlpHd3BSMmxqLXRiX3VlRzAxTkc0ckUwVVhXeFZuT1lGSWd3YXVQd1pVak9TLVdaWnRQR0Jrd196bVd6ZlQ5bFRQV2t5TWp2NE1hVFQzSGx5MG4xbktmNEo0UDM5QmxaZGZja3NBSldLRFZaOHBYR0JXa0RoRTRGN2s5aVlMVmFCZTJScU1YZkQ0V0Jv?oc=5",
-        "summary": "Microsoft releases standalone AI Gateway with spending controls that depend on traffic routing &nbsp;&nbsp; Superpower Daily"
-      },
-      {
-        "headline": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst - The Guardian",
-        "source": "The Guardian",
-        "timestamp": "2026-11-28T07:00:00.000Z",
+        "headline": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter - Business Insider",
+        "source": "Business Insider",
+        "timestamp": "2026-11-28T21:11:00.000Z",
         "impact": "LOW",
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5",
-        "summary": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst &nbsp;&nbsp; The Guardian"
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3c4SmFkQ1k4clRWVVpDSjd5M25qdncxVnhlb2xldUxBN2pRLU50TERKTkIyVEo3ck9nZnowOXdvaFZKS0laY1pRd0N3emRuSHg3UVF5T3dMTVZvX0ZIOWtfa2ZSMVRaZWJBb3prR05oTE5ONHRoeDMtUUNVeTlkNlVnNzFYWnMwUTRMTUR3RTFLUjg0eHdpRmVBZ1B5R3FtZmVTRldKc2JZcmJXMjN5Zkw0R2VyYVZXa1ZTS21mQWpjQlJTNnN0dXV2MA?oc=5",
+        "summary": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter &nbsp;&nbsp; Business Insider"
       },
       {
-        "headline": "Azure AI Gateway Reaches General Availability as a Standalone Service - infoq.com",
-        "source": "infoq.com",
-        "timestamp": "2026-11-28T06:48:31.000Z",
+        "headline": "Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch",
+        "source": "TechCrunch",
+        "timestamp": "2026-11-28T20:45:00.000Z",
         "impact": "LOW",
-        "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRWdBSWlhMEkxMFFieFdQZmFhbno4VG9lSFhVODN0ZjhXYVpNR0pJZk5JUlZudlVndEVVWjZHOUpaYmhpTlNxNGlRZnBJSTRUU2ZNZFJhbXB5d1cyNzZFd0xCY21Mdw?oc=5",
-        "summary": "Azure AI Gateway Reaches General Availability as a Standalone Service &nbsp;&nbsp; infoq.com"
+        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
+        "summary": "Anthropic denies that Claude is ‘trained to sabotage work’ &nbsp;&nbsp; TechCrunch"
       },
       {
-        "headline": "A Merry Meta Deal: Score 25% Off Meta’s AI Glasses for Black Friday - PCMag",
-        "source": "PCMag",
-        "timestamp": "2026-11-27T19:23:55.000Z",
+        "headline": "Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15% - Tom's Hardware",
+        "source": "Tom's Hardware",
+        "timestamp": "2026-11-28T20:03:04.000Z",
+        "impact": "HIGH",
+        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcWxMbTVZWWt4SDQ2dWFVY0lLMGZUR1dZSDNDY3Q4dlpmZmxPRDl4Z0FuaVlaQjJfVE5pbVRaUnNHNnFJWlQzSkRBSDJaVm5pR0RiT0Y5VXVDSWl2aTh5QW9GT2dRX3JIU3VaYkVxM2tXa0JSanRCTU9Pc2djcEpya21XNllkWExOSW1GTENLUTJZMzhyblVxN2FOVG00OWs1RVFQNWdsNmRxaFlWQkRnR2dPQlpDeDNsZlZCaUlId0NRd1k?oc=5",
+        "summary": "Ray-Ban Meta AI glasses drop 25% — Black Friday cuts Quest 3S by 15% &nbsp;&nbsp; Tom's Hardware"
+      },
+      {
+        "headline": "Meta’s AI Chips Need A Fleet Table Investors Can Audit - Forbes",
+        "source": "Forbes",
+        "timestamp": "2026-11-28T18:41:36.000Z",
         "impact": "LOW",
         "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzhCa2doQW9Od25VZEVFVHRXb0VFMUlrbGpDaTVfSFpmTE52UEpkTUV1WTY3djJIbVc4MDdLMko5X2RxVnZCMFl1OE1jYjFRQS11MTItOFRabkRGY29ZalN5VVhreXg3eGp1dEZGYjg4QTFCY3l2Sm5udnVRWm84NVAyOEpONEpzTEg5aFNiSEttak92WEhB?oc=5",
-        "summary": "A Merry Meta Deal: Score 25% Off Meta’s AI Glasses for Black Friday &nbsp;&nbsp; PCMag"
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5",
+        "summary": "Meta’s AI Chips Need A Fleet Table Investors Can Audit &nbsp;&nbsp; Forbes"
       },
       {
-        "headline": "Anthropic Jumps 11% As Tech Stocks Rebound - Forbes",
-        "source": "Forbes",
-        "timestamp": "2026-11-27T18:44:57.000Z",
+        "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
+        "source": "BBC",
+        "timestamp": "2026-11-28T11:35:34.000Z",
         "impact": "LOW",
-        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeW4tTWszM09YN2pmTl9ib2RndDFBODJEV0x6d2xOaGZCUW1mc09MR1RjWTZTUHdRNDBPUjJpTGFrQlRiU210bHZMRW9acVBlVnY0Qi1YbmxhMnJqeDlRVEIyNVdoRFppVjhvSXduV1puSjBTa1ZGOVBseVNEY0hQN0tXa181Y2tXV3ExUHNCcGZLdzI2T2owZUx5cTc?oc=5",
-        "summary": "Anthropic Jumps 11% As Tech Stocks Rebound &nbsp;&nbsp; Forbes"
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
+        "summary": "OpenAI counter-sues Apple over alleged theft of trade secrets &nbsp;&nbsp; BBC"
+      },
+      {
+        "headline": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
+        "source": "The Decoder",
+        "timestamp": "2026-11-28T11:12:30.000Z",
+        "impact": "HIGH",
+        "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5",
+        "summary": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs &nbsp;&nbsp; The Decoder"
       }
     ],
     "whyItMatters": [
       {
         "topic": "Anthropic",
-        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
-        "urgency": "WATCH",
-        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
+        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
+        "urgency": "LOW",
+        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
       },
       {
         "topic": "OpenAI",
@@ -184,9 +184,9 @@
       },
       {
         "topic": "Google DeepMind",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "Microsoft Azure AI",
@@ -196,9 +196,9 @@
       },
       {
         "topic": "Meta AI",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       }
     ],
     "watchlist": [
