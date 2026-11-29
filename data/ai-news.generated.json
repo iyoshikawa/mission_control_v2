@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-11-29T08:26:37.701Z",
+    "generatedAt": "2026-11-29T17:30:44.638Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -11,6 +11,46 @@
     ]
   },
   "newsFeed": [
+    {
+      "headline": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
+      "source": "Wccftech",
+      "timestamp": "2026-11-29T15:59:33.000Z",
+      "impact": "HIGH",
+      "category": "models",
+      "summary": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy &nbsp;&nbsp; Wccftech",
+      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5"
+    },
+    {
+      "headline": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains - Digg",
+      "source": "Digg",
+      "timestamp": "2026-11-29T12:52:35.000Z",
+      "impact": "LOW",
+      "category": "models",
+      "summary": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains &nbsp;&nbsp; Digg",
+      "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yWG5WTDF4U2xrZ2RqZlEzRWNZM01ia09DbWhPa3ptT0U1TTY5dUFxemJTMFFTLVdXbFJNTlFWWG52UQ?oc=5"
+    },
+    {
+      "headline": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding - Business Insider",
+      "source": "Business Insider",
+      "timestamp": "2026-11-29T10:00:00.000Z",
+      "impact": "WATCH",
+      "category": "ecosystem",
+      "summary": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding &nbsp;&nbsp; Business Insider",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5"
+    },
+    {
+      "headline": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise - XDA",
+      "source": "XDA",
+      "timestamp": "2026-11-29T07:35:23.000Z",
+      "impact": "LOW",
+      "category": "models",
+      "summary": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise &nbsp;&nbsp; XDA",
+      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5"
+    },
     {
       "headline": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
       "source": "Financial Times",
@@ -52,16 +92,6 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5"
     },
     {
-      "headline": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls - Fortune",
-      "source": "Fortune",
-      "timestamp": "2026-11-28T15:00:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls &nbsp;&nbsp; Fortune",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXhBYnBEVUY4cXdmOWtsSXlUbktvN1dkYUJkU1dRc2Mya0JFakRzMDZMVnpyTHJ2amxfdHF4S0w3VUFwdFl4YjRFaXhXZ3h2WXFOODdLTFRZUEREOEVfXy1BT2ZMTXpEXzhsb19hakpSbG9Oc1VQejY0Rlg3ckZHS29zNWxhQThiZ0Fjem1xRGdldw?oc=5"
-    },
-    {
       "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
       "source": "BBC",
       "timestamp": "2026-11-28T11:35:34.000Z",
@@ -72,48 +102,54 @@
       "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5"
     },
     {
-      "headline": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs - The Decoder",
-      "source": "The Decoder",
-      "timestamp": "2026-11-28T11:12:30.000Z",
+      "headline": "Microsoft releases standalone AI Gateway with spending controls that depend on traffic routing - Superpower Daily",
+      "source": "Superpower Daily",
+      "timestamp": "2026-11-28T09:06:58.000Z",
       "impact": "HIGH",
       "category": "models",
-      "summary": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs &nbsp;&nbsp; The Decoder",
-      "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOa0p4QWdjN1VOcUJBaUZCQjRlRU1DWlJUVi1VWHZ0SmRwdWRTVGYyVm4xNTNzaXpsMXlocGhNbEJpNmE3Y0Uya05wLTF6c1dkczlzcENRNnIxZGNfcVNkZXFycDdBaUZTSnFKVmVVTUF1Nm83d19SUFpXazFsTUVMeGVHSldBSUtMcUlsVDZUd2poQUJ2TU01R0pLRGNyN3dvWVp2T2Y3bHowUmoydlBQMmp1NWk4V2MtS0hpaHVxNE9BbTZka1l6anNQWXY1ai1B?oc=5"
-    },
-    {
-      "headline": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst - The Guardian",
-      "source": "The Guardian",
-      "timestamp": "2026-11-28T07:00:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Grand Theft Anthropic: how GTA can inspire a fightback against AI | Alexander Hurst &nbsp;&nbsp; The Guardian",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRXpqUk5GVF9OdDBLMHdCMjNEeGpCRmItZEtDUzV2c21SeEluQURfUTFtaF9SUm1sNFlGM1NOeTU3ODJIcFBjdUVwXy1RY3YtRFdoOWdvYnVIMmNGdUlFaFc4dkxad3YxRWhOenhFVVdZMzMwemJrU2daQzhXeW5wcWI2UFRxa0tzT2dtMjcyT09LWklmNllvZEpRb2xEZzA0SlE?oc=5"
-    },
-    {
-      "headline": "Azure AI Gateway Reaches General Availability as a Standalone Service - infoq.com",
-      "source": "infoq.com",
-      "timestamp": "2026-11-28T06:48:31.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Azure AI Gateway Reaches General Availability as a Standalone Service &nbsp;&nbsp; infoq.com",
-      "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpRWdBSWlhMEkxMFFieFdQZmFhbno4VG9lSFhVODN0ZjhXYVpNR0pJZk5JUlZudlVndEVVWjZHOUpaYmhpTlNxNGlRZnBJSTRUU2ZNZFJhbXB5d1cyNzZFd0xCY21Mdw?oc=5"
-    },
-    {
-      "headline": "OpenAI countersues Apple in ongoing trade secrets fight - CNN",
-      "source": "CNN",
-      "timestamp": "2026-11-27T19:58:31.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "OpenAI countersues Apple in ongoing trade secrets fight &nbsp;&nbsp; CNN",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5XTW11Wi1QV2lsNzVvRlYyVklERHdsUkxKLXdRbjRjbDk2eC1UYmM1LXNZN2FPdEdhRC1lci1SYU56M3ZSOWMxM3p6OXB0c2h0dTFVVjBHSWNVSEZJSnNuSnBJMU5HZGd6STY3Sg?oc=5"
+      "summary": "Microsoft releases standalone AI Gateway with spending controls that depend on traffic routing &nbsp;&nbsp; Superpower Daily",
+      "whyItMatters": "Microsoft Azure AI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNWHBMNVZCVVZ1SVNaeC1ZQWQwemxKQlhpelFWWkFYQVZSa3dfc056OWdoOXhIaGlZLWpoWlpHd3BSMmxqLXRiX3VlRzAxTkc0ckUwVVhXeFZuT1lGSWd3YXVQd1pVak9TLVdaWnRQR0Jrd196bVd6ZlQ5bFRQV2t5TWp2NE1hVFQzSGx5MG4xbktmNEo0UDM5QmxaZGZja3NBSldLRFZaOHBYR0JXa0RoRTRGN2s5aVlMVmFCZTJScU1YZkQ0V0Jv?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
+      {
+        "headline": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy - Wccftech",
+        "source": "Wccftech",
+        "timestamp": "2026-11-29T15:59:33.000Z",
+        "impact": "HIGH",
+        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRGZuak9jZjhRcEtTdlplaWpDMm9YSlk1V1huSlh4UndMRjd6YzF0Y3ZZYXltaGJMbk1ZZEFXdkFhSmNNaE8teHlPaU1sUjlCOEEwVzRhWDJneVJJV05pX0FXV2JUc3VMZUgwNUlXOVRacHF3R04ydUM3R1JDTWNwNkY0ZU1QN1MzYlpIWGtPR2hYRzRUOHhqNU5jaG9jY2s0NVQ2a1hpbjBPZXBDRFBkRUVUcXhoeUJtZmQ0Sl83VE95Qk5McF9ScTl0X0NvdW43Y3hYd00ydXVodGlM0gHiAUFVX3lxTFBTYWREZGo4cHNIcEZyVDlpbnZOOGxVT2l4OENLNjFQdHFsTVVFbGpwenBpSHQ0WjlUeXQxeGhnNGdtT3h6YTBrS01wNUtuX25STUVyT3JkcUdfSHFDN0pDTHlsNU42UkhwbjhITlhwcThXZXdFOXBYcHNCTWFJUDJqY3JLa09SS2NGZ3JBVC1CNmhpR1licTZEd1N5VGNUMWlZczhqcjdaaUd1ZjZPRHhieUZjSkdSdzkwelBPenExVHJseVFmRTBaTTNiVUYzMk5UQnBsdGdfWVNjcHYwU1pWbUE?oc=5",
+        "summary": "Claude Code Takes Up To 62% More Steps When Told Its Code Will Train Another AI Model, Fueling Research “Sabotage” Controversy &nbsp;&nbsp; Wccftech"
+      },
+      {
+        "headline": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains - Digg",
+        "source": "Digg",
+        "timestamp": "2026-11-29T12:52:35.000Z",
+        "impact": "LOW",
+        "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0yWG5WTDF4U2xrZ2RqZlEzRWNZM01ia09DbWhPa3ptT0U1TTY5dUFxemJTMFFTLVdXbFJNTlFWWG52UQ?oc=5",
+        "summary": "DeepMind's Kavukcuoglu links recursive self-improvement to Gemini gains &nbsp;&nbsp; Digg"
+      },
+      {
+        "headline": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding - Business Insider",
+        "source": "Business Insider",
+        "timestamp": "2026-11-29T10:00:00.000Z",
+        "impact": "WATCH",
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdFBldmtnb21TTF9OWUgzUnZGZHRuTFdiR1FOQkV5VGlLZ3BzS0lVcTIxT1c2cGFlMV9Na0xxakZ0cXI0QzhXZHhha1JLZVA5Wm1iWnZYSzNOYkJnUkdYcjY0ZjhmVndxWnFRcnZveGNOUG5tS2RBTjRubFRmUjZkNDFUa0J3V0g2M2RCMDVn?oc=5",
+        "summary": "4 OpenAI engineers and a product leader reveal how to get hired in the new era of AI coding &nbsp;&nbsp; Business Insider"
+      },
+      {
+        "headline": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise - XDA",
+        "source": "XDA",
+        "timestamp": "2026-11-29T07:35:23.000Z",
+        "impact": "LOW",
+        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZlRQMWtKLUFlSEVuR1pBc1huYzllLWxOVGJqS0NIZWVVMWhxc3ZKaXlXb1U0Mmlla2FBVVVHUWdOaEwwU1l1UzQ2ZWZfQkZhVkowWWN1eDVVR3ZDQWY5MEJxUWxpSDRVQ1J2cVZXX1d4QkJENWZ2UFFqdUd1LUVNVU5WRGdva29SMlhEV0xVTy0?oc=5",
+        "summary": "Anthropic says Claude is not sabotaging your AI-related project, but its users believe otherwise &nbsp;&nbsp; XDA"
+      },
       {
         "headline": "Google DeepMind chief says recent leap in AI capabilities is from self-improvement - Financial Times",
         "source": "Financial Times",
@@ -131,50 +167,14 @@
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
         "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPN3c4SmFkQ1k4clRWVVpDSjd5M25qdncxVnhlb2xldUxBN2pRLU50TERKTkIyVEo3ck9nZnowOXdvaFZKS0laY1pRd0N3emRuSHg3UVF5T3dMTVZvX0ZIOWtfa2ZSMVRaZWJBb3prR05oTE5ONHRoeDMtUUNVeTlkNlVnNzFYWnMwUTRMTUR3RTFLUjg0eHdpRmVBZ1B5R3FtZmVTRldKc2JZcmJXMjN5Zkw0R2VyYVZXa1ZTS21mQWpjQlJTNnN0dXV2MA?oc=5",
         "summary": "The 5 wildest AI predictions from Leopold Aschenbrenner’s leaked investor letter &nbsp;&nbsp; Business Insider"
-      },
-      {
-        "headline": "Anthropic denies that Claude is ‘trained to sabotage work’ - TechCrunch",
-        "source": "TechCrunch",
-        "timestamp": "2026-11-28T20:45:00.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcV9zcFNSVVJsY0hadEd4cVJnSWljOGgyZHNQNXV0WUZJWmEwUlptRWlrVzBvNVdFVjM4QmRqNURXMU15SF9FNG9sV0ZkWEktQlZJWHBINUZpZkN2Nk9fa3daSG5KTzdodmNrbDd0eXFkTWdSd3NyNEE2QWlXc1JXaEtuNnlURnYtcXdMazhJbU9tOUlmWkE?oc=5",
-        "summary": "Anthropic denies that Claude is ‘trained to sabotage work’ &nbsp;&nbsp; TechCrunch"
-      },
-      {
-        "headline": "Meta’s AI Chips Need A Fleet Table Investors Can Audit - Forbes",
-        "source": "Forbes",
-        "timestamp": "2026-11-28T18:41:36.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVWEzMFVUbVU5WUl3dWNRanZOZDIxNkRaSUxjSmJHV29wS0d0SS1ZR0tNWVRFM2xiUnBnN1otVkNyNGUyY3J6THNCYnl5bWttdUttTUJySnZ5VUtUNnFCOUR3ekJ2X3NsLWRUcURkcWs4OEozei1LOHVHbk0tQTBhTGhRMk9aVXd6b0JmUHppOEQtTzNjc19XR0o1X3dkRU82SUxqOGdfc2EwbWlPY2VnUA?oc=5",
-        "summary": "Meta’s AI Chips Need A Fleet Table Investors Can Audit &nbsp;&nbsp; Forbes"
-      },
-      {
-        "headline": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls - Fortune",
-        "source": "Fortune",
-        "timestamp": "2026-11-28T15:00:00.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWXhBYnBEVUY4cXdmOWtsSXlUbktvN1dkYUJkU1dRc2Mya0JFakRzMDZMVnpyTHJ2amxfdHF4S0w3VUFwdFl4YjRFaXhXZ3h2WXFOODdLTFRZUEREOEVfXy1BT2ZMTXpEXzhsb19hakpSbG9Oc1VQejY0Rlg3ckZHS29zNWxhQThiZ0Fjem1xRGdldw?oc=5",
-        "summary": "Inside Anthropic's culture clash: True believers, Effective Altruists, and IPO hopefuls &nbsp;&nbsp; Fortune"
-      },
-      {
-        "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets - BBC",
-        "source": "BBC",
-        "timestamp": "2026-11-28T11:35:34.000Z",
-        "impact": "LOW",
-        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMTRnUnFSMXZRRkxSclFrOHFnU3dtN3JETUpjbnBYNGF1WU1tMDhqdFQzemRIQUxKTmxlZjdkOXpGNHFIV3hmX211M2tpQnY5NXBnUVlxSWxIR0k?oc=5",
-        "summary": "OpenAI counter-sues Apple over alleged theft of trade secrets &nbsp;&nbsp; BBC"
       }
     ],
     "whyItMatters": [
       {
         "topic": "Anthropic",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "OpenAI",
@@ -184,15 +184,15 @@
       },
       {
         "topic": "Google DeepMind",
-        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
-        "urgency": "WATCH",
-        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
-      },
-      {
-        "topic": "Microsoft Azure AI",
         "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
         "urgency": "LOW",
         "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+      },
+      {
+        "topic": "Microsoft Azure AI",
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "Meta AI",
