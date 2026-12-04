@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T16:43:49.255Z",
+    "generatedAt": "2026-12-04T23:41:01.301Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,29 +12,49 @@
   },
   "newsFeed": [
     {
-      "headline": "King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI - Boston Herald",
-      "source": "Boston Herald",
-      "timestamp": "2026-12-04T16:04:47.000Z",
+      "headline": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear - Car and Driver",
+      "source": "Car and Driver",
+      "timestamp": "2026-12-04T20:20:42.000Z",
       "impact": "LOW",
       "category": "ecosystem",
-      "summary": "King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI &nbsp;&nbsp; Boston Herald",
-      "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xZ3dkcDMtcl9ESGlaSzhacWlQNjk2NFJucnQtdTgyT1lPRWJvd0hrakQwWVpZUTMzN1gzeHlpZTAwaEZvQkhBdmVxVUE1ZFpLcmNmN29VeTBySlljT2xrTGNGQ24zYkJCcGliZ21PMTVPZTN4ek9FWDY4Nzg?oc=5"
+      "summary": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear &nbsp;&nbsp; Car and Driver",
+      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5"
     },
     {
-      "headline": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "timestamp": "2026-12-04T15:51:24.000Z",
+      "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company - CNBC",
+      "source": "CNBC",
+      "timestamp": "2026-12-04T20:04:27.000Z",
       "impact": "LOW",
-      "category": "market",
-      "summary": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears &nbsp;&nbsp; Yahoo Finance",
-      "whyItMatters": "OpenAI item may shift vendor pricing, buyer expectations, or stack selection.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTRFU1hUc0NYWDM4dEtiT3psY3JpbG14b1VTRHZtb3RNNWFZdWo4bEYySU94eFVqdUtOa2NWTUNqVmg1Si14elN4Z1Q3Ti1lZF9HSDhHR254QTNSakNfdDUweC0wWGFhUF8xOUpXdmVjTjNraFVyV0FXRmZRak5jYmd5Q1FIXzgwSnpCZ2xZUzlWaGd5WXc?oc=5"
+      "category": "ecosystem",
+      "summary": "OpenAI tells employees it must ‘lean into the pressures’ of being public company &nbsp;&nbsp; CNBC",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5"
+    },
+    {
+      "headline": "Measuring model capabilities for pacing the frontier - Anthropic",
+      "source": "Anthropic",
+      "timestamp": "2026-12-04T19:45:35.000Z",
+      "impact": "HIGH",
+      "category": "models",
+      "summary": "Measuring model capabilities for pacing the frontier &nbsp;&nbsp; Anthropic Anthropic cofounder says most of this year's Claude models were trained with a lot less compute &nbsp;&nbsp; Business Insider Anthropic is pausing the release of advanced AI models to improve safety &nbsp;&nbsp; CNN",
+      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5"
+    },
+    {
+      "headline": "OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist",
+      "source": "New Scientist",
+      "timestamp": "2026-12-04T19:29:52.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "OpenAI solved a huge problem in computer science and didn’t even notice &nbsp;&nbsp; New Scientist",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5"
     },
     {
       "headline": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership - HPCwire",
       "source": "HPCwire",
-      "timestamp": "2026-12-04T15:44:24.000Z",
+      "timestamp": "2026-12-04T15:43:47.000Z",
       "impact": "HIGH",
       "category": "ecosystem",
       "summary": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership &nbsp;&nbsp; HPCwire",
@@ -42,44 +62,34 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmI4M1R6b2E0WlpwVXM5U3ZvM1h5N3RjSHJaQ1ZtWHJkOGVQVW85VnhnOFpkLVU5TTNZNjlTSEhMY2lQRHRGUDgxck1EVXRBT2duMmhkSHV6c0FzX2dTVWpMYk5SZEZoUEFOTWJFZlg2STZQTGJKNFNwaGlEY3hpZE10NzNHdEYzMVJQZlVRN1lBWjlnSzJmTkxvQzJDNFBMYjhYaV9sWTFWR1pEaXhvemZaMWpzbzRNVXFGRkhtaw?oc=5"
     },
     {
-      "headline": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High - Forbes",
-      "source": "Forbes",
-      "timestamp": "2026-12-04T15:34:39.000Z",
+      "headline": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets - Gizmodo",
+      "source": "Gizmodo",
+      "timestamp": "2026-12-04T14:55:28.000Z",
       "impact": "LOW",
       "category": "ecosystem",
-      "summary": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High &nbsp;&nbsp; Forbes",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHdQTzNoX2ZuVWtBdDFBQWRzWFpza2hZaW9odDNWdXdDWGhKYlkyc2c5Z0hoY2RXU1pfWktzYy12ZGN2X21Qd2lVMEhIZzdXMS1CTG5XbG40NEN3YmZSZ0hqX0RoUjhDRWwySUhQU1hNa0VIQlVNa00xQzVTcXFaWlVmaUs4RWZ5NDhQZkZ3X09QU2VxZ21VV0J6WS1ULXZGSVg1bHRoc2JDMXBjODZiT2pnVkkxVVBQWW9BTDlyNnlnVFZGWF8zeA?oc=5"
-    },
-    {
-      "headline": "TeraWulf Plans $5B Bond Sale to Fund Anthropic Data Center in Kentucky - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "timestamp": "2026-12-04T15:17:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "TeraWulf Plans $5B Bond Sale to Fund Anthropic Data Center in Kentucky &nbsp;&nbsp; Yahoo Finance",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjlKWVZFdWxTR3hrMUVNN0IxLTRrTkgxRzBCVUhsX0pBZDRVbWZhaDFvWmdCT3RMZ1F4OHlXc0RrRE1vaEpENkI1bEhaTXVTQzA0T3hMSk1qYlZPcW5LV1dObHNERW4wV3dKX3dDTlFUMWJ3SVR4cUZDVEdjdjAyM0ZVa2F4SWlvcVFpY3hWQWlVT2Y4dGc?oc=5"
-    },
-    {
-      "headline": "Meta AI Glasses Gen 3 review: Worth the clout? - Wareable",
-      "source": "Wareable",
-      "timestamp": "2026-12-04T13:41:19.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Meta AI Glasses Gen 3 review: Worth the clout? &nbsp;&nbsp; Wareable",
+      "summary": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets &nbsp;&nbsp; Gizmodo",
       "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTnlzS1hoUnNfTFV3VW5xTWcwaUtjWWFtNkZQOFpOeFdZYnFBeHNlSXp6a2ppY1FpYzNfZUl1djRYQmdRcHpXdm9zaUxBUDRLUFBzdVc1NzNYY3M0X2ZV?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbHVYb000NF9kQTZwcjRFeGdoWXR6NEtDRGdZemp4V3cyNjVYV1lfTkd6c2JmUmZ4QmpxOTJuZEtMbVpva3dqdnNKTjBoZGlCNHRRaHFVOTd4R2NiVU0tNnNDSXQ4OGVZMUxsWVB3N09PMjhyRThF?oc=5"
     },
     {
-      "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness - CNBC",
-      "source": "CNBC",
-      "timestamp": "2026-12-04T09:13:38.000Z",
+      "headline": "Is Anyone at Anthropic Listening? - IEEE Spectrum",
+      "source": "IEEE Spectrum",
+      "timestamp": "2026-12-04T14:00:40.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Is Anyone at Anthropic Listening? &nbsp;&nbsp; IEEE Spectrum",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBobFkxVEdEWF9WWW56eXNzRTZXSzRlUVc2cVVjR0tKZXY4c1o1U0ZyWUZCRTZOLWNUbGlhTUkwN01ESUZVWmVPdV8wYlRiVXh5WUx1dkdjc0ZSUGRW?oc=5"
+    },
+    {
+      "headline": "Fears over OpenAI missing revenue targets prompt tech sell-off - The Guardian",
+      "source": "The Guardian",
+      "timestamp": "2026-12-04T09:02:00.000Z",
       "impact": "LOW",
       "category": "market",
-      "summary": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness &nbsp;&nbsp; CNBC",
+      "summary": "Fears over OpenAI missing revenue targets prompt tech sell-off &nbsp;&nbsp; The Guardian",
       "whyItMatters": "OpenAI item may shift vendor pricing, buyer expectations, or stack selection.",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQWtwQnVkMDYwdFo5a3VPN3ZkR25rMUxyMTFYOUR5Vk9IMVNwaUF0RGlnWHc2MEgyc2VpVnlpUTJFaWxCeldSVFFid3pxbzZFamJ2TnIzbFBhVW8wVVNQdjN0X0FUTXNNd3FLVTFuZ1pzZUx5QVdodHlhNlRObkVPekl5MldyY2VkeTJOUzlPX0VEb2RkdHVscElrSQ?oc=5"
     },
     {
       "headline": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
@@ -88,93 +98,83 @@
       "impact": "LOW",
       "category": "market",
       "summary": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue &nbsp;&nbsp; WSJ",
-      "whyItMatters": "OpenAI item may shift vendor pricing, buyer expectations, or stack selection.",
+      "whyItMatters": "Anthropic item may shift vendor pricing, buyer expectations, or stack selection.",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5"
     },
     {
-      "headline": "Containing AI agents with honeytokens - Anthropic",
-      "source": "Anthropic",
-      "timestamp": "2026-12-03T16:09:11.000Z",
-      "impact": "LOW",
-      "category": "models",
-      "summary": "Containing AI agents with honeytokens &nbsp;&nbsp; Anthropic",
-      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LMGRTd0hTMFhiVGZ6bXZQaV9qdlhwTTF6WnNZbndLRWlpY3VZMkZ5MGVNM0JnbDBhVlFkZU1hUDZUZmJYRmNWemtiS0JldnFuWWhaM0E0U0NfQQ?oc=5"
-    },
-    {
-      "headline": "Meet Muse Charm, the First Device Made for Your Muse - www.meta.com",
-      "source": "www.meta.com",
-      "timestamp": "2026-12-03T14:23:04.000Z",
+      "headline": "Meta considers smartphone and 'constellation' of other AI devices - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "timestamp": "2026-12-03T18:57:35.000Z",
       "impact": "LOW",
       "category": "ecosystem",
-      "summary": "Meet Muse Charm, the First Device Made for Your Muse &nbsp;&nbsp; www.meta.com",
+      "summary": "Meta considers smartphone and 'constellation' of other AI devices &nbsp;&nbsp; Yahoo Finance",
       "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOQmViTzFSNWxpZUhodDB0OHNBbDFOX09QNE1fZ2RDb1l5S05mMk1ta256WnFYanAzWmR0YWUwek0xTmg3SHctenFzbERIWmU4ZFpSRUhJYzNUS05mNkhsUnhyQS0zQk9hRUtISmRoMmZRYkhwYzdXVkRyanBQTWdoTGl0VUc?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa1ctSUhBLWJXWlN3STd3RWNPSGd0a1F1bkg5aEpFVGJaVTE5UzR2M2licmNsdTFMMGRmU0dqY1VfSVNDaFpETmpKVVZCWEh6SThyZ2IxeFlNaFZ1UmpESEh5cDMyRHBXSFMwZFBaYlFzUDBGSlpXbzZWSmJqQlRfY01aZ3p0azRSSUVmNnlEZF9MaGZEWlFLVzBEbkd5djdqX1Z0TFoxRzlWUFktdy1nNGtqdEpVLThuaWZVT3pkemI?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI - Boston Herald",
-        "source": "Boston Herald",
-        "timestamp": "2026-12-04T16:04:47.000Z",
+        "headline": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear - Car and Driver",
+        "source": "Car and Driver",
+        "timestamp": "2026-12-04T20:20:42.000Z",
         "impact": "LOW",
-        "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xZ3dkcDMtcl9ESGlaSzhacWlQNjk2NFJucnQtdTgyT1lPRWJvd0hrakQwWVpZUTMzN1gzeHlpZTAwaEZvQkhBdmVxVUE1ZFpLcmNmN29VeTBySlljT2xrTGNGQ24zYkJCcGliZ21PMTVPZTN4ek9FWDY4Nzg?oc=5",
-        "summary": "King Charles III and tech leaders unveil principles to head off ‘existential risks’ of AI &nbsp;&nbsp; Boston Herald"
+        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5",
+        "summary": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear &nbsp;&nbsp; Car and Driver"
       },
       {
-        "headline": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "timestamp": "2026-12-04T15:51:24.000Z",
+        "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company - CNBC",
+        "source": "CNBC",
+        "timestamp": "2026-12-04T20:04:27.000Z",
         "impact": "LOW",
-        "whyItMatters": "OpenAI item may shift vendor pricing, buyer expectations, or stack selection.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNLTRFU1hUc0NYWDM4dEtiT3psY3JpbG14b1VTRHZtb3RNNWFZdWo4bEYySU94eFVqdUtOa2NWTUNqVmg1Si14elN4Z1Q3Ti1lZF9HSDhHR254QTNSakNfdDUweC0wWGFhUF8xOUpXdmVjTjNraFVyV0FXRmZRak5jYmd5Q1FIXzgwSnpCZ2xZUzlWaGd5WXc?oc=5",
-        "summary": "AMD Sinks 9% as OpenAI Revenue Slowdown Report Revives AI Spending Fears &nbsp;&nbsp; Yahoo Finance"
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5",
+        "summary": "OpenAI tells employees it must ‘lean into the pressures’ of being public company &nbsp;&nbsp; CNBC"
+      },
+      {
+        "headline": "Measuring model capabilities for pacing the frontier - Anthropic",
+        "source": "Anthropic",
+        "timestamp": "2026-12-04T19:45:35.000Z",
+        "impact": "HIGH",
+        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51NGdSVEIydkYzcms4SFBuNmFEQ0lLZGc2R3dPUlB2WXZDenFTeVdJQjlNR2owSzVUTUt4OWRBWkw0eUpjd0xSdzZrQmd3NUxfRDZfVU5MYUFoTGY3VU1VLW9kZ1RXRlFMVGQ1SThxampIZi0xc3dJOEpPOWRaZw?oc=5",
+        "summary": "Measuring model capabilities for pacing the frontier &nbsp;&nbsp; Anthropic Anthropic cofounder says most of this year's Claude models were trained with a lot less compute &nbsp;&nbsp; Business Insider Anthropic is pausing the release of advanced AI models to improve safety &nbsp;&nbsp; CNN"
+      },
+      {
+        "headline": "OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist",
+        "source": "New Scientist",
+        "timestamp": "2026-12-04T19:29:52.000Z",
+        "impact": "LOW",
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5",
+        "summary": "OpenAI solved a huge problem in computer science and didn’t even notice &nbsp;&nbsp; New Scientist"
       },
       {
         "headline": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership - HPCwire",
         "source": "HPCwire",
-        "timestamp": "2026-12-04T15:44:24.000Z",
+        "timestamp": "2026-12-04T15:43:47.000Z",
         "impact": "HIGH",
         "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmI4M1R6b2E0WlpwVXM5U3ZvM1h5N3RjSHJaQ1ZtWHJkOGVQVW85VnhnOFpkLVU5TTNZNjlTSEhMY2lQRHRGUDgxck1EVXRBT2duMmhkSHV6c0FzX2dTVWpMYk5SZEZoUEFOTWJFZlg2STZQTGJKNFNwaGlEY3hpZE10NzNHdEYzMVJQZlVRN1lBWjlnSzJmTkxvQzJDNFBMYjhYaV9sWTFWR1pEaXhvemZaMWpzbzRNVXFGRkhtaw?oc=5",
         "summary": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership &nbsp;&nbsp; HPCwire"
       },
       {
-        "headline": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High - Forbes",
-        "source": "Forbes",
-        "timestamp": "2026-12-04T15:34:39.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHdQTzNoX2ZuVWtBdDFBQWRzWFpza2hZaW9odDNWdXdDWGhKYlkyc2c5Z0hoY2RXU1pfWktzYy12ZGN2X21Qd2lVMEhIZzdXMS1CTG5XbG40NEN3YmZSZ0hqX0RoUjhDRWwySUhQU1hNa0VIQlVNa00xQzVTcXFaWlVmaUs4RWZ5NDhQZkZ3X09QU2VxZ21VV0J6WS1ULXZGSVg1bHRoc2JDMXBjODZiT2pnVkkxVVBQWW9BTDlyNnlnVFZGWF8zeA?oc=5",
-        "summary": "Anthropic Mints Its Ninth Billionaire As Shares Surge To All-Time High &nbsp;&nbsp; Forbes"
-      },
-      {
-        "headline": "TeraWulf Plans $5B Bond Sale to Fund Anthropic Data Center in Kentucky - Yahoo Finance",
-        "source": "Yahoo Finance",
-        "timestamp": "2026-12-04T15:17:00.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjlKWVZFdWxTR3hrMUVNN0IxLTRrTkgxRzBCVUhsX0pBZDRVbWZhaDFvWmdCT3RMZ1F4OHlXc0RrRE1vaEpENkI1bEhaTXVTQzA0T3hMSk1qYlZPcW5LV1dObHNERW4wV3dKX3dDTlFUMWJ3SVR4cUZDVEdjdjAyM0ZVa2F4SWlvcVFpY3hWQWlVT2Y4dGc?oc=5",
-        "summary": "TeraWulf Plans $5B Bond Sale to Fund Anthropic Data Center in Kentucky &nbsp;&nbsp; Yahoo Finance"
-      },
-      {
-        "headline": "Meta AI Glasses Gen 3 review: Worth the clout? - Wareable",
-        "source": "Wareable",
-        "timestamp": "2026-12-04T13:41:19.000Z",
+        "headline": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets - Gizmodo",
+        "source": "Gizmodo",
+        "timestamp": "2026-12-04T14:55:28.000Z",
         "impact": "LOW",
         "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuTnlzS1hoUnNfTFV3VW5xTWcwaUtjWWFtNkZQOFpOeFdZYnFBeHNlSXp6a2ppY1FpYzNfZUl1djRYQmdRcHpXdm9zaUxBUDRLUFBzdVc1NzNYY3M0X2ZV?oc=5",
-        "summary": "Meta AI Glasses Gen 3 review: Worth the clout? &nbsp;&nbsp; Wareable"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbHVYb000NF9kQTZwcjRFeGdoWXR6NEtDRGdZemp4V3cyNjVYV1lfTkd6c2JmUmZ4QmpxOTJuZEtMbVpva3dqdnNKTjBoZGlCNHRRaHFVOTd4R2NiVU0tNnNDSXQ4OGVZMUxsWVB3N09PMjhyRThF?oc=5",
+        "summary": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets &nbsp;&nbsp; Gizmodo"
       }
     ],
     "whyItMatters": [
       {
         "topic": "Anthropic",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "OpenAI",
