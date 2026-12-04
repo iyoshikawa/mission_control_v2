@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-04T09:28:54.703Z",
+    "generatedAt": "2026-12-04T18:43:21.241Z",
     "refreshCadence": "hourly",
     "sources": [
       "https://news.google.com/rss/search?q=when:1d+shipping%20OR%20Suez%20OR%20Red%20Sea%20logistics%20(site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Aft.com%20OR%20site%3Aapnews.com%20OR%20site%3Awsj.com%20OR%20site%3Anikkei.com%20OR%20site%3Acnbc.com)&hl=en-US&gl=US&ceid=US:en",
@@ -12,10 +12,32 @@
   },
   "newsFeed": [
     {
+      "headline": "Focus: Round-the-clock trading looms, bringing headaches and opportunities",
+      "summary": "Focus: Round-the-clock trading looms, bringing headaches and opportunities &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-04T16:46:48.000Z",
+      "impact": "HIGH",
+      "region": "United States",
+      "category": "shipping",
+      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2hqSm8zeG5EdDV5eVpfRmpTdTBEbjd1dW9hb0ROVE5CWFR1SW1tZTdST0R2ZS1NbXZzVXh3M3hKS0M4RnVNX0psamc3UnNiaEJ2cHdBR3Z4RG1iclBYOGR4d3JuczUtV3RYa2FTMW1GdzRfWmdfOHB0eUI0OUppQWdEaVhISGVzSmk1c2c5aUFncGVEcFo5NlhESDdweTBTWlFXNlFDWEpjRVk5NTJQMDhtNnBSUQ?oc=5"
+    },
+    {
+      "headline": "Iranian president says Iran is ready for dialogue with US",
+      "summary": "Iranian president says Iran is ready for dialogue with US &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-04T15:45:31.000Z",
+      "impact": "HIGH",
+      "region": "Middle East",
+      "category": "conflict",
+      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDYXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj?oc=5"
+    },
+    {
       "headline": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
       "summary": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-04T08:53:07.000Z",
+      "timestamp": "2026-12-04T15:15:47.000Z",
       "impact": "HIGH",
       "region": "Global",
       "category": "conflict",
@@ -23,81 +45,59 @@
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5"
     },
     {
-      "headline": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports",
-      "summary": "OpenAI trails internal fourth-quarter revenue targets, WSJ reports &nbsp;&nbsp; Reuters",
+      "headline": "Nvidia likely to delay its quarterly financial report, Semafor reports",
+      "summary": "Nvidia likely to delay its quarterly financial report, Semafor reports &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-04T07:08:45.000Z",
+      "timestamp": "2026-12-04T15:10:48.000Z",
       "impact": "HIGH",
       "region": "Global",
       "category": "shipping",
       "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbXNrLWFDQkFRQUQtMzY5VExYdVdpMENmb1duRVd3ak13b3QybG1laThSV1BCMmJ5dHYxZkpDV005VTZlcld4XzJYcnZGd2VJcVBfTnNuQ2xQU2JMSlR4RGpsV0EydEFra0lTc1FiemMtNW15VFRlNWhiaG5ZR29TcGZKTG5JaVlRNnNlMDQtaTd5Y3VtNWVsMF9xdDhlcHp0WDFwY3c3LWJlaWRrcWQw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5"
     },
     {
-      "headline": "Round-the-clock trading looms, bringing headaches and opportunities",
-      "summary": "Round-the-clock trading looms, bringing headaches and opportunities &nbsp;&nbsp; Reuters",
+      "headline": "Dollar drops after jobs report but still up for the week",
+      "summary": "Dollar drops after jobs report but still up for the week &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-04T06:35:19.000Z",
+      "timestamp": "2026-12-04T14:49:57.000Z",
       "impact": "HIGH",
       "region": "Global",
       "category": "shipping",
       "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNT2hqSm8zeG5EdDV5eVpfRmpTdTBEbjd1dW9hb0ROVE5CWFR1SW1tZTdST0R2ZS1NbXZzVXh3M3hKS0M4RnVNX0psamc3UnNiaEJ2cHdBR3Z4RG1iclBYOGR4d3JuczUtV3RYa2FTMW1GdzRfWmdfOHB0eUI0OUppQWdEaVhISGVzSmk1c2c5aUFncGVEcFo5NlhESDdweTBTWlFXNlFDWEpjRVk5NTJQMDhtNnBSUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5"
     },
     {
-      "headline": "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction",
-      "summary": "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction &nbsp;&nbsp; Reuters",
+      "headline": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia",
+      "summary": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-04T05:51:08.000Z",
-      "impact": "HIGH",
-      "region": "Global",
-      "category": "trade",
-      "whyItMatters": "Trade restrictions can tighten supply chains and change vendor pricing.",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5"
-    },
-    {
-      "headline": "China's central bank to assess AI impact, keep policy supportive",
-      "summary": "China's central bank to assess AI impact, keep policy supportive &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-04T01:44:19.000Z",
-      "impact": "HIGH",
-      "region": "China",
-      "category": "shipping",
-      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbENLOWRXU1NkRUpHZGxDUjF3Qi11V25SeVljd0pFVS0xdVBocnZwaWpRcnNZMVRRZkRKekh4eGlPTmVUY0JncENKRG5xZnE0X2VQR2QzbXJSR29fbldybmhPTTl3eGFqR3p6SkRIWjhEUmVsdFZTcy12RTBDb1p6TnByX2Rmbl9pRElKZDUtZjFBM0RPblA4dkxiRnZuTXZ1TzdQeW9pbVktVVIwUnVySlRuLUNxbDd3Q1Rkdm5R?oc=5"
-    },
-    {
-      "headline": "Amundi is bullish on China's economy, but wary of its stocks",
-      "summary": "Amundi is bullish on China's economy, but wary of its stocks &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-03T23:28:24.000Z",
-      "impact": "HIGH",
-      "region": "China",
-      "category": "conflict",
-      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5"
-    },
-    {
-      "headline": "DoorDash says AI-powered attack exposed user contact information",
-      "summary": "DoorDash says AI-powered attack exposed user contact information &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-03T23:11:23.000Z",
-      "impact": "HIGH",
-      "region": "Global",
-      "category": "conflict",
-      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMk9sNTBRZHBMa2xHa19NLUhtd1FqclNkb3Y4TVd1WkVoeWlQVzdmbmlMeGJvaVB2LV9oTFdMSHloOHlFam9zV3pQTG44Q2RaSU04VDB6RXVTbmJEVmhuREh1RnJBUEREd3ZRX3NESWZFbGQtcFBDNUpIWnhTSDJNcDU5X3Jnb2NCWUZydG5xWUQ3TUlEWTZtTEx4NE9iR2VpbDRxVEI5LXVsYW5fS2c?oc=5"
-    },
-    {
-      "headline": "Moscow warns US over detention of Russia's Channel One reporter",
-      "summary": "Moscow warns US over detention of Russia's Channel One reporter &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-03T22:50:27.000Z",
+      "timestamp": "2026-12-04T14:40:07.000Z",
       "impact": "HIGH",
       "region": "Europe",
       "category": "shipping",
       "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1FUaHVfMng5N0l6NDJMOVRWaERkR2R4NHhSd004YWFFV2VXOTdpNUluYnhJS19NX250MFVzcnVQdHQ0cVVNalNaejZUamlpUldDT3FyUHFpRW5uNGt2NmxZQUxwdGRsX29pdjc3ZFg4VVdUMDZNbVhLRzlqYzhsMk9RSUFGcncwVC1hVEZxZzFMNU9Ca1JQTjhhUkM2dnZHc21STGlOUDJ0NE5TdUtLbFZSSkFVN1NCblE?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5"
+    },
+    {
+      "headline": "Zelenskiy says Ukraine hit Russian explosives maker, other military targets",
+      "summary": "Zelenskiy says Ukraine hit Russian explosives maker, other military targets &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-04T12:36:09.000Z",
+      "impact": "HIGH",
+      "region": "Europe",
+      "category": "conflict",
+      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPXzNTWmxxZnpualNMMGhKZFNsamtmUWtubkZUOHBLaURvTmI0dEo2NHZkUlExMEVzelljcjFhczZqOEJ1dmNQWm1ZVUVzOVo3bjMwNjNrYWZkbjBFUmNuWXBsSTk2dUJwQzVIOThzOVFZS3h1Y1oyQTI3NFRvSnQydnBiWXFBdXZ2WWE2NFllZHFlMTUyUllHRmZQUjNpV3ZzTXNKLThLRElXekNpSF9EZUU5VURNVTg?oc=5"
+    },
+    {
+      "headline": "How an Omani smugglers' cove became front line in Iran's war on shipping",
+      "summary": "How an Omani smugglers' cove became front line in Iran's war on shipping &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-04T12:22:02.000Z",
+      "impact": "HIGH",
+      "region": "Middle East",
+      "category": "shipping",
+      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5"
     }
   ]
 }
