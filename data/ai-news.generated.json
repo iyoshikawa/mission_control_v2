@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-05T16:12:37.326Z",
+    "generatedAt": "2026-12-05T22:57:39.084Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,14 +12,64 @@
   },
   "newsFeed": [
     {
-      "headline": "Opinion | The Fake A.I. Freakout We Fall for Every Time - The New York Times",
-      "source": "The New York Times",
-      "timestamp": "2026-12-05T12:00:17.000Z",
+      "headline": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
+      "source": "AP News",
+      "timestamp": "2026-12-05T21:39:02.000Z",
+      "impact": "HIGH",
+      "category": "models",
+      "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online &nbsp;&nbsp; AP News",
+      "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5"
+    },
+    {
+      "headline": "Better AI Stock: Anthropic vs. Nvidia - Nasdaq",
+      "source": "Nasdaq",
+      "timestamp": "2026-12-05T21:30:00.000Z",
       "impact": "LOW",
       "category": "ecosystem",
-      "summary": "Opinion | The Fake A.I. Freakout We Fall for Every Time &nbsp;&nbsp; The New York Times",
+      "summary": "Better AI Stock: Anthropic vs. Nvidia &nbsp;&nbsp; Nasdaq",
       "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o1X0pRa2VtaDd0UFFpc3djOUxsWVVteElkMGhnNFhaWGVyUWhMSExlYmcwMm5hUXphMzJuRUxYUVdZRkd2U1lLS3J5QmVhY1VpNWRvTWF5cjJKdkxrVmZwRkt3ZE9TbFRmMXFsbXlUYUt1a1J6R0Z5VFRWVURVSw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRVMxRWpENHRnRVZWdHhURThSREJwRFIzZWpQTjJ4WHRZT1dYODE5SWRaVjZYdmx4NW94T1NZdG9FT1Zac2M3MWI0VFJFWk5GVE5NSjFwUDFxMTkxQUFKc2JFcXB0TFU1YkY5Smc2TG54MWdkTFE?oc=5"
+    },
+    {
+      "headline": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards - The Guardian",
+      "source": "The Guardian",
+      "timestamp": "2026-12-05T19:15:00.000Z",
+      "impact": "HIGH",
+      "category": "ecosystem",
+      "summary": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards &nbsp;&nbsp; The Guardian OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing &nbsp;&nbsp; The Hacker News Joint statement from OpenAI and Anthropic on recent advances in cryptography &nbsp;&nbsp; OpenAI Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks &nbsp;&nbsp; Yahoo Finance Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards &nbsp;&nbsp; WSJ OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ &nbsp;&nbsp; TechCrunch Anthropic’s AI finds theoretical ways to attack data-protecting encryption &nbsp;&nbsp; CNN Anthropic says it has found theoretical weaknesses in encryption technology &nbsp;&nbsp; BBC Anthropic says cryptography standards are vulnerable, but it poses no immediate threat &nbsp;&nbsp; CNBC",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5"
+    },
+    {
+      "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography - OpenAI",
+      "source": "OpenAI",
+      "timestamp": "2026-12-05T17:35:04.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography &nbsp;&nbsp; OpenAI",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5"
+    },
+    {
+      "headline": "LuminaBench says DeepMind’s AI is finding holes in published math - Digg",
+      "source": "Digg",
+      "timestamp": "2026-12-05T15:56:10.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "LuminaBench says DeepMind’s AI is finding holes in published math &nbsp;&nbsp; Digg",
+      "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnUGJmWFp3bmRxbzBOdTRZWDhzQTZaR1dTTHlWNVY0TUNiZmh6dFpEbnRWdWphcUZuSDduLTJ6bVJJZw?oc=5"
+    },
+    {
+      "headline": "Google at NeurIPS 2026 - Sydney - Google Research",
+      "source": "Google Research",
+      "timestamp": "2026-12-05T11:00:10.000Z",
+      "impact": "WATCH",
+      "category": "regulation",
+      "summary": "Google at NeurIPS 2026 - Sydney &nbsp;&nbsp; Google Research",
+      "whyItMatters": "Google DeepMind item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTRScE1iX2s1bHFUYzhzZHgyRjZXWWRMcC16cDZJWjYzY0RQRjh6d3pFdmlsMEpvRHFRWnhoaWEzb0VQdS1UM1E3a3lQb1hXRjBvX3B4a0d4MkNlazVnMmZIR1dsT2xUTmY5TjB6MEpndXZyQjZqMXM5MUpJYU1TVVFXdw?oc=5"
     },
     {
       "headline": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
@@ -42,34 +92,14 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5"
     },
     {
-      "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company - CNBC",
-      "source": "CNBC",
-      "timestamp": "2026-12-04T20:04:27.000Z",
+      "headline": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "timestamp": "2026-12-04T19:08:43.000Z",
       "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "OpenAI tells employees it must ‘lean into the pressures’ of being public company &nbsp;&nbsp; CNBC",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5"
-    },
-    {
-      "headline": "OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist",
-      "source": "New Scientist",
-      "timestamp": "2026-12-04T19:29:52.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "OpenAI solved a huge problem in computer science and didn’t even notice &nbsp;&nbsp; New Scientist",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5"
-    },
-    {
-      "headline": "I worked on the world’s most powerful AI – here’s what they’re not telling us - The i Paper",
-      "source": "The i Paper",
-      "timestamp": "2026-12-04T15:43:52.000Z",
-      "impact": "WATCH",
-      "category": "ecosystem",
-      "summary": "I worked on the world’s most powerful AI – here’s what they’re not telling us &nbsp;&nbsp; The i Paper",
-      "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmw3aVd2MzhWZUpod3BJdGdnWTNSQXZlTHJsaEpjbVl3TE9WbGprbkRCalhLS1BVcjhPb3AwM2JZdmpiU2NOSFptZnBuTmlnX0MtX2JCTm5pdHJ3am00X1ZpSkxPN1Z4TmN0SkVVbGV6dVBKOGk0dWxxQVZtTFNXYURn?oc=5"
+      "category": "market",
+      "summary": "OpenAI Tells Staff to Target Revenue as ‘North Star’ Before IPO &nbsp;&nbsp; Bloomberg.com",
+      "whyItMatters": "OpenAI item may shift vendor pricing, buyer expectations, or stack selection.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUllnRDZJa0JCcGZhYXBkbDlraXJDRWVFYjFobmNwcnNMRlhIQW5VNlhsTVo1dk8xMUozemJyYWstVmRrUnB5dElSNHpPWHhVZDJ3VEFjQ05pa0UyRmtERzlvOUdFVmdEcWNXbzluWXo2VzFzRUdTbGFaYWpCcThnQmpGZjJ6WEkySlZnVjBuaUEwZDQ5UUQ3SDM5cmlNMG03YXFBM1FXbC0zQlV0d1dwX2pR?oc=5"
     },
     {
       "headline": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership - HPCwire",
@@ -80,113 +110,83 @@
       "summary": "Snowflake Commits Billions to Azure in Expanded Microsoft AI Partnership &nbsp;&nbsp; HPCwire",
       "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdmI4M1R6b2E0WlpwVXM5U3ZvM1h5N3RjSHJaQ1ZtWHJkOGVQVW85VnhnOFpkLVU5TTNZNjlTSEhMY2lQRHRGUDgxck1EVXRBT2duMmhkSHV6c0FzX2dTVWpMYk5SZEZoUEFOTWJFZlg2STZQTGJKNFNwaGlEY3hpZE10NzNHdEYzMVJQZlVRN1lBWjlnSzJmTkxvQzJDNFBMYjhYaV9sWTFWR1pEaXhvemZaMWpzbzRNVXFGRkhtaw?oc=5"
-    },
-    {
-      "headline": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets - Gizmodo",
-      "source": "Gizmodo",
-      "timestamp": "2026-12-04T14:55:28.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Muse Has Meta Weighing Smartwatches and Phone-Like Gadgets &nbsp;&nbsp; Gizmodo",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9HbHVYb000NF9kQTZwcjRFeGdoWXR6NEtDRGdZemp4V3cyNjVYV1lfTkd6c2JmUmZ4QmpxOTJuZEtMbVpva3dqdnNKTjBoZGlCNHRRaHFVOTd4R2NiVU0tNnNDSXQ4OGVZMUxsWVB3N09PMjhyRThF?oc=5"
-    },
-    {
-      "headline": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "timestamp": "2026-12-04T14:31:28.000Z",
-      "impact": "LOW",
-      "category": "market",
-      "summary": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble &nbsp;&nbsp; Yahoo Finance",
-      "whyItMatters": "OpenAI item may shift vendor pricing, buyer expectations, or stack selection.",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOc19mTUlibmUwZ3h4ekxtT0ZqVkx3VnJwWk9ZU0xmVi1lTHhOd1lKX1hlNE9yUzVNZVhSZGpabXhvSGVRaWVTYVBycWxqVEdnUVIwZVk5R0VOYlB0b1NjaXVmWnJUenIwa2J0S2lqRzFaUVZicmpmM2pjd215djRVcmM1RnVJQ2d0Q1B4WHc4SGctT2JYa3BCRkhpcE1Ic0lnclR6TjM4ZFBCOUM0YkU5N1NJbFltQjZRNm1qaTBaZW1ZcHB6aUFoYQ?oc=5"
-    },
-    {
-      "headline": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue - WSJ",
-      "source": "WSJ",
-      "timestamp": "2026-12-04T01:58:00.000Z",
-      "impact": "LOW",
-      "category": "market",
-      "summary": "Exclusive | OpenAI Trails Internal Targets in Year-End Push to Increase Revenue &nbsp;&nbsp; WSJ",
-      "whyItMatters": "OpenAI item may shift vendor pricing, buyer expectations, or stack selection.",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qM2NXM2ZHTTNuN0c1cmdLMkxSN3JuZF9IX2hUc0dZNTgyNFhUSFFDRDhzdG1UVEFyQTV5TlkxMVNQdlJsN2JkdjdSaFpycVQwckFmbkdRQlQ5eGZvcGtwU1Q1N2ZrVzczRENFYV9MSGxRZE0?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "Opinion | The Fake A.I. Freakout We Fall for Every Time - The New York Times",
-        "source": "The New York Times",
-        "timestamp": "2026-12-05T12:00:17.000Z",
+        "headline": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online - AP News",
+        "source": "AP News",
+        "timestamp": "2026-12-05T21:39:02.000Z",
+        "impact": "HIGH",
+        "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObXd2QTdqblIzMTJUckZGY3V4YnY1UnFMUXBUWHJWbTZpcGR4dGhseG43SEVFRXhyVkxKSG5TS1pWeVdSX3RDc2JYNTRGS1d4WXRLS1dfWl9fbzRUbElUWmdSb0JxZGUwZHBhejdyNU1oeHlRSTlWLUlZUUliWVIzeVJ1ZlMtVE9pcUlHeDQ2OVF5LTFicHR6YkVMdS01bVExVVBJOEIxVWRTeTJKcGd1NVJVT3RUNDA1aDczRjhoZ1o?oc=5",
+        "summary": "AI models from Anthropic and OpenAI found weaknesses in some of the ways data is protected online &nbsp;&nbsp; AP News"
+      },
+      {
+        "headline": "Better AI Stock: Anthropic vs. Nvidia - Nasdaq",
+        "source": "Nasdaq",
+        "timestamp": "2026-12-05T21:30:00.000Z",
         "impact": "LOW",
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQY3o1X0pRa2VtaDd0UFFpc3djOUxsWVVteElkMGhnNFhaWGVyUWhMSExlYmcwMm5hUXphMzJuRUxYUVdZRkd2U1lLS3J5QmVhY1VpNWRvTWF5cjJKdkxrVmZwRkt3ZE9TbFRmMXFsbXlUYUt1a1J6R0Z5VFRWVURVSw?oc=5",
-        "summary": "Opinion | The Fake A.I. Freakout We Fall for Every Time &nbsp;&nbsp; The New York Times"
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5oRVMxRWpENHRnRVZWdHhURThSREJwRFIzZWpQTjJ4WHRZT1dYODE5SWRaVjZYdmx4NW94T1NZdG9FT1Zac2M3MWI0VFJFWk5GVE5NSjFwUDFxMTkxQUFKc2JFcXB0TFU1YkY5Smc2TG54MWdkTFE?oc=5",
+        "summary": "Better AI Stock: Anthropic vs. Nvidia &nbsp;&nbsp; Nasdaq"
       },
       {
-        "headline": "Keep AI under human control or risk extinction, Anthropic investor warns - BBC",
-        "source": "BBC",
-        "timestamp": "2026-12-05T10:59:40.000Z",
-        "impact": "LOW",
+        "headline": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards - The Guardian",
+        "source": "The Guardian",
+        "timestamp": "2026-12-05T19:15:00.000Z",
+        "impact": "HIGH",
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVmxRbUxBWVBWRFRDbnNIV3hlSUNVOXpIVDAwcFdEVkg5aUZUbWlhSzE0OVpTc0ZzRjl5ZkZEX1lTaUVuOWROWkFqTjVDMTM5RkRHbHo4cHlvZWs?oc=5",
-        "summary": "Keep AI under human control or risk extinction, Anthropic investor warns &nbsp;&nbsp; BBC"
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRy0zcXBybEZORUE3UFFxVEtYOEhtM0JnYk5PWmE1RFdLQ2d2aC1HOFBIaWd3LVhVMEEyOGEtenM2YVZyVlVzYTdrZnczRjFFbzRfYkhjN09mM01NRU9ObEpqcm5hSEFKVGM0QTJSRFRHdDJlQUhWUUxsVWdSbHl4UGRmQTVBbnVyVVhUeGZuNA?oc=5",
+        "summary": "Anthropic and OpenAI say they are speeding up implementation of AI safeguards &nbsp;&nbsp; The Guardian OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing &nbsp;&nbsp; The Hacker News Joint statement from OpenAI and Anthropic on recent advances in cryptography &nbsp;&nbsp; OpenAI Anthropic (ANT) Joins NSA Quantum Encryption Warning After Research Exposes Future Risks &nbsp;&nbsp; Yahoo Finance Anthropic’s AI Finds Crack in Quantum-Proof Encryption Standards &nbsp;&nbsp; WSJ OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’ &nbsp;&nbsp; TechCrunch Anthropic’s AI finds theoretical ways to attack data-protecting encryption &nbsp;&nbsp; CNN Anthropic says it has found theoretical weaknesses in encryption technology &nbsp;&nbsp; BBC Anthropic says cryptography standards are vulnerable, but it poses no immediate threat &nbsp;&nbsp; CNBC"
       },
       {
-        "headline": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear - Car and Driver",
-        "source": "Car and Driver",
-        "timestamp": "2026-12-04T20:20:42.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeklhaWVEdzhwMmNfWmhBMkNPUGRsV19mRHFLLWxnOTREdThHZUlQQ25nUHE2RkZXOGg4QUFNRmItSlozMWhfSWVKOXVySElnZERsTmZycnpMRk4xSFAteVZGRHVMcVA2bzI5bDlzOFZ1RXp0ckF2akNwSDE5QldwYWN1RFA5SkJ1clpWbG1iTU54UXNxbnc?oc=5",
-        "summary": "Mercedes-Benz Will Let People Wearing Meta AI Glasses Have Conversations No One Else Can Hear &nbsp;&nbsp; Car and Driver"
-      },
-      {
-        "headline": "OpenAI tells employees it must ‘lean into the pressures’ of being public company - CNBC",
-        "source": "CNBC",
-        "timestamp": "2026-12-04T20:04:27.000Z",
+        "headline": "Joint statement from OpenAI and Anthropic on recent advances in cryptography - OpenAI",
+        "source": "OpenAI",
+        "timestamp": "2026-12-05T17:35:04.000Z",
         "impact": "LOW",
         "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXpuV0lKaThFQlVfZnhQZ255LXB2NlJMVm1OdnRiUzBtc2R5Z3FYOVoyeFd5MTdIYXZLeGRxSE4wSGl6UzdaSlR6a3NMbW5obHlKQUVvbmo1c1VJUFc3c1NsOUV2RGJjOVNWVkRaeGJuOG0xNzNaamFTYUpLVUlkOUVIejRzenc2bTNSNEVVWDlHU09KYmNQd2dDMS1xcV9yWDdIdlA5Zk95b3E5TFJvand4ei1FZ9IBuwFBVV95cUxQVHJNTHVVN09DYnVnY2hnMm0zWllpWFVjb1dfLXE3R1Z5YWFNbTVjTTE1Y0xXajRjd0VBQU1oVFQzSkVwa3pmTUdYdmZwSHl2UVNIT2taWXpDcXdGNnhwbFZkejA5em8tTzdGYzlhMWVBNGhGWFB3OUs3a2FIaHhQdXBVQWJWTUVIVlBhOS1xdFM4cWU1TWI1WC0xeTJRQUlfYUk0NERSNElBa3NLUGtkbVlQMHo5WGIyT3BB?oc=5",
-        "summary": "OpenAI tells employees it must ‘lean into the pressures’ of being public company &nbsp;&nbsp; CNBC"
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+        "summary": "Joint statement from OpenAI and Anthropic on recent advances in cryptography &nbsp;&nbsp; OpenAI"
       },
       {
-        "headline": "OpenAI solved a huge problem in computer science and didn’t even notice - New Scientist",
-        "source": "New Scientist",
-        "timestamp": "2026-12-04T19:29:52.000Z",
+        "headline": "LuminaBench says DeepMind’s AI is finding holes in published math - Digg",
+        "source": "Digg",
+        "timestamp": "2026-12-05T15:56:10.000Z",
         "impact": "LOW",
-        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVdnOE9xbWctUXgtU09sckVvVGtOa1RaMk5BN2J2aXFVWlRMY0xiYVJDN2pDNENlYUFLd1RFODJReW9laXI0bDJhMWFVbVlRV3k1LWdmQ1o1MjdBY3VsMTNJbVFLbXVRdFJaeE9tZjdzV3BsSGZVa2o2dkRhRjZvUXgydVZvY0dJLWpBU0pjbERqb3I0M1V4WmZVcVN1RTQyRk01NTVlcG16TW5FZFZEUHFwYkFmV1E?oc=5",
-        "summary": "OpenAI solved a huge problem in computer science and didn’t even notice &nbsp;&nbsp; New Scientist"
-      },
-      {
-        "headline": "I worked on the world’s most powerful AI – here’s what they’re not telling us - The i Paper",
-        "source": "The i Paper",
-        "timestamp": "2026-12-04T15:43:52.000Z",
-        "impact": "WATCH",
         "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSmw3aVd2MzhWZUpod3BJdGdnWTNSQXZlTHJsaEpjbVl3TE9WbGprbkRCalhLS1BVcjhPb3AwM2JZdmpiU2NOSFptZnBuTmlnX0MtX2JCTm5pdHJ3am00X1ZpSkxPN1Z4TmN0SkVVbGV6dVBKOGk0dWxxQVZtTFNXYURn?oc=5",
-        "summary": "I worked on the world’s most powerful AI – here’s what they’re not telling us &nbsp;&nbsp; The i Paper"
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBnUGJmWFp3bmRxbzBOdTRZWDhzQTZaR1dTTHlWNVY0TUNiZmh6dFpEbnRWdWphcUZuSDduLTJ6bVJJZw?oc=5",
+        "summary": "LuminaBench says DeepMind’s AI is finding holes in published math &nbsp;&nbsp; Digg"
+      },
+      {
+        "headline": "Google at NeurIPS 2026 - Sydney - Google Research",
+        "source": "Google Research",
+        "timestamp": "2026-12-05T11:00:10.000Z",
+        "impact": "WATCH",
+        "whyItMatters": "Google DeepMind item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTRScE1iX2s1bHFUYzhzZHgyRjZXWWRMcC16cDZJWjYzY0RQRjh6d3pFdmlsMEpvRHFRWnhoaWEzb0VQdS1UM1E3a3lQb1hXRjBvX3B4a0d4MkNlazVnMmZIR1dsT2xUTmY5TjB6MEpndXZyQjZqMXM5MUpJYU1TVVFXdw?oc=5",
+        "summary": "Google at NeurIPS 2026 - Sydney &nbsp;&nbsp; Google Research"
       }
     ],
     "whyItMatters": [
       {
         "topic": "Anthropic",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
-      },
-      {
-        "topic": "OpenAI",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
-      },
-      {
-        "topic": "Google DeepMind",
         "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
         "urgency": "WATCH",
         "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
+      },
+      {
+        "topic": "OpenAI",
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
+      },
+      {
+        "topic": "Google DeepMind",
+        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
+        "urgency": "LOW",
+        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
       },
       {
         "topic": "Microsoft Azure AI",
