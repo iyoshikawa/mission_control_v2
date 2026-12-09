@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-09T02:21:41.408Z",
+    "generatedAt": "2026-12-09T16:09:46.797Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,24 +12,74 @@
   },
   "newsFeed": [
     {
-      "headline": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models - WSJ",
-      "source": "WSJ",
-      "timestamp": "2026-12-09T02:00:00.000Z",
-      "impact": "HIGH",
-      "category": "models",
-      "summary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models &nbsp;&nbsp; WSJ",
-      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5"
+      "headline": "Google DeepMind's Eusebe Says Humanity Is at Core of AI - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "timestamp": "2026-12-09T16:01:24.000Z",
+      "impact": "LOW",
+      "category": "regulation",
+      "summary": "Google DeepMind's Eusebe Says Humanity Is at Core of AI &nbsp;&nbsp; Bloomberg.com",
+      "whyItMatters": "Google DeepMind item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkxFSTNlR1dENkQ2LW1OZE5nTnJrWG5qTXFEaGtmbmlCOGE2OU03dmZoRU5GNTRVM2N4T2lFTXBqQ1JqczVvMnJ4NHdLeWVQWlFxMnNIeF91cmJpMDBpcXNlR001SnFYQklWRjBvWDF2M1MxQkIxS0tROUhaaEMydm1VQWd2VlBnbU85bmFGLVE5RW8tdlhsWlM2MEpnZWs3eElKV1pOLWJxcF9KSnFrTXdLQkw2clBFdWkxUGdudkNxTzYwZWJ4dGh3?oc=5"
     },
     {
-      "headline": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots - Fortune",
-      "source": "Fortune",
-      "timestamp": "2026-12-09T01:00:00.000Z",
-      "impact": "HIGH",
+      "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers - CNBC",
+      "source": "CNBC",
+      "timestamp": "2026-12-09T14:30:02.000Z",
+      "impact": "LOW",
       "category": "models",
-      "summary": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots &nbsp;&nbsp; Fortune",
+      "summary": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers &nbsp;&nbsp; CNBC",
       "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX0gF6QVVfeXFMTjRUS3FBNUFEbjdxUlNPLVFFeFltNk1fTXg3SFFDUkt3cDZ6XzVqTERFenJfMmhuVFRnNWR0YkVueExuenVrZzRwRlRNRVhJQTB3ODMwRmdUVU5sNUxLMEpkOGMtTFRXTHVCZHhQaHBTMUF5LXpWSHE2Nnc?oc=5"
+    },
+    {
+      "headline": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios",
+      "source": "Axios",
+      "timestamp": "2026-12-09T14:04:32.000Z",
+      "impact": "HIGH",
+      "category": "market",
+      "summary": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models &nbsp;&nbsp; Axios",
+      "whyItMatters": "Anthropic item may shift vendor pricing, buyer expectations, or stack selection.",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5"
+    },
+    {
+      "headline": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents - The Information",
+      "source": "The Information",
+      "timestamp": "2026-12-09T14:00:00.000Z",
+      "impact": "LOW",
+      "category": "models",
+      "summary": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents &nbsp;&nbsp; The Information",
+      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0lFZlBrRURWYnBGMFY4eHRneW1DM1hDX1pfSWg3UjVabWN2bzhLY0VkN01keEZWb1VjdnZBVi0xeXo2X0ZTU2tXMkFRQnBwX1FXbkZrc21VVjJGQUlfX2VTTFBLbUo1aWJMX2ctMTVMS09ReVBSRGVZYVRITWdjRkVtZFBtWHhYWGFXTFg5QWl3QkppeXEw?oc=5"
+    },
+    {
+      "headline": "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties - Tech Times",
+      "source": "Tech Times",
+      "timestamp": "2026-12-09T12:24:40.000Z",
+      "impact": "HIGH",
+      "category": "regulation",
+      "summary": "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties &nbsp;&nbsp; Tech Times",
+      "whyItMatters": "Microsoft Azure AI item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSnNmWFBtbktKTThmRlJ4bmt1M0JKV3R2VmhlazFIVGdRdXpJek15Wml0NnZmSXJHSkFIcGw5MmJsSjY3WERCNDFCNFIyQnFBbTNHV3drNEpqOUhtd0xSVlVLMFVXc1JzanVLMkJfNkZYcDV3aDBpbFFMSEx3dUYzYXJYamRTcjJrOVB6RVhTRGt5MTd3bEhxSDdJcTZDV3VGUElaNF90YTByekZsN00xTjR0MDZReUR2UEl6RDUxTDJmRUlZeW13V2VHbGRUbDk3dklsQXRqeWhjdHZiYXRLZQ?oc=5"
+    },
+    {
+      "headline": "Microsoft calls for AI limits, EU tightens cloud rules: What changes? - Euronews.com",
+      "source": "Euronews.com",
+      "timestamp": "2026-12-09T08:54:48.000Z",
+      "impact": "LOW",
+      "category": "regulation",
+      "summary": "Microsoft calls for AI limits, EU tightens cloud rules: What changes? &nbsp;&nbsp; Euronews.com",
+      "whyItMatters": "Microsoft Azure AI item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NFdDEtbUM2SlhYeHZaN0dhZE5Pb29oTXF3cFAtNU1nRWFBT2VCeEJkNGhZVDJxRWQ4cV9pZ2ZtMG13bjFmVHk5bEI1WTIzLWJGUEx0UEVxbEVYeWpOSV95dEdpZ3hVN19lblByak5rVGlXOHYyay01OEczdFZDdU9vNW5mdzZ6aGV1Vlo5T2VSZF9zU3pEUVRKT0hmUHpOZ2pZRg?oc=5"
+    },
+    {
+      "headline": "A second set of eyes: Meta glasses for blind veterans - NBC 7 San Diego",
+      "source": "NBC 7 San Diego",
+      "timestamp": "2026-12-09T02:15:56.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "A second set of eyes: Meta glasses for blind veterans &nbsp;&nbsp; NBC 7 San Diego",
+      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb0FTY2ZSbEt6TXpWNi1BRzR3RURSZDVIdllvVlczZXRYVjc3MUp1RkFRbzIwdDE4QTJGZzVvZnRoWkJBelFVSjhZU2lXSFFZckpiQXhLQmptQldHZDRyTXlKZWR4TU9uMXRkYlJlR3M4QkpScFZTeHF0YVl0eWMwTFlsM2Rpa18wNks4OXFwam1weGlUanA1MHpOTEh3RzlsbUJjVtIBrAFBVV95cUxOdndnbjkwYUNLeFJFQ0hMWkVzNkVzYUhNMDRicEVSUlpFRURxQzEzWU14YkM0YWpGaWRqTXBfaGY1ekFiMDdSZnJ3b05TeW9kUXJXeW90cE1rbnFMWmxEVG9lWF9JS2Y1X3NQSkRucURqaTRCcC1JN2diNWxTcVRaOGpyNE1tRHVfSUp5Uy1YcFRWSldDOTZEeUo3bFBaVG91NHVuUXgtMjJiaWtx?oc=5"
     },
     {
       "headline": "After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles - The Mercury News",
@@ -42,144 +92,94 @@
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0VTaWZjSWFlUlVwX1ZiQVZKYVg3UGVwa3NKcXZ3RFFsYVM5bTMtdGMxVFFSc0cwV05ZTm10VnFhWWdaWnp1OGhRRWtROW1rQmlEVGFmdzFUVGR1UUJFekEzMi1kVzlSR0Q1R0pCVkRzVHloOEdXaG4ydW01bzFhUVNJVDFSeFg0Zmt1U2tWSmxWNHZoMmZPSWNzS0ItTDVOa1E4?oc=5"
     },
     {
-      "headline": "Microsoft Gains on AI Agent Consortium Reports as Tigress Lifts Target to $710 - ad-hoc-news.de",
-      "source": "ad-hoc-news.de",
-      "timestamp": "2026-12-08T23:12:29.000Z",
-      "impact": "LOW",
-      "category": "models",
-      "summary": "Microsoft Gains on AI Agent Consortium Reports as Tigress Lifts Target to $710 &nbsp;&nbsp; ad-hoc-news.de",
-      "whyItMatters": "Microsoft Azure AI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbXVLalJxbHBEOTRSWnRzV0JyQXJWaVVWODJZaGdnZi1LcTlwRXY0d09MeGZNc1czUk1LOFhna0hLSlhzQnl1UFlLSkFKV1VfUUMycFZUUlM0ZHIwN1RvWG9xQktIcmpFRW4xWkIybHdpeW45RXVrVmhXdlhaQVk3Z1dfUURSZFh4SWVkWXZQcnZsSVdqczFaTERmLUx4Slg5VVRfX1RXd3EyU21CcjVybnI5RE5YaWVGQ0lLLWo4WFRuSjVKSFJHM1BjOXU4ejIwZmlGekNvSXY5QlloZ0p2OHZ4aw?oc=5"
-    },
-    {
-      "headline": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses - infoq.com",
-      "source": "infoq.com",
-      "timestamp": "2026-12-08T18:47:41.000Z",
-      "impact": "WATCH",
-      "category": "ecosystem",
-      "summary": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses &nbsp;&nbsp; infoq.com",
-      "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DVjRhR1ktWmRtYndlM0pUQjBSMFQ3MUpTTVZlMF9ZYlY1NExpSGJEeHN3UTVHaFZVNURNRXMzS3czVGlMN3VGaG5DTmtYV3ZKZFlTVEllNXNWUWtKZGtYcUttYmNPS09oMUFaNS13?oc=5"
-    },
-    {
-      "headline": "19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations Linked to Anthropic, per FEC Records - Yahoo",
-      "source": "Yahoo",
-      "timestamp": "2026-12-08T18:43:01.000Z",
+      "headline": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked. - Business Insider",
+      "source": "Business Insider",
+      "timestamp": "2026-12-08T23:40:00.000Z",
       "impact": "LOW",
       "category": "ecosystem",
-      "summary": "19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations Linked to Anthropic, per FEC Records &nbsp;&nbsp; Yahoo",
+      "summary": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked. &nbsp;&nbsp; Business Insider",
       "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGFadFZiNG1DSGxscU50Ylc0SFVkQ1pmYnJSY1Qwbk9sXzJ0WWF5aF9SWHZpWGxHTGF3X2s2VTNtNTJENjVmM3AzU19sOGpyT202ZzVHV0dkRzY5WVpGVkhlQnh3NUd1ZUQ0b1ZUZHlweVlRNmNmSmQtaGpUdmwzenVhQm1IdXBLSkhUU014VlhwcF9KY2Nz?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5"
     },
     {
-      "headline": "Anthropic restricts Claude AI models from being used to break cryptography - CNBC",
-      "source": "CNBC",
-      "timestamp": "2026-12-08T18:19:17.000Z",
-      "impact": "HIGH",
-      "category": "models",
-      "summary": "Anthropic restricts Claude AI models from being used to break cryptography &nbsp;&nbsp; CNBC Anthropic bans use of Claude to research vulnerabilities in widely used encryption &nbsp;&nbsp; TechCrunch Anthropic Just Banned Claude From Being Too Good at Math &nbsp;&nbsp; Inc.com",
-      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1KVUF1VGw1UVpaQXNMSmVzTzlOME5NbVpaaWliTEY1cVhWWTVxUGpSZjRuMUNCaWE3bWdrT1ZMY2QzMWN6cGJpRTZlUlJxZEVEMmNMdUhTcURXVnk3Ujh5QnZLelhkZWFzMlA4RTdNVy1kN2RmSk1BTNIBfkFVX3lxTE94aWpTS3IxRnJ0ckwwR0hTeHF0QjJfa04zMHNoajQzUEd4dld4Z2FVZWF0VUwwdmRzOElYT3NXdjJZbDhvNmcyeUVlY3dzSFc4R0ZwblZVREpmUm50QUp6Z3FwZG9KWktEeUNkNEhtTnpXVnRKSnRfa2VHSl9nZw?oc=5"
-    },
-    {
-      "headline": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue - The New York Times",
-      "source": "The New York Times",
-      "timestamp": "2026-12-08T17:08:22.000Z",
-      "impact": "LOW",
-      "category": "models",
-      "summary": "Inside OpenAI’s Scramble to Stop A.I. Agents From Going Rogue &nbsp;&nbsp; The New York Times",
-      "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPM2pld1N6SVZ0R1d0MGVZMmFHZE5ta2dydmJpcHc4bXBLYWtnWThJNFNLTFRzUUtQTDE0TTd2NHVTbG5JclVxYXI0cUc3S1hyZllFSGdld0JqOGRoQ1hHemFhZGhUWTlVekFScTNncDJwcUlLa290LWNUMkZWY29HMXQ1U2hKbHNRbE1zdUdEQlh3VFZjendCRk40SDlIdw?oc=5"
-    },
-    {
-      "headline": "Nano Banana 3 brings precise creative control to your images - blog.google",
-      "source": "blog.google",
-      "timestamp": "2026-12-08T17:02:37.000Z",
+      "headline": "Brussels Designates Azure a Gatekeeper as Microsoft Lobbies Washington on AI Safety - ad-hoc-news.de",
+      "source": "ad-hoc-news.de",
+      "timestamp": "2026-12-08T23:22:26.000Z",
       "impact": "HIGH",
       "category": "ecosystem",
-      "summary": "Nano Banana 3 brings precise creative control to your images &nbsp;&nbsp; blog.google",
-      "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5"
-    },
-    {
-      "headline": "OpenAI claims breakthrough on century-old mathematics question - The Guardian",
-      "source": "The Guardian",
-      "timestamp": "2026-12-08T11:02:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "OpenAI claims breakthrough on century-old mathematics question &nbsp;&nbsp; The Guardian",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQZUxxWGg2bFFjM3lXMV9hZFNfbWtYTHBZRjhnSGNrUGl1dWhlOHFPY25vTDE1dU1IWWtEWHlXcDVyczltaHZkYi1RRXd5cjhod2tKQVRYLV9JSngxU2hwejNFQkFncFlwQ3psaUVpLTdZeWdZd285SThfdGw4c1ZoLUFzY19lVmxrR3RsOUNxOF9XUFVGZ0NBekQwZ2E0RWlybFNCcHY3YTVEMWxCNUl3?oc=5"
+      "summary": "Brussels Designates Azure a Gatekeeper as Microsoft Lobbies Washington on AI Safety &nbsp;&nbsp; ad-hoc-news.de",
+      "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYzgwdmd4SWwxTGwyb0wyeFdublRXcmNnOGI5UUVaWkVxc1BveTJRU3pjMWZCZjZHVXVhM0F4UEhzcHpkbHFnQ2d5Nnp3aE5yZ3pwaVlmd0hPVUVBQXRoM3ZuaVdiWjVJZXM1NlV2YTVPdndZcklyVnlMWEFnc09qLTBTOWV0eE9iRDhFY1o0d25SRXhDeU05WjVOYzJnZkZKLXZ3TG9sOGhkQ1BjaGVjMzRReElocWRUQlcyRDFUaXBaVllIazI5UGI0b2tuckU1SFhLcGttTVdmZGM1Z1BfRjZsY0tnckVvV1RJ?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models - WSJ",
-        "source": "WSJ",
-        "timestamp": "2026-12-09T02:00:00.000Z",
-        "impact": "HIGH",
-        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5",
-        "summary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models &nbsp;&nbsp; WSJ"
+        "headline": "Google DeepMind's Eusebe Says Humanity Is at Core of AI - Bloomberg.com",
+        "source": "Bloomberg.com",
+        "timestamp": "2026-12-09T16:01:24.000Z",
+        "impact": "LOW",
+        "whyItMatters": "Google DeepMind item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRkxFSTNlR1dENkQ2LW1OZE5nTnJrWG5qTXFEaGtmbmlCOGE2OU03dmZoRU5GNTRVM2N4T2lFTXBqQ1JqczVvMnJ4NHdLeWVQWlFxMnNIeF91cmJpMDBpcXNlR001SnFYQklWRjBvWDF2M1MxQkIxS0tROUhaaEMydm1VQWd2VlBnbU85bmFGLVE5RW8tdlhsWlM2MEpnZWs3eElKV1pOLWJxcF9KSnFrTXdLQkw2clBFdWkxUGdudkNxTzYwZWJ4dGh3?oc=5",
+        "summary": "Google DeepMind's Eusebe Says Humanity Is at Core of AI &nbsp;&nbsp; Bloomberg.com"
       },
       {
-        "headline": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots - Fortune",
-        "source": "Fortune",
-        "timestamp": "2026-12-09T01:00:00.000Z",
-        "impact": "HIGH",
+        "headline": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers - CNBC",
+        "source": "CNBC",
+        "timestamp": "2026-12-09T14:30:02.000Z",
+        "impact": "LOW",
         "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPT05kblBBZWxleTBlZUhmSV9nd250c2F1VlAwWnJnajA0SDI5d2JTeENEWFNEeERJU3Nzd1VoSEJNMEI2Xy1sbU5nbmV5dUFuN0laalJhZEdjUGxpN0MxcGVjME9HSEtIb1lZdnZuRXQ5eUU2U01ZM0wwUzZ5Z2k0WkdBY1dDTWRkbnRVZDBsRjNnTHk1bF9yNGhZZXY0a09kblQxQ3pWN3JNUQ?oc=5",
-        "summary": "‘Well, that’s true, but’: OpenAI president Greg Brockman says Meta’s free Muse can’t match the ‘much more powerful model’ behind ChatGPT’s $20 Dots &nbsp;&nbsp; Fortune"
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB4dFAzRFhpVy0zLWVkTzhSTTZmQTlGMzNva196elhSRFdPX3piYjUxeGlLVDFkSkFhX0F4cFJvZno3YmczazgzWVMtWlN2dGpIM1pNVnI0djBZcTVrUFYzRVBRZWkxbXpmdTlRS2VPZ2lSVnBX0gF6QVVfeXFMTjRUS3FBNUFEbjdxUlNPLVFFeFltNk1fTXg3SFFDUkt3cDZ6XzVqTERFenJfMmhuVFRnNWR0YkVueExuenVrZzRwRlRNRVhJQTB3ODMwRmdUVU5sNUxLMEpkOGMtTFRXTHVCZHhQaHBTMUF5LXpWSHE2Nnc?oc=5",
+        "summary": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers &nbsp;&nbsp; CNBC"
       },
       {
-        "headline": "After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles - The Mercury News",
-        "source": "The Mercury News",
-        "timestamp": "2026-12-09T00:03:24.000Z",
+        "headline": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios",
+        "source": "Axios",
+        "timestamp": "2026-12-09T14:04:32.000Z",
         "impact": "HIGH",
-        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ0VTaWZjSWFlUlVwX1ZiQVZKYVg3UGVwa3NKcXZ3RFFsYVM5bTMtdGMxVFFSc0cwV05ZTm10VnFhWWdaWnp1OGhRRWtROW1rQmlEVGFmdzFUVGR1UUJFekEzMi1kVzlSR0Q1R0pCVkRzVHloOEdXaG4ydW01bzFhUVNJVDFSeFg0Zmt1U2tWSmxWNHZoMmZPSWNzS0ItTDVOa1E4?oc=5",
-        "summary": "After Zuckerberg’s team wore Meta AI glasses into courtroom, judge bans AI spectacles &nbsp;&nbsp; The Mercury News"
+        "whyItMatters": "Anthropic item may shift vendor pricing, buyer expectations, or stack selection.",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5",
+        "summary": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models &nbsp;&nbsp; Axios"
       },
       {
-        "headline": "Microsoft Gains on AI Agent Consortium Reports as Tigress Lifts Target to $710 - ad-hoc-news.de",
-        "source": "ad-hoc-news.de",
-        "timestamp": "2026-12-08T23:12:29.000Z",
+        "headline": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents - The Information",
+        "source": "The Information",
+        "timestamp": "2026-12-09T14:00:00.000Z",
         "impact": "LOW",
-        "whyItMatters": "Microsoft Azure AI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNbXVLalJxbHBEOTRSWnRzV0JyQXJWaVVWODJZaGdnZi1LcTlwRXY0d09MeGZNc1czUk1LOFhna0hLSlhzQnl1UFlLSkFKV1VfUUMycFZUUlM0ZHIwN1RvWG9xQktIcmpFRW4xWkIybHdpeW45RXVrVmhXdlhaQVk3Z1dfUURSZFh4SWVkWXZQcnZsSVdqczFaTERmLUx4Slg5VVRfX1RXd3EyU21CcjVybnI5RE5YaWVGQ0lLLWo4WFRuSjVKSFJHM1BjOXU4ejIwZmlGekNvSXY5QlloZ0p2OHZ4aw?oc=5",
-        "summary": "Microsoft Gains on AI Agent Consortium Reports as Tigress Lifts Target to $710 &nbsp;&nbsp; ad-hoc-news.de"
+        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0lFZlBrRURWYnBGMFY4eHRneW1DM1hDX1pfSWg3UjVabWN2bzhLY0VkN01keEZWb1VjdnZBVi0xeXo2X0ZTU2tXMkFRQnBwX1FXbkZrc21VVjJGQUlfX2VTTFBLbUo1aWJMX2ctMTVMS09ReVBSRGVZYVRITWdjRkVtZFBtWHhYWGFXTFg5QWl3QkppeXEw?oc=5",
+        "summary": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents &nbsp;&nbsp; The Information"
       },
       {
-        "headline": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses - infoq.com",
-        "source": "infoq.com",
-        "timestamp": "2026-12-08T18:47:41.000Z",
-        "impact": "WATCH",
-        "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DVjRhR1ktWmRtYndlM0pUQjBSMFQ3MUpTTVZlMF9ZYlY1NExpSGJEeHN3UTVHaFZVNURNRXMzS3czVGlMN3VGaG5DTmtYV3ZKZFlTVEllNXNWUWtKZGtYcUttYmNPS09oMUFaNS13?oc=5",
-        "summary": "Google DeepMind Open-Sources CellGemma for Predicting Cell Responses &nbsp;&nbsp; infoq.com"
+        "headline": "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties - Tech Times",
+        "source": "Tech Times",
+        "timestamp": "2026-12-09T12:24:40.000Z",
+        "impact": "HIGH",
+        "whyItMatters": "Microsoft Azure AI item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQSnNmWFBtbktKTThmRlJ4bmt1M0JKV3R2VmhlazFIVGdRdXpJek15Wml0NnZmSXJHSkFIcGw5MmJsSjY3WERCNDFCNFIyQnFBbTNHV3drNEpqOUhtd0xSVlVLMFVXc1JzanVLMkJfNkZYcDV3aDBpbFFMSEx3dUYzYXJYamRTcjJrOVB6RVhTRGt5MTd3bEhxSDdJcTZDV3VGUElaNF90YTByekZsN00xTjR0MDZReUR2UEl6RDUxTDJmRUlZeW13V2VHbGRUbDk3dklsQXRqeWhjdHZiYXRLZQ?oc=5",
+        "summary": "EU Names AWS and Azure Cloud Gatekeepers; Egress Fee Ban Arrives Nearly Five Months Before Duties &nbsp;&nbsp; Tech Times"
       },
       {
-        "headline": "19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations Linked to Anthropic, per FEC Records - Yahoo",
-        "source": "Yahoo",
-        "timestamp": "2026-12-08T18:43:01.000Z",
+        "headline": "Microsoft calls for AI limits, EU tightens cloud rules: What changes? - Euronews.com",
+        "source": "Euronews.com",
+        "timestamp": "2026-12-09T08:54:48.000Z",
         "impact": "LOW",
-        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGFadFZiNG1DSGxscU50Ylc0SFVkQ1pmYnJSY1Qwbk9sXzJ0WWF5aF9SWHZpWGxHTGF3X2s2VTNtNTJENjVmM3AzU19sOGpyT202ZzVHV0dkRzY5WVpGVkhlQnh3NUd1ZUQ0b1ZUZHlweVlRNmNmSmQtaGpUdmwzenVhQm1IdXBLSkhUU014VlhwcF9KY2Nz?oc=5",
-        "summary": "19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations Linked to Anthropic, per FEC Records &nbsp;&nbsp; Yahoo"
+        "whyItMatters": "Microsoft Azure AI item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPc3NFdDEtbUM2SlhYeHZaN0dhZE5Pb29oTXF3cFAtNU1nRWFBT2VCeEJkNGhZVDJxRWQ4cV9pZ2ZtMG13bjFmVHk5bEI1WTIzLWJGUEx0UEVxbEVYeWpOSV95dEdpZ3hVN19lblByak5rVGlXOHYyay01OEczdFZDdU9vNW5mdzZ6aGV1Vlo5T2VSZF9zU3pEUVRKT0hmUHpOZ2pZRg?oc=5",
+        "summary": "Microsoft calls for AI limits, EU tightens cloud rules: What changes? &nbsp;&nbsp; Euronews.com"
       }
     ],
     "whyItMatters": [
       {
         "topic": "Anthropic",
-        "assessment": "3 high-signal items in the latest cycle. Keep this provider on active watch.",
+        "assessment": "2 high-signal items in the latest cycle. Keep this provider on active watch.",
         "urgency": "HIGH",
         "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "OpenAI",
-        "assessment": "2 high-signal items in the latest cycle. Keep this provider on active watch.",
-        "urgency": "HIGH",
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
         "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
@@ -190,14 +190,14 @@
       },
       {
         "topic": "Microsoft Azure AI",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "2 high-signal items in the latest cycle. Keep this provider on active watch.",
+        "urgency": "HIGH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "Meta AI",
-        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
-        "urgency": "WATCH",
+        "assessment": "2 high-signal items in the latest cycle. Keep this provider on active watch.",
+        "urgency": "HIGH",
         "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       }
     ],
