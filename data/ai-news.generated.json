@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-17T06:58:00.520Z",
+    "generatedAt": "2026-12-17T14:09:26.501Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,34 +12,44 @@
   },
   "newsFeed": [
     {
-      "headline": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked - Forbes",
-      "source": "Forbes",
-      "timestamp": "2026-12-17T02:40:42.000Z",
+      "headline": "OpenAI Holds Onto The Secrets You Tell ChatGPT - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "timestamp": "2026-12-17T13:32:51.000Z",
       "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked &nbsp;&nbsp; Forbes",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4enJjLXRrdHBOZ204dmQ4dFJYLWE0MTFkTUpxN0trdURYSlZVNm5OV29Ed1Fwdm9KME9NTUZaNW50SGpRMXNQM3ZzZ3k5UzZ6QW9kU0UzS2FpcVhYeTd1Z1ZBdjVRbGhleWk4bkJNTDRyUUszZW5lV29B?oc=5"
+      "category": "models",
+      "summary": "OpenAI Holds Onto The Secrets You Tell ChatGPT &nbsp;&nbsp; Bloomberg.com",
+      "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5"
     },
     {
-      "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-16T22:58:44.000Z",
+      "headline": "Anthropic cofounder Jack Clark says 2027 will feel 10 times harder - Quartz",
+      "source": "Quartz",
+      "timestamp": "2026-12-17T12:21:10.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Anthropic cofounder Jack Clark says 2027 will feel 10 times harder &nbsp;&nbsp; Quartz",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xV1VvcWlrcWlkbjdtWEtWTW5XT0tsS3ZablFBNkQyeXR0aEFsa2FJQ1pqOWJXZDdRQmpuU21YQnJ2REhPTnVjQzNXamFneDkwM2J0U3BkY1JoaUFLZEFvck44cHh1T18zX2xVMnl6enA3RHd4ajZr?oc=5"
+    },
+    {
+      "headline": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder - Fortune",
+      "source": "Fortune",
+      "timestamp": "2026-12-17T08:02:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder &nbsp;&nbsp; Fortune",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5"
+    },
+    {
+      "headline": "Key facts: Microsoft Azure grows 48%; joins AI accord; systems reportedly targeted - TradingView",
+      "source": "TradingView",
+      "timestamp": "2026-12-17T08:00:00.000Z",
       "impact": "LOW",
       "category": "regulation",
-      "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says &nbsp;&nbsp; Reuters",
-      "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5"
-    },
-    {
-      "headline": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can - Engadget",
-      "source": "Engadget",
-      "timestamp": "2026-12-16T20:46:19.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can &nbsp;&nbsp; Engadget",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEctYmtmUW1qLXV4WXEtYWpsM0hBaHh6Nm1FWUxUQlRMQm9tOFRFQ2VfODBzQk1ya2E5VnVxQ1JOR2RZWUdlcEdVMjJ5Q0Q4NmVyU3NFY0tERGVRQVFUeGtfTENFbjRyTUV4X2drbEdWUTNZcV9PSkhrVG94TTN6X1R2ekxkbURGUkJPWQ?oc=5"
+      "summary": "Key facts: Microsoft Azure grows 48%; joins AI accord; systems reportedly targeted &nbsp;&nbsp; TradingView",
+      "whyItMatters": "Microsoft Azure AI item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU2s0YUVBM1ZROG9Xd1RpcEE2cXljUVNrQ1F5cVlJQ0s3YTRtSnp6cjBVMHhma1lHRzNCMmV4dzVKRDNYd0hqajlURFpmdUlrdHdDQVR1ME9zV1UwUXdjU0dKM29BeFRIN256eEhWNTNIemdtdlhQWG1wU1YxTVF5bHJpT3F3VnV4X21DMDRmTW9xemZaUVJ5alRCV1VIQTkwdTVYblJyQWdkdDZYYktoMWs2TVYtUnJWMUlFcGlPU1dDRjhaNTFDVGNlZnk0ZkVPTWZWSWMxdw?oc=5"
     },
     {
       "headline": "Muse arrives on Meta AI glasses in the US - TechCrunch",
@@ -82,64 +92,63 @@
       "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE50UjNjUnZaS05OYWFYZFF2QlpRTnRkT2xDY3dPbThxd2lxTU5VVDZDemR1SHdjdG9CQjNRbXVSS3A0TXJjWHo1R19KWkJta25XazByM3dYZmNhNHloVTFITU9ablAzMkdVRm51MEJQdjE2Q0JIMlZHOQ?oc=5"
     },
     {
+      "headline": "Anthropic: AI Is Now Outstripping Humans - Newser",
+      "source": "Newser",
+      "timestamp": "2026-12-16T13:22:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Anthropic: AI Is Now Outstripping Humans &nbsp;&nbsp; Newser",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQUZYbUZoOXJEWDdBM1hnbWxqXzNKMmVxXzhJcXFmYkVKUXhtTFlZRzdTOEZuLXItbWdlaDBseWZrZ1dEcjdOMWpheVpIejZoYl9tV2J4TE52MHIzUVpZN1pvaEdSa0N0OFlpN0hHWjlyM0lpaHdrR2daZkFmVVZLUVpRUGZSV2FfeGhyUDlBT28?oc=5"
+    },
+    {
       "headline": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
       "source": "CNBC",
       "timestamp": "2026-12-16T12:25:32.000Z",
       "impact": "HIGH",
       "category": "ecosystem",
-      "summary": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns &nbsp;&nbsp; CNBC States sue OpenAI, Meta, Anthropic and Chinese AI giants over 'catastrophic' risks &nbsp;&nbsp; NPR OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet &nbsp;&nbsp; Fortune",
+      "summary": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns &nbsp;&nbsp; CNBC States sue OpenAI, Anthropic, other labs to halt frontier AI development &nbsp;&nbsp; Axios OpenAI’s latest round remains unfilled as investors see Anthropic as a safer bet &nbsp;&nbsp; Fortune",
       "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5"
-    },
-    {
-      "headline": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ - The New York Times",
-      "source": "The New York Times",
-      "timestamp": "2026-12-16T11:37:56.000Z",
-      "impact": "LOW",
-      "category": "regulation",
-      "summary": "States Sue A.I. Companies Over ‘Ultrahazardous Activity’ &nbsp;&nbsp; The New York Times",
-      "whyItMatters": "OpenAI item may affect compliance timing, governance, or customer requirements.",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcUtvcEswNWthWFdZWFVwVGloT2VLMHVsc3QtVGZOOThDd2loMDlQb2R1Tl9Jd2JnODZVVE9fMTN1TFVZX21UZ1dKTG4wSTV4STFpeDAySDFuanl5RHF5a1pkenJkWFE3THZMZVR4Wi14MUpNNDhmOU1vVWNSVWxxVWYzNkh5Zw?oc=5"
-    },
-    {
-      "headline": "Meta brings Muse to India after forcing Instinct off WhatsApp - TechCrunch",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-16T03:42:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Meta brings Muse to India after forcing Instinct off WhatsApp &nbsp;&nbsp; TechCrunch",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQY2pqQ0JzM0VGSG1tVjFKR1o2T3VITmkwd3I3X3ltSWQ3WWJsTmtHR0VMVldxMXNQX05aSThNaXg2N2VtM2VuaE5LQ3ZwLVBwOTJCMjRwY21NVHlNc3BxWDRlRnI3WUFMX3ZyYkduTDE4RTU2dVhSSTZORzRZWm94d0lmQmxCTHcxWlpJbW5XTjNlVnc5V3NYeEppMEk?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked - Forbes",
-        "source": "Forbes",
-        "timestamp": "2026-12-17T02:40:42.000Z",
+        "headline": "OpenAI Holds Onto The Secrets You Tell ChatGPT - Bloomberg.com",
+        "source": "Bloomberg.com",
+        "timestamp": "2026-12-17T13:32:51.000Z",
+        "impact": "LOW",
+        "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQcWZJeHpQbjZzNUdBZ3h0VWQ3MlhLZmpmSkJweUpiWXlGRWVSZkZUVGpTdEZtUnNDb0NyY2VUTEtlblpEM1Fzb1VJcUtlMlkydkYzNDMycjdOaEk0amVoZmRBYTV3ZFY5eUNsQXlOVGZ1UTNhZFVxUzNLMlVaTXBBNllyekJKQUs0UmozVjVma291bmNCVzRzUXZ2aGRPeHhSOVJMX1dxVDV6bTFf?oc=5",
+        "summary": "OpenAI Holds Onto The Secrets You Tell ChatGPT &nbsp;&nbsp; Bloomberg.com"
+      },
+      {
+        "headline": "Anthropic cofounder Jack Clark says 2027 will feel 10 times harder - Quartz",
+        "source": "Quartz",
+        "timestamp": "2026-12-17T12:21:10.000Z",
         "impact": "LOW",
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4enJjLXRrdHBOZ204dmQ4dFJYLWE0MTFkTUpxN0trdURYSlZVNm5OV29Ed1Fwdm9KME9NTUZaNW50SGpRMXNQM3ZzZ3k5UzZ6QW9kU0UzS2FpcVhYeTd1Z1ZBdjVRbGhleWk4bkJNTDRyUUszZW5lV29B?oc=5",
-        "summary": "Anthropic Also Suspended Work With Mercor After Data Labeler Was Hacked &nbsp;&nbsp; Forbes"
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5xV1VvcWlrcWlkbjdtWEtWTW5XT0tsS3ZablFBNkQyeXR0aEFsa2FJQ1pqOWJXZDdRQmpuU21YQnJ2REhPTnVjQzNXamFneDkwM2J0U3BkY1JoaUFLZEFvck44cHh1T18zX2xVMnl6enA3RHd4ajZr?oc=5",
+        "summary": "Anthropic cofounder Jack Clark says 2027 will feel 10 times harder &nbsp;&nbsp; Quartz"
       },
       {
-        "headline": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says - Reuters",
-        "source": "Reuters",
-        "timestamp": "2026-12-16T22:58:44.000Z",
+        "headline": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder - Fortune",
+        "source": "Fortune",
+        "timestamp": "2026-12-17T08:02:00.000Z",
         "impact": "LOW",
-        "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
-        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-        "summary": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says &nbsp;&nbsp; Reuters"
+        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeUxvRkJlWldLNDI3aGVDYUxQNmQ3c1JIS2RTb0ZQbVdSNDBveGxuOHI2V2dIbUw4UDJtNkJaZHNSekVpeVRybVNRQUdzU2lydkJ4ajMwRy1Ub1ZHN2pKMUpqUk44TXQ2aUtsVXVGVDFNN1BIbTk2Ql93YnYzTVBtODU1QjdnWC1kaUNyV3RjTE9jYkpqVDZPelRJdGFORjJkQ0U2VDQ3VGFUT1JjSDVWX2VMSUhYc21Cay02d1BYeEh4am5kUk9lZ3owc25KcWFPWUxhZkhtNW96RzVHVko5UmsyRGFSb2dIM2VzM0VGd0c?oc=5",
+        "summary": "Anthropic cofounder says ‘get some sleep over Christmas’ because 2027 will be 10 times harder &nbsp;&nbsp; Fortune"
       },
       {
-        "headline": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can - Engadget",
-        "source": "Engadget",
-        "timestamp": "2026-12-16T20:46:19.000Z",
+        "headline": "Key facts: Microsoft Azure grows 48%; joins AI accord; systems reportedly targeted - TradingView",
+        "source": "TradingView",
+        "timestamp": "2026-12-17T08:00:00.000Z",
         "impact": "LOW",
-        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEctYmtmUW1qLXV4WXEtYWpsM0hBaHh6Nm1FWUxUQlRMQm9tOFRFQ2VfODBzQk1ya2E5VnVxQ1JOR2RZWUdlcEdVMjJ5Q0Q4NmVyU3NFY0tERGVRQVFUeGtfTENFbjRyTUV4X2drbEdWUTNZcV9PSkhrVG94TTN6X1R2ekxkbURGUkJPWQ?oc=5",
-        "summary": "Muse Is Starting To Roll Out To Meta's Smart Glasses But It Can't Do Everything Meta AI Can &nbsp;&nbsp; Engadget"
+        "whyItMatters": "Microsoft Azure AI item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPU2s0YUVBM1ZROG9Xd1RpcEE2cXljUVNrQ1F5cVlJQ0s3YTRtSnp6cjBVMHhma1lHRzNCMmV4dzVKRDNYd0hqajlURFpmdUlrdHdDQVR1ME9zV1UwUXdjU0dKM29BeFRIN256eEhWNTNIemdtdlhQWG1wU1YxTVF5bHJpT3F3VnV4X21DMDRmTW9xemZaUVJ5alRCV1VIQTkwdTVYblJyQWdkdDZYYktoMWs2TVYtUnJWMUlFcGlPU1dDRjhaNTFDVGNlZnk0ZkVPTWZWSWMxdw?oc=5",
+        "summary": "Key facts: Microsoft Azure grows 48%; joins AI accord; systems reportedly targeted &nbsp;&nbsp; TradingView"
       },
       {
         "headline": "Muse arrives on Meta AI glasses in the US - TechCrunch",
@@ -158,15 +167,6 @@
         "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
         "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZPQ3hSdXlWYk9acGpsdlFlZGM5VnJURWVHcFk1cjhpQ2c0N3JDdTlDQUFzRW82MEstY2JqYnR1SUFnYVFlWFp4WjhMMDJlQW91MG9WZDMzVlR5WWNBTmlqOEtNNVNhbDY5NS1xMkdoUDNLTEdPTnpaNDdfWjZZOXpyOU1Qc2lLVnVwc1I0TFNLdw?oc=5",
         "summary": "You can talk to Muse on Meta’s AI smart glasses now &nbsp;&nbsp; The Verge"
-      },
-      {
-        "headline": "Gemini Titanium: Frontier AI for Penetration Testing - wiz.io",
-        "source": "wiz.io",
-        "timestamp": "2026-12-16T16:00:03.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9XUjRTQWVhYVd0NUJ2UFJqdGlFSzRDQVpURFVTYXA0V1J4OTI3YzRWQVRLbzhYZFU3NWt2UmV1WS1wU1pBZ3BDRW1IZFJITEVLOXBRbUt1cVg0dms1LUtpU1NuVzJYMm12NHJhYTRvUQ?oc=5",
-        "summary": "Gemini Titanium: Frontier AI for Penetration Testing &nbsp;&nbsp; wiz.io"
       }
     ],
     "whyItMatters": [
