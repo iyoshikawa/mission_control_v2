@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T00:18:10.841Z",
+    "generatedAt": "2026-12-18T06:13:45.152Z",
     "refreshCadence": "hourly",
     "sources": [
       "https://news.google.com/rss/search?q=when:1d+shipping%20OR%20Suez%20OR%20Red%20Sea%20logistics%20(site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Aft.com%20OR%20site%3Aapnews.com%20OR%20site%3Awsj.com%20OR%20site%3Anikkei.com%20OR%20site%3Acnbc.com)&hl=en-US&gl=US&ceid=US:en",
@@ -12,15 +12,59 @@
   },
   "newsFeed": [
     {
-      "headline": "Micron warns of demand pressures even as it forecasts revenue above estimates",
-      "summary": "Micron warns of demand pressures even as it forecasts revenue above estimates &nbsp;&nbsp; Reuters",
+      "headline": "Chinese battery company CATL sues US over military designation",
+      "summary": "Chinese battery company CATL sues US over military designation &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-17T21:56:14.000Z",
+      "timestamp": "2026-12-18T05:09:55.000Z",
+      "impact": "HIGH",
+      "region": "United States",
+      "category": "conflict",
+      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGxnOTdyS0hncWRoNjlkS19tNlhkcDRWVm1hQnA0QW85cmxxc1U1MjQ3NS1FM1JxS2MxZ1RPQS1DeFFRM2E3UzVuYWpuTFZLWFl2cXNKZXZiS2lyb3J6LUtjcFJ4NV9YaWstZmpVMVN1WVFzUG1HLUJkYlJVc2laS2JsQlNXQXQwMURnOHlVQ09xZU5ldlkzM09mV1liYWNQU2FpLXVlaw?oc=5"
+    },
+    {
+      "headline": "Australia's Bondi inquiry says attack may not have been preventable",
+      "summary": "Australia's Bondi inquiry says attack may not have been preventable &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-18T03:48:22.000Z",
       "impact": "HIGH",
       "region": "Global",
       "category": "conflict",
       "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWU9ydThTVDJieWtXaFJzSGtRUXRJRnVCS2hEMTBZYVpJUXBQRm9iQTFwRld1aFdRZ21kV1VXQ1k5eUR2Q2hOSFJla1h6YTBwUUZMd3dzT3dVV3pFdkJ6WWFsWDRpcWt6UVpuaERNZ0VvU0pSSkRNeXk5V3RVVFNNT2pvd2NjNmZITnpia3laNDlwaFVlUDZIVVY2M3R0bU5oNTM5TVFaUXhuSG9mR0UzbGxpd1hIS1RILXdGQXBWLVhGZnM?oc=5"
+    },
+    {
+      "headline": "Britain's Miliband to visit Berlin for Iran talks",
+      "summary": "Britain's Miliband to visit Berlin for Iran talks &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-18T01:06:26.000Z",
+      "impact": "HIGH",
+      "region": "Europe",
+      "category": "conflict",
+      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
+    },
+    {
+      "headline": "Micron flags pressure on chip demand from export controls, China weakness",
+      "summary": "Micron flags pressure on chip demand from export controls, China weakness &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-17T23:39:05.000Z",
+      "impact": "HIGH",
+      "region": "China",
+      "category": "shipping",
+      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5"
+    },
+    {
+      "headline": "US FCC votes to ease ownership limits on local TV, radio stations",
+      "summary": "US FCC votes to ease ownership limits on local TV, radio stations &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-17T21:42:27.000Z",
+      "impact": "HIGH",
+      "region": "United States",
+      "category": "shipping",
+      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHZQbW8yMGJYU004RnFpTU5MY2RpSUgyLVVlNXhQV1pUc1dYLWlwRXBzNlBqdTdnczlnRVZKOUs5Nldjck9nMkpuVWJYMkg0alNrM0tLbm1ia3R5ZnVtZnJOR3JxN2k1ZEJQZXJhcm1XUGtZT2dsQXdVRmFuYW04c0w4Y2I0ZVYxaENobGtvbDVZZS0ydnZfYjBqMllrLUZIMXoxT2VMN3Z1MGQ3Z015amdNLVB2WHdY?oc=5"
     },
     {
       "headline": "Lutnick's close friendship with Trump tested at contentious Senate hearing",
@@ -54,50 +98,6 @@
       "category": "conflict",
       "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnBrZ0pFV2ZPbWlYNkxlRklBMkdJc0NaX1JObFo2VVlhUzdUY2Z2cG5jTl82NzhKYW1HaThNV0xXdEpqcVZHTTZtOFJleDRDTGtYaGFDZFhCT0NQbGFIbnFWZDNsaXM1Z2RIeHE1NUdqYUp5eENSTVpTQ294VXFkd1RGOXo5cm9SbUIxeXVWOXpfVERhMGUyNUNHUUZsWkhROGFkbl96UzhoQXJRaExkdA?oc=5"
-    },
-    {
-      "headline": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports",
-      "summary": "Meta plans enterprise version of Muse AI assistant in first half of 2027, The Information reports &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-17T20:05:43.000Z",
-      "impact": "HIGH",
-      "region": "Global",
-      "category": "shipping",
-      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdlhuOVprS28zSkEzUUVMenVwNjhDWDZuNmt0am9VeTdENWR3SnBYcTR3VzExOVdXSTZoNXhVbTJFeGw0djZoR25xaTRUMmgwNzJlYU9BVXZxdVUwN1JzLVhEXzBja0pUeHNNQnVkY0NLYnRNOFVYbDNzV2JuS0RSUzVfZm9MVFRVTkNNb1dtZHQyLXdkOHFFYmE5M2FaRlNycWhEeElnWXhmaW96N2NwU0VlRGxQcGpCT0J1LQ?oc=5"
-    },
-    {
-      "headline": "Russia says holiday ceasefires with Ukraine will extend to Black Sea",
-      "summary": "Russia says holiday ceasefires with Ukraine will extend to Black Sea &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-17T19:31:34.000Z",
-      "impact": "HIGH",
-      "region": "Europe",
-      "category": "conflict",
-      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEJ0dE9wZGhwVGZjRlVDQXdRWWQzVFgyVFE1eFpocXhya0ZNSERKclRyX2UwcjVhcWJpMlVxSkxqMEFEUWY3VUVHaUVfaF9sUktZQ3A3U0VNc2huTVNOMXFLMmdTejM5RmEzMkNYOHBaVTZfNVA4WXB6Ni1POVlMeUNRejFxaG42Y3FwM3lDWTNfSm9XYXBwWm8yajRNY2RicXRLbEdLcnkwd2c?oc=5"
-    },
-    {
-      "headline": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran",
-      "summary": "Iranian-born engineer avoids prison in US for scheme to export parts to Iran &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-17T19:29:24.000Z",
-      "impact": "HIGH",
-      "region": "Middle East",
-      "category": "shipping",
-      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTnRNVU5JSllxcjBkRG9SaFlGTUpYUFAtaUlMaWllcFBBalVhSWZFWGhqU05jeDZST0c1OE9kVkE2bkVnSWVNNXJZMllFTWlvTHp1NlFtTHJXR2xMNG41OWJCelp3ZEFoc2E2bU9JRjl1MV8yYXdGejhBejc3Rm9ESTF6RmtLZkh0QTlfal9hNGhDc2cyZ2x1NVgtSUJWV3JIN2VwdTJ4M0JpVGZ4RWp2SkZGWU1VVEU?oc=5"
-    },
-    {
-      "headline": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows",
-      "summary": "Cyberattacks cloud decline in US weekly jobless claims back to more than 57-year lows &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-17T19:22:07.000Z",
-      "impact": "HIGH",
-      "region": "United States",
-      "category": "conflict",
-      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOc0ZKVTNqcjZhVzM4aTJTQS1LaXhFSjVJZTZsWVQ1Y3BoUVd4TXBRTE13YTg4eFVZMW5hajlpZnhBaTZ0dExzY1NVRXB3VEdRc0Z5SmRBOGhNNFRqVFZjLWptR1lRR25qNVN1UVFNc3gxX3VqZG1mc09LMGlVNGRsVFlyTUJMNFZPajdDRm9aUGNtWVBKU2NxMUhBOG45QQ?oc=5"
     }
   ]
 }
