@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-18T18:38:25.170Z",
+    "generatedAt": "2026-12-18T22:38:08.726Z",
     "refreshCadence": "hourly",
     "sources": [
       "https://news.google.com/rss/search?q=when:1d+shipping%20OR%20Suez%20OR%20Red%20Sea%20logistics%20(site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Aft.com%20OR%20site%3Aapnews.com%20OR%20site%3Awsj.com%20OR%20site%3Anikkei.com%20OR%20site%3Acnbc.com)&hl=en-US&gl=US&ceid=US:en",
@@ -12,10 +12,10 @@
   },
   "newsFeed": [
     {
-      "headline": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea",
-      "summary": "Romania searching for missing captain of cargo ship struck by a drone in the Black Sea &nbsp;&nbsp; Reuters",
+      "headline": "Three Black Sea ships struck by drones, Romania says",
+      "summary": "Three Black Sea ships struck by drones, Romania says &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-18T17:32:17.000Z",
+      "timestamp": "2026-12-18T20:28:26.000Z",
       "impact": "HIGH",
       "region": "Global",
       "category": "shipping",
@@ -23,15 +23,48 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZWhfUGFaU2Fzc1VCZTJNamp1dUlUNWJFVG12OEdJaHZQdkNSN1Y1aWs5OXcxZGt3NlJyWkpYQzM4YzdVc29vRk5kQTB2REZsN0hlRWFwTmNWWG04Z1NZempzUkxCT29lV1ZSN1ZHYjR4SjBJc1gxMGxtYkVEaHNLdVotQlFfWFYwNkhzUHNsTQ?oc=5"
     },
     {
-      "headline": "Wall St rises as megacaps, financials offset Micron warning impact",
-      "summary": "Wall St rises as megacaps, financials offset Micron warning impact &nbsp;&nbsp; Reuters",
+      "headline": "Iran's economy is under siege, but resisting collapse",
+      "summary": "Iran's economy is under siege, but resisting collapse &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-18T17:25:09.000Z",
+      "timestamp": "2026-12-18T18:22:31.000Z",
       "impact": "HIGH",
-      "region": "Global",
+      "region": "Middle East",
       "category": "conflict",
       "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHJCZkhaOTl3eGE0YVoyX0ZwLXhqd1UzaTcyblJnaFdiRFpuZVNkbEczRGtoWlNkaW1hS1JWMlk5aS1heDBpR3NtdHNPMEZSMllWZkt6MGg2UThrZkRWUk9zOGgxNDNncVJUVEFDUFk5YWoxXzZDcE5FdV9xaHlWdGU2YnQyMmt0a0lIT1VTMVlmMHRwRXBLU0UzRkRKY1NGRmpv?oc=5"
+    },
+    {
+      "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+      "summary": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-18T18:11:49.000Z",
+      "impact": "HIGH",
+      "region": "Middle East",
+      "category": "trade",
+      "whyItMatters": "Trade restrictions can tighten supply chains and change vendor pricing.",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5"
+    },
+    {
+      "headline": "Portugal fast-tracks entry of skilled migrants, investors as labour shortages bite",
+      "summary": "Portugal fast-tracks entry of skilled migrants, investors as labour shortages bite &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-18T17:51:43.000Z",
+      "impact": "HIGH",
+      "region": "Global",
+      "category": "shipping",
+      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSDNrNzlHcEtNczNLTklYNzl6SmRGZFNheEc1SnUyZHZmVDFSLTlMRksxYmI2UDVEUWM1clBBWlVvUzlMbWM5NF9CaFM0T1hwdmFRUXpfTUJ5UnV6d3FTTmEzOEdkVFhSYVVqVEFrVXR1SXlUcERHV0xUeUZrRDNwODhQdGplclRBdlN3dUtsaHBYVndaVFlfd3VwYnFMYTZIRUx3ZkR2Yl9GSnpCQ2lXY1ZYTmhkM2dy?oc=5"
+    },
+    {
+      "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+      "summary": "Eight nations call for end to attacks on commercial shipping after talks in Berlin &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-18T17:33:43.000Z",
+      "impact": "HIGH",
+      "region": "Global",
+      "category": "shipping",
+      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
     },
     {
       "headline": "Trump to review White House report on Fed's Cook 'soon,' Hassett says",
@@ -45,59 +78,26 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5"
     },
     {
-      "headline": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
-      "summary": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire &nbsp;&nbsp; Reuters",
+      "headline": "Ukraine's Zelenskiy says he'll keep pressing US for more support",
+      "summary": "Ukraine's Zelenskiy says he'll keep pressing US for more support &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-18T16:50:29.000Z",
+      "timestamp": "2026-12-18T17:08:04.000Z",
       "impact": "HIGH",
       "region": "Europe",
-      "category": "conflict",
-      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5"
-    },
-    {
-      "headline": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry",
-      "summary": "EXCLUSIVE: India proposes airport slot shake-up to help new airlines as Adani eyes entry &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-18T16:36:29.000Z",
-      "impact": "HIGH",
-      "region": "India",
       "category": "shipping",
       "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQjdEODdsME54c1ZFTWpIZnZTRGg0OFM1bTZfczYzN1JNQ2xpOXRWVlQ5REFOOTV1b2tqeW5kMFVIcWdZUkJfdWU3THNQal9MODZ6S0JkMVlKQmxXM2wybmhlTWZGdHNYQVNSWFBJc2pmdENGVl9McHhkWk1BaVQ5S2pxRGlBZldmZWsxWU5FcTJoSW5lQy04OGxHcnZHemdjVUk1SlE1QmRRUG9XRXo3MFY2Zw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYjhDaEhuMkc5UjY0UXE3WGRJcEpid0VsaWZCTWpBRVhZTTBPeXJlWlRpM3FCeFRINGNtdVk0cmN1cFhnQnllbS1UT01GVlduWENtMkh6RnZLTDhUV1lRSDdLM0NYQ1gzYTdidEM2YS1sOTN2RWpISkJyblB0bnpSU3B1RnVDZW5PMWhBLWZYcGlLaEZvb0prcGZVSml0NWtoOXBr?oc=5"
     },
     {
-      "headline": "Japan's biggest postwar military buildup reaches factories and homes",
-      "summary": "Japan's biggest postwar military buildup reaches factories and homes &nbsp;&nbsp; Reuters",
+      "headline": "Incoming Senate majority leader warns StubHub over consumer arbitration practices",
+      "summary": "Incoming Senate majority leader warns StubHub over consumer arbitration practices &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-18T15:10:51.000Z",
-      "impact": "HIGH",
-      "region": "Japan",
-      "category": "conflict",
-      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZhYW9PS3VqSVN3U3hfVDBtd3kyTEdJV2ljdzM2aDRFVUx5bkZQOEpUa3NVRW1oS3ZxTEJTOVJsdTdubVpkWG9iU2xLdjJPUDRzbzBRSDRKXzI3bTlRcVhkcmVyOFBYTURCR0kwY29jMFZzZU4xUkw4MlZmM3pWQjNBazF3dldMU0hSMWhabHRCRnMyQnJuMGUySDZ0cXc0a1ZiNnhkN1dRRjA4bkZjdA?oc=5"
-    },
-    {
-      "headline": "Eight nations discuss shipping security in Berlin",
-      "summary": "Eight nations discuss shipping security in Berlin &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-18T14:44:27.000Z",
+      "timestamp": "2026-12-18T16:50:41.000Z",
       "impact": "HIGH",
       "region": "Global",
-      "category": "shipping",
-      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPd0tkWDgwcWFjV29qMDIyclZCM0RhQWt4MEZuV2lRZGxrOUp5YmlwYndPVWswaV9lUGl3Njc2U3NCTUZENTVvdXdad1FkQzYtZ1BITWhuLUZHd01FOWx6VFZTQ1BxYjkxSVlQazA4VERORExLNE01T0t6M0NhSnVCcUtVQ0I4a1BVYW5KS2tZSFNRWElreGhKRnoyeU1tV21RTjlhWDRR?oc=5"
-    },
-    {
-      "headline": "German upper house supports review that could lead to AfD ban",
-      "summary": "German upper house supports review that could lead to AfD ban &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-18T13:54:30.000Z",
-      "impact": "HIGH",
-      "region": "Global",
-      "category": "shipping",
-      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRzRsTGdkZXdYSnRlaVlwUWVLVVUzTnJLRTVnanBCdzRhWWZSQlJ6ekZUbWdLbVR5YV9oeklZR2EweWxnMVNZaEV0dHpLcHpZNnFXand0YlppMDR6b2RPVDRCaUJhcXEyQzgzeG5wc1lTVmJleXhjbW9xVmN0ZzM2aUlBUklEVnh4YTZySFEzWmtBXzFDa3Z6bHJRYXU3VG5NSVdtcFoyNGFtV29TTEhCWA?oc=5"
+      "category": "conflict",
+      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV1lZUVJmZ3ZzbExicmVtNU95U2ZqNld6cWl3V2VtUkxCUHVOM3YzQ2RITjk1aFkxOU5NVkJjdTdkV2R6NjdjNWZDX3JUN1JJNzBNRmplaTNlY3hSUTI2Uk9SYWgwRkR6Qzk5aGZUeU94djVvODBLUVBodEtEekxYTnlPN3NOQlpKZ3p1d0tuRnpielVWandZcHhxV2hibC0taFVFZ3RCWG9TWHVTRjN3MFg4amdoTDQ?oc=5"
     }
   ]
 }
