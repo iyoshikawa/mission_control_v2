@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T05:59:28.587Z",
+    "generatedAt": "2026-12-19T11:52:30.558Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,14 +12,34 @@
   },
   "newsFeed": [
     {
-      "headline": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial - Financial Times",
-      "source": "Financial Times",
-      "timestamp": "2026-12-19T05:00:20.000Z",
-      "impact": "LOW",
+      "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+      "source": "NPR",
+      "timestamp": "2026-12-19T10:00:00.000Z",
+      "impact": "HIGH",
       "category": "ecosystem",
-      "summary": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial &nbsp;&nbsp; Financial Times",
+      "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety &nbsp;&nbsp; NPR",
       "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40aXpsNTNER0pGaGNUcWtSWl9DcmVQQXY1TjhpMDdDUWxwd242eDF5OGpKTm5YTkh2anFHRU5zZ0dLblBNNTZUTEl3MlJYUTg2VktHQm1IMXVyUDFYWmplQ19rUWxYR2pfN2lvSXNGOFI?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5"
+    },
+    {
+      "headline": "Anthropic says its next Opus will block LLM pretraining research - Digg",
+      "source": "Digg",
+      "timestamp": "2026-12-19T08:51:01.000Z",
+      "impact": "WATCH",
+      "category": "ecosystem",
+      "summary": "Anthropic says its next Opus will block LLM pretraining research &nbsp;&nbsp; Digg",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE90TFBVRTl4QXhpVUxTTzNoM1BjWXJzZVdHcFY1SjI3QU56eGwxdzV1YW90Tmx3elJmWC0xSWdXVkh5Zw?oc=5"
+    },
+    {
+      "headline": "Anthropic expands Claude safeguards on AI research - Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-19T05:19:09.000Z",
+      "impact": "WATCH",
+      "category": "regulation",
+      "summary": "Anthropic expands Claude safeguards on AI research &nbsp;&nbsp; Reuters",
+      "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5"
     },
     {
       "headline": "OpenAI Says Its Researchers Often Can't Tell What Their AI Tools Decided, Even On Key Choices - HuffPost",
@@ -32,14 +52,14 @@
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOejVZZGE2cC16U1RKaFFqSEhSaFZGaVRnS2ZicUF5Z0dRUEdDTzQxaHlwemxPWTdZR2JWUnd5bWtZX2s1REdfZUtCX2NfQkNScUh2SVdlSG9jeHZtdnk2TzkxZlUwS25HekszQTVyS0g3b1RBdnYxSV8wSGpQZk5CRGdsaWJ0dHYwVTRlVXdoRm13aHhNbExXU9IBngFBVV95cUxOajQ1WVdfLUE5S1ByRExvcnNod1pidTktWHV2ZE5ZTXZrT1lDRHRkMEdzU0U5TlY0Q2dCbWdHM1pVVzZ2LXBucnNOck5NZHpIcy1MWGVJbE1XOEY1S2REV2xmMjVDNGpIZ3pqcGIxQ2ZnX1UyekkyQnFsaDNfS1Z1YjFOa3VqNVk0dHBsTzRjQWkzRkw1WlBTUUZZOUIxQQ?oc=5"
     },
     {
-      "headline": "Google DeepMind's AI 'mind-reader' Neel Nanda quits; says: This is not just about Google, and warns AI ma - The Times of India",
-      "source": "The Times of India",
-      "timestamp": "2026-12-19T04:31:00.000Z",
-      "impact": "LOW",
+      "headline": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ - Gizmodo",
+      "source": "Gizmodo",
+      "timestamp": "2026-12-19T04:02:57.000Z",
+      "impact": "HIGH",
       "category": "ecosystem",
-      "summary": "Google DeepMind's AI 'mind-reader' Neel Nanda quits; says: This is not just about Google, and warns AI ma &nbsp;&nbsp; The Times of India",
+      "summary": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ &nbsp;&nbsp; Gizmodo",
       "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUnlXX0kxczlDN2tseFluVUhQN0tLZDVzWXFUSzN1ZnFCQlBHNTVKOTRwdERVbTg3eVBfWmRrN0M4b0xvdjZONmM2VUVpSVB4RWRheXhwSzdSN1p1akpzenhUTGZqMnlaWG9KS09nb2loczNmVTZabzhyblUtT1d5YmwzcFBkYUM0c0p1Y0p0bzhqYktrWFdRMDZvWEY0QWEzd2hoRWFnR3c4WnZoVnNOcGhNZGkwamtyb1ZXZHJXRzgydlVaNXVxVWhwTGZzQlpTR3BpZTNQYnNZTXVMdkdPMGJvYWE1TFgtMGRBWXc2MzYxZU52QUc1N2JITmRzSzd4UFNXMzBWY3R3T0cyQjM0cS1BdWJMa01aVkF0bThxVVNIY3U3OF9MQzVSc2g0TjNhZ1dDdzBZT05VSG5fS1BlUtIBxgJBVV95cUxOZnk3Rm9JZUg4ODlIX3Nmc0Z6eFROUDJtdmd0dlBIM053TzkzSzJDSmJVQWVHSHhBUTJ5bHlDOVR0eHUtUDNKUk5fNXpsNFRraWM4NEc0cW5lMlN0S1NTR3JpUy1PN2Q3Y0lUeWxIQmJ1bGhFd2dMNENFMjAwUThrdjdSb1otNmZ3N3hMMExPUVMwMG4zNDEyVzdUMG9VYjJ3bDFHdnRqYnVZUTVRRzgwb1cxemFmTTREaXZPNDFEVldLcFVXTWJJWnRjWXpYLWhvOF91VmhnVGhRZEhLVTd1T3V0bkV3U1U5aEhsUHZWbFJraGNSWHlBalpHa0trYVBCemRGMTZWb0VnQzg3M0JOZ0dubS1QcVJiOHZPQ2o3dzA1T3pqR280OFI2Y2FXUWxfXzFBa3ktR2NOR3JzTkFwZjlXV1Nsdw?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5"
     },
     {
       "headline": "Expanding our safeguards on AI research - Anthropic",
@@ -54,7 +74,7 @@
     {
       "headline": "Meta's AI ambitions circle back to advertising - Axios",
       "source": "Axios",
-      "timestamp": "2026-12-19T00:04:25.000Z",
+      "timestamp": "2026-12-19T00:09:24.000Z",
       "impact": "LOW",
       "category": "ecosystem",
       "summary": "Meta's AI ambitions circle back to advertising &nbsp;&nbsp; Axios",
@@ -62,22 +82,12 @@
       "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5"
     },
     {
-      "headline": "From better models to faster inference with Etched - OpenAI",
-      "source": "OpenAI",
-      "timestamp": "2026-12-18T22:28:49.000Z",
-      "impact": "HIGH",
-      "category": "models",
-      "summary": "From better models to faster inference with Etched &nbsp;&nbsp; OpenAI",
-      "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5"
-    },
-    {
-      "headline": "Brookhaven, Microsoft Azure Test AI Agents for Lab Data - ExecutiveGov",
+      "headline": "Brookhaven, Microsoft Hackathon Yields AI Agents for Synchrotron Data - ExecutiveGov",
       "source": "ExecutiveGov",
       "timestamp": "2026-12-18T22:26:19.000Z",
       "impact": "LOW",
       "category": "models",
-      "summary": "Brookhaven, Microsoft Azure Test AI Agents for Lab Data &nbsp;&nbsp; ExecutiveGov",
+      "summary": "Brookhaven, Microsoft Hackathon Yields AI Agents for Synchrotron Data &nbsp;&nbsp; ExecutiveGov",
       "whyItMatters": "Microsoft Azure AI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS1BWQnFaWTRod0NWY1U4OHd5ZDF1N3pEMDc3aFAxNGp3eEp1bmNJS0hBalNzWEtSbWVaLWtNUUVQU0hJdHZwR0xDVmpfNElpUHZLVWtzdUkta1JwTUd5TXVWWTd3MWFuaFZ1X3NIT0hUVThRUGZ1bEpILTJlaWRtVlY2eWlsWEpmZFBVQ0FGVE1zY21aQVZJ?oc=5"
     },
@@ -92,36 +102,44 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5"
     },
     {
-      "headline": "Gemini Helium: fast AI for high-volume workloads - blog.google",
-      "source": "blog.google",
-      "timestamp": "2026-12-18T16:35:20.000Z",
+      "headline": "Anthropic market cap tops $2 trillion as stock soars to record high - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "timestamp": "2026-12-18T22:10:09.000Z",
       "impact": "LOW",
-      "category": "models",
-      "summary": "Gemini Helium: fast AI for high-volume workloads &nbsp;&nbsp; blog.google",
-      "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5"
-    },
-    {
-      "headline": "Anthropic Stock: Key Dates To Watch, Starting With Monday’s Nasdaq 100 Entry - Investopedia",
-      "source": "Investopedia",
-      "timestamp": "2026-12-18T10:00:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Anthropic Stock: Key Dates To Watch, Starting With Monday’s Nasdaq 100 Entry &nbsp;&nbsp; Investopedia Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts &nbsp;&nbsp; The Motley Fool Anthropic analysts take many paths to non-enlightenment &nbsp;&nbsp; Financial Times",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOM3lTZ21KT0dteGZuTlh0bFlfdUg4bFh6RXh4RDdPWUcyNHd5S0JOMlZVMnlGNlZQdkx2NHBNRTRIUGdUd1ZWMWE2YkJQUy1JaTZSM29BeHU3akxkck9hZ1BlR2MySWJwRWJybXhDeHBOSXBTbkVyUXhfQVVjUVlTR2NVYVUwdjZnejdaMS1Bak8wZDJ4UTltMDA5bEhVVUhfUHkweDVHdWxBUTBpR1ZOLVNVYlpkTGM?oc=5"
+      "category": "market",
+      "summary": "Anthropic market cap tops $2 trillion as stock soars to record high &nbsp;&nbsp; Yahoo Finance Anthropic is set to join the Nasdaq-100. The shares should be in demand &nbsp;&nbsp; CNBC Here's How Much Anthropic Stock Will Be Worth by Year-End 2027, According to Wall Street Analysts &nbsp;&nbsp; The Motley Fool",
+      "whyItMatters": "Anthropic item may shift vendor pricing, buyer expectations, or stack selection.",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPNkM0M1ZsQUVVanRybHpXR2ZHckMyOEtRVDVfZFBxRGFQY0pMMnVjUUh0OVZMMldhQU95QU5fXzVNMUxzdTJRcEhpaVUtbElqUjdWLTRkS3ZqUHBIWkJIbEhTSjBrV09WZFozQkkxRUNXRm9oN0RwM2t0MVZ4YTRWSU1NdHdlcm1yb2trTU1iZkZxcld1alhBY2VqTERPUk9Qdmd6YS1MV0FPWHpFa05yY0E1bjNEVGRYcWM4UzQtTUE?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial - Financial Times",
-        "source": "Financial Times",
-        "timestamp": "2026-12-19T05:00:20.000Z",
-        "impact": "LOW",
+        "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety - NPR",
+        "source": "NPR",
+        "timestamp": "2026-12-19T10:00:00.000Z",
+        "impact": "HIGH",
         "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40aXpsNTNER0pGaGNUcWtSWl9DcmVQQXY1TjhpMDdDUWxwd242eDF5OGpKTm5YTkh2anFHRU5zZ0dLblBNNTZUTEl3MlJYUTg2VktHQm1IMXVyUDFYWmplQ19rUWxYR2pfN2lvSXNGOFI?oc=5",
-        "summary": "‘The truth is too ominous for our brains’: Simon Rich on his OpenAI movie Artificial &nbsp;&nbsp; Financial Times"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObVRwNFJPTzZWeU1KTnp0MXJuZm5ibWJHQnloQlR2S0Z1d19pQ1pzelY5WHRlLXR1elRpblU3THdzM1d0bXJxSWlnVmdIREkzeGlXU1Jsb2ZKVk02bEJnWmRhc2tFSElaT1Y1amRmN01oSHVUY2twR1JwckcwVHRwXzlNcUhwNnNoUWRvZVBkWC1Td01hRGJCZg?oc=5",
+        "summary": "Former employees say OpenAI and Anthropic prioritized winning over safety &nbsp;&nbsp; NPR"
+      },
+      {
+        "headline": "Anthropic says its next Opus will block LLM pretraining research - Digg",
+        "source": "Digg",
+        "timestamp": "2026-12-19T08:51:01.000Z",
+        "impact": "WATCH",
+        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE90TFBVRTl4QXhpVUxTTzNoM1BjWXJzZVdHcFY1SjI3QU56eGwxdzV1YW90Tmx3elJmWC0xSWdXVkh5Zw?oc=5",
+        "summary": "Anthropic says its next Opus will block LLM pretraining research &nbsp;&nbsp; Digg"
+      },
+      {
+        "headline": "Anthropic expands Claude safeguards on AI research - Reuters",
+        "source": "Reuters",
+        "timestamp": "2026-12-19T05:19:09.000Z",
+        "impact": "WATCH",
+        "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+        "summary": "Anthropic expands Claude safeguards on AI research &nbsp;&nbsp; Reuters"
       },
       {
         "headline": "OpenAI Says Its Researchers Often Can't Tell What Their AI Tools Decided, Even On Key Choices - HuffPost",
@@ -133,13 +151,13 @@
         "summary": "OpenAI Says Its Researchers Often Can't Tell What Their AI Tools Decided, Even On Key Choices &nbsp;&nbsp; HuffPost"
       },
       {
-        "headline": "Google DeepMind's AI 'mind-reader' Neel Nanda quits; says: This is not just about Google, and warns AI ma - The Times of India",
-        "source": "The Times of India",
-        "timestamp": "2026-12-19T04:31:00.000Z",
-        "impact": "LOW",
+        "headline": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ - Gizmodo",
+        "source": "Gizmodo",
+        "timestamp": "2026-12-19T04:02:57.000Z",
+        "impact": "HIGH",
         "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNUnlXX0kxczlDN2tseFluVUhQN0tLZDVzWXFUSzN1ZnFCQlBHNTVKOTRwdERVbTg3eVBfWmRrN0M4b0xvdjZONmM2VUVpSVB4RWRheXhwSzdSN1p1akpzenhUTGZqMnlaWG9KS09nb2loczNmVTZabzhyblUtT1d5YmwzcFBkYUM0c0p1Y0p0bzhqYktrWFdRMDZvWEY0QWEzd2hoRWFnR3c4WnZoVnNOcGhNZGkwamtyb1ZXZHJXRzgydlVaNXVxVWhwTGZzQlpTR3BpZTNQYnNZTXVMdkdPMGJvYWE1TFgtMGRBWXc2MzYxZU52QUc1N2JITmRzSzd4UFNXMzBWY3R3T0cyQjM0cS1BdWJMa01aVkF0bThxVVNIY3U3OF9MQzVSc2g0TjNhZ1dDdzBZT05VSG5fS1BlUtIBxgJBVV95cUxOZnk3Rm9JZUg4ODlIX3Nmc0Z6eFROUDJtdmd0dlBIM053TzkzSzJDSmJVQWVHSHhBUTJ5bHlDOVR0eHUtUDNKUk5fNXpsNFRraWM4NEc0cW5lMlN0S1NTR3JpUy1PN2Q3Y0lUeWxIQmJ1bGhFd2dMNENFMjAwUThrdjdSb1otNmZ3N3hMMExPUVMwMG4zNDEyVzdUMG9VYjJ3bDFHdnRqYnVZUTVRRzgwb1cxemFmTTREaXZPNDFEVldLcFVXTWJJWnRjWXpYLWhvOF91VmhnVGhRZEhLVTd1T3V0bkV3U1U5aEhsUHZWbFJraGNSWHlBalpHa0trYVBCemRGMTZWb0VnQzg3M0JOZ0dubS1QcVJiOHZPQ2o3dzA1T3pqR280OFI2Y2FXUWxfXzFBa3ktR2NOR3JzTkFwZjlXV1Nsdw?oc=5",
-        "summary": "Google DeepMind's AI 'mind-reader' Neel Nanda quits; says: This is not just about Google, and warns AI ma &nbsp;&nbsp; The Times of India"
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMlJHV1Z3VGZJTWg3b1lBaF9Gb0pPbHl2WFFrWW9DbkRUZlp1Q0NDV0dpdXp3QkdjazBCa3JiRk1oU1hBMmNsVXFveHhuQVVRSEI4SXpNRXk1bFRMNFU2LWk0UXJuTGRTODUycXNsS3ZYc0w1MTFGd2lBR3RMczNlQjJhU1k3UEFaUExMaXZR?oc=5",
+        "summary": "Google DeepMind Safety Researcher Resigns, Warns of ‘AI Chernobyl’ &nbsp;&nbsp; Gizmodo"
       },
       {
         "headline": "Expanding our safeguards on AI research - Anthropic",
@@ -149,32 +167,14 @@
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
         "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
         "summary": "Expanding our safeguards on AI research &nbsp;&nbsp; Anthropic"
-      },
-      {
-        "headline": "Meta's AI ambitions circle back to advertising - Axios",
-        "source": "Axios",
-        "timestamp": "2026-12-19T00:04:25.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1FbEtFOWVUWkxSWWJHSUpTanNyTm91VnhwRzlSVUhsZnJxdTZLV0c3bUNUWWg2dTFoUWtaemVTT3NfWi1fTmV3eDhjcHVFNTE4OWszVWE3TFFISWlLSUJwMEw5RnpwZmFMcW1qX042ejU2X0Q2?oc=5",
-        "summary": "Meta's AI ambitions circle back to advertising &nbsp;&nbsp; Axios"
-      },
-      {
-        "headline": "From better models to faster inference with Etched - OpenAI",
-        "source": "OpenAI",
-        "timestamp": "2026-12-18T22:28:49.000Z",
-        "impact": "HIGH",
-        "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUcUxiVlhqSDZiRFUxb3RGdmdYajdFMUxrYjJ0QWg5b0RLWlQ4SDY4V1dXeVZFVndVNnVYdjJNemxWWGxZalFRSUpNN1VHWWUybVptZmwyQUEtTUk5QTJiVFRVbDM?oc=5",
-        "summary": "From better models to faster inference with Etched &nbsp;&nbsp; OpenAI"
       }
     ],
     "whyItMatters": [
       {
         "topic": "Anthropic",
-        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
-        "urgency": "WATCH",
-        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
+        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
+        "urgency": "LOW",
+        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
       },
       {
         "topic": "OpenAI",
@@ -184,9 +184,9 @@
       },
       {
         "topic": "Google DeepMind",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "Microsoft Azure AI",
