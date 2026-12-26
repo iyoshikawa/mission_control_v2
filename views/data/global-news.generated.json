@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-26T16:00:54.098Z",
+    "generatedAt": "2026-12-26T20:38:35.178Z",
     "refreshCadence": "hourly",
     "sources": [
       "https://news.google.com/rss/search?q=when:1d+shipping%20OR%20Suez%20OR%20Red%20Sea%20logistics%20(site%3Areuters.com%20OR%20site%3Abloomberg.com%20OR%20site%3Aft.com%20OR%20site%3Aapnews.com%20OR%20site%3Awsj.com%20OR%20site%3Anikkei.com%20OR%20site%3Acnbc.com)&hl=en-US&gl=US&ceid=US:en",
@@ -12,15 +12,48 @@
   },
   "newsFeed": [
     {
-      "headline": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city",
-      "summary": "PODCAST: Ukraine truce ends, US warship off Cuba and couriers in Russia’s coldest city &nbsp;&nbsp; Reuters",
+      "headline": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+      "summary": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed &nbsp;&nbsp; Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-26T15:25:40.000Z",
+      "timestamp": "2026-12-26T19:23:37.000Z",
       "impact": "HIGH",
-      "region": "Europe",
+      "region": "Middle East",
+      "category": "conflict",
+      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5"
+    },
+    {
+      "headline": "Heavy snow batters Japan’s Sapporo, disrupting transport",
+      "summary": "Heavy snow batters Japan’s Sapporo, disrupting transport &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-26T18:44:51.000Z",
+      "impact": "HIGH",
+      "region": "Japan",
       "category": "shipping",
       "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUDh2dEFuaFF0bzY3Ty1nVlpSZXFWZVd1Si1SRV9iUXFVbTFpS0lwZGpOTEw2cXdsS0FJUEpZanp3cFhRYktWQjdMOENndk9jMUw4STN1SThCVzktbC1qeFlmTnRJdjJhd0loN3VvLU5mekczYlJVSEtRRGl1TGlnS1EzTmJGRmwwSmFDYlZsdDdsVERjUGo0QVc3MzlicldOS3diNVpkTVA4TDk1Y2xTeE96OA?oc=5"
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91YWhrTVJfMHZWaV9ZNTNhLXBaaEdrUGhZaTBnQ3JTRWpZblVNLTZZQjdMYnpYYVd3eVA1VGNzSTluN0pERERGRmZyNDNZUFc0LVhvQ0I0alJUTHJUTjRocW4zMlhfd00?oc=5"
+    },
+    {
+      "headline": "Zelenskiy warns Russia may launch 'massive attack' before New Year",
+      "summary": "Zelenskiy warns Russia may launch 'massive attack' before New Year &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-26T18:14:07.000Z",
+      "impact": "HIGH",
+      "region": "Europe",
+      "category": "conflict",
+      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE50am9UZ1NfclJ6b0lFQnBrNzFISGp0cnYtWVZxLWN5M2o4LVlVV1VNQ3pIeGNycGtnMXdlSGFLRUpqMVY3dm8yOVgtWFI0UC1abi1QXzA2THZ0OFVBbjRSRlhuQ29IdEU?oc=5"
+    },
+    {
+      "headline": "Hezbollah supporters block airport as anti-government protests resume",
+      "summary": "Hezbollah supporters block airport as anti-government protests resume &nbsp;&nbsp; Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-26T16:45:01.000Z",
+      "impact": "HIGH",
+      "region": "Global",
+      "category": "shipping",
+      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAxM0dOMmhLRmRrVmlzbFZjM2VyOF9QWEQ3c25SYk1rVmtYc3lmNVpkOU5Mbm56VFl5aDZiSmpkYTlJZ2JDQ1lCaThNeGdRdWtoYVQ5QUJvZC14UjJ1aUVTY2NYenR5U2M?oc=5"
     },
     {
       "headline": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF",
@@ -56,17 +89,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxNVlFjOUxPQUhINmJXQ1dXblBsQ0N5RTREMmxwOXE2eXZRVUh2bE1yZGNNTk91dGhUV3hYblF0Q1VUR1JESkpVMkkxTjEwUzdwaDdTMjVuT0ptSGUwOTR6aXNYWmJJaWFpSmdWSTROR2s4S1ZBdkF6dXVmWFRzXzhyQk95eFRKZGpvN0hSQVdvb2lOdGFNQ2pyclVLTW5wVFdZUk9OdWY1QVp3YWpZSXZ5Y0plUmRBTW8tTkVMbGUwN09Femx3SnJUT0ZEeDl2LUE0dU1CX0tGaDJ5d1JsWnJPOVYtaFFNRTBjQTJGTTZ0YXhRSkxIdjB4WlRXZW9wdmlwS0lGbklLRU41aXNqTkN1ZDJwMVBTZEFZQ3lNcmFBc3o4VVF5R3JwYg?oc=5"
     },
     {
-      "headline": "Cars torched in Bangladesh as ousted Hasina supporters await her return",
-      "summary": "Cars torched in Bangladesh as ousted Hasina supporters await her return &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-26T11:42:43.000Z",
-      "impact": "HIGH",
-      "region": "Global",
-      "category": "shipping",
-      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zZHl4UmxqeTR2OWxmb01BeXZodEgtN0JWWUlUWTlaXzVkYUlNNHJMY3VON1drek9zbEtOVDFZaElScUNYS05QWDU1RVpOZGF2anl2Zl9VTVBuQ3RheWRsMzRYMEVuRGM?oc=5"
-    },
-    {
       "headline": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage",
       "summary": "Pakistan shuts down Al Jazeera operations over Barrick mine attack coverage &nbsp;&nbsp; Reuters",
       "source": "Reuters",
@@ -76,28 +98,6 @@
       "category": "conflict",
       "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWlpPY2NjTjI1OXlKR0Rack5HWmVaUVhIajhkNWNabkQ1Ull3dmdQUnFFZTI3SHQxanExZ3dqaVR1amo3WkhDcWVUM0NVbGYtTEwwT19zWlF0TU9PNGpGYm01T2x3SHlsX29vUmcydnlUSW1KQjZuZEpqVDFUX2daRmV1NHRCNjhxQk5VZk9QcVQyTV9KYzFGcUFRbzJhWVNmS0NOaFJ3WEFBNUVpcVNrZ25hbUVfTlBDaGNuQ3k0dER3cDltbWZCT2FDMUxCZTg?oc=5"
-    },
-    {
-      "headline": "Christmas stars light up Kyiv as hundreds march during ceasefire",
-      "summary": "Christmas stars light up Kyiv as hundreds march during ceasefire &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-26T10:56:03.000Z",
-      "impact": "HIGH",
-      "region": "Global",
-      "category": "conflict",
-      "whyItMatters": "Geopolitical escalation can spill into supply, energy, and operating risk quickly.",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DX3QyYjFYQ0tFdzNFYjBLeVM0UzgwSzZjWjdSMWtzVWRSZFJ1WlZOWU1iZ3NkbFBaRzFaeE5yR3V4UVpHc1d5S2g0TFQ3NlQzdlROaTZ0TF9kSG40aVMtYkZ5MTNOVkk?oc=5"
-    },
-    {
-      "headline": "US Navy warship spotted off Cuba as tensions rise",
-      "summary": "US Navy warship spotted off Cuba as tensions rise &nbsp;&nbsp; Reuters",
-      "source": "Reuters",
-      "timestamp": "2026-12-26T06:23:30.000Z",
-      "impact": "HIGH",
-      "region": "United States",
-      "category": "shipping",
-      "whyItMatters": "Watch for delivery delays and freight-cost pressure on hardware or imported goods.",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9XR0d6cXlwYzBVeGlLOUlhSmpQVUd3SnVZUXp2cmZRcF85d0pxVE9IOU8yTEFNWVNuV2RYaVFCYjBzZUg0WnMzZE50YW9jbDVldjEzYzU2Y3NnNF9YanE2LXZIaWk5WkFPazVaNDlwQldqTnph?oc=5"
     }
   ]
 }
