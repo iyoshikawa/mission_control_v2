@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-27T19:29:46.054Z",
+    "generatedAt": "2026-12-27T23:35:04.490Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,24 +12,44 @@
   },
   "newsFeed": [
     {
-      "headline": "Sam Altman's Apparent Doomsday Bunker Reportedly Got Bigger - Gizmodo",
-      "source": "Gizmodo",
-      "timestamp": "2026-12-27T18:17:46.000Z",
+      "headline": "Google rolls out Gemini safeguards to curb cryptography risks - Reuters",
+      "source": "Reuters",
+      "timestamp": "2026-12-27T21:37:46.000Z",
       "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Sam Altman's Apparent Doomsday Bunker Reportedly Got Bigger &nbsp;&nbsp; Gizmodo",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHdkRDZtWTMwakNKV2lDM0hwRG9vMXJiQmY5NE9Yd29YZnRra2czT3dNcUpGZHgwY1ZtV1lzdHVKTzZBQWRiX3V4X0F6RGI0bmhMQjBJUFZFdFY2SXJrTHhZLWhKaHd6UlJKMnpNVFBGQUgxSVlMQVdyV0E4N0R0cEJWQUJCRUZIN3RlX0VoRzR1cGN0Vy1vNWhNVkdjaThDNWg4am1tampIUQ?oc=5"
+      "category": "regulation",
+      "summary": "Google rolls out Gemini safeguards to curb cryptography risks &nbsp;&nbsp; Reuters",
+      "whyItMatters": "Google DeepMind item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5"
     },
     {
-      "headline": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good - Engadget",
-      "source": "Engadget",
-      "timestamp": "2026-12-27T16:15:00.000Z",
+      "headline": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI - Business Insider",
+      "source": "Business Insider",
+      "timestamp": "2026-12-27T19:34:00.000Z",
+      "impact": "WATCH",
+      "category": "models",
+      "summary": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI &nbsp;&nbsp; Business Insider",
+      "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5"
+    },
+    {
+      "headline": "Dedicated cryptanalysis safeguards for Gemini - Google DeepMind",
+      "source": "Google DeepMind",
+      "timestamp": "2026-12-27T14:53:54.000Z",
       "impact": "LOW",
       "category": "models",
-      "summary": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good &nbsp;&nbsp; Engadget",
-      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5"
+      "summary": "Dedicated cryptanalysis safeguards for Gemini &nbsp;&nbsp; Google DeepMind",
+      "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg?oc=5"
+    },
+    {
+      "headline": "The AI that uncovered more than 130,000 security flaws - Scientific American",
+      "source": "Scientific American",
+      "timestamp": "2026-12-27T11:00:00.000Z",
+      "impact": "LOW",
+      "category": "regulation",
+      "summary": "The AI that uncovered more than 130,000 security flaws &nbsp;&nbsp; Scientific American",
+      "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5"
     },
     {
       "headline": "Meta AI Chief Officer Impressed By Muse Concept Video, Invites Designer For Interview - NDTV",
@@ -40,6 +60,26 @@
       "summary": "Meta AI Chief Officer Impressed By Muse Concept Video, Invites Designer For Interview &nbsp;&nbsp; NDTV",
       "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSGdaXzBJd1ppZUFrNmk2V3RMdVNHVVdxWEl5aFpZZUlBVE5Cb2Rnb0dHd2c1NkNKSUlxZV9XZzg4Y1cwcFp2YTk1akI2RWNhRkN4MnBzSDVYbU1hZEhIdGV1bk5obndoY2ZUMEdqNmtTbmg5V2tfSVJRck54RTZKMHhNX2tJMXVWY21tMlFpU25Va2dza0ZzZWgxYnZWUENZaU44aTBndUNvQmJ5VkdiRUtnVEl1MUxpcXd2RVdxa9IBxwFBVV95cUxPc2Q1RlFHVHRKTzRkczc3UUVsWFg3TkpwT0V4aEJMNE1QNzFqUkdPTGxoOXdSZDJpRnVXOUc5bGJfRmdUTjRVU2IzTDZjTXBRVzlFakFoM00ydGNBWHEtMWVPNkFoem9wSnNJRUdRQkZJcVNKZ1BhODVnSlIxXzE0RHVzNEUtb2pRM3JBN0F2RHU4OUp5YzNLcm0xWktkSFY4UnZ4QTRMczNUd3BKUnZ1NVlfSjQwSVVQbzNlOGlMMHI2RmFYNE9z?oc=5"
+    },
+    {
+      "headline": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem - The Decoder",
+      "source": "The Decoder",
+      "timestamp": "2026-12-27T10:45:24.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem &nbsp;&nbsp; The Decoder",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3R5bHA0YzVxRnZBcGxuUVFoaHU0bVdTV3gwU1dlc2tZLTY2VGpqc21KVWxWMG9ZX1FoNFdnWjBEZUliNFFMRk95V3BSRDJJMEJQcnEwWDRxZEE5VU9FMldGRkppY3dnRnRFdkVneWFzU1J2VTB1czJBbzBIRFBLRUhkaGNlSE91Z0pnZHd2NlEzSU9DYUVnZnR0bDlVZWkyU0N6WnpGV2lKZzdpZGc?oc=5"
+    },
+    {
+      "headline": "It’s Official. I’m a Widget Guy Now - WIRED",
+      "source": "WIRED",
+      "timestamp": "2026-12-27T10:30:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "It’s Official. I’m a Widget Guy Now &nbsp;&nbsp; WIRED",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHY4MTRuTjBMXzh0dTV5NmJJRzJxVl9FYVliX2dqTDNBTVFkQm5JdDFUYmp5QUNFVlpBVXhUQ190OGJBMEt3NlVxRS1kVnZlOF9NcjdpNmh5elhqOXJTQzFKT3NJLUhuOFFaUWZvaG4ycTQ1VU9nLTlncVhSS29HZXJaNFU?oc=5"
     },
     {
       "headline": "2027 AI Investment Outlook: Microsoft and Hyperscalers Face Monetization Test as Azure Capacity Lags - Windows Forum",
@@ -70,67 +110,45 @@
       "summary": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide &nbsp;&nbsp; Scripps News",
       "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5"
-    },
-    {
-      "headline": "North Texas veterans with vision loss turn to free AI glasses - Dallas News",
-      "source": "Dallas News",
-      "timestamp": "2026-12-26T19:05:43.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "North Texas veterans with vision loss turn to free AI glasses &nbsp;&nbsp; Dallas News",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMFFQUF85VlNWVXNpV0F5UGZmVHZQZ051Q1QzeGludVJSMHRmTWcwR0YyWlNjYVRWRGFreWNWck9IV0xVVjhLRl9DdDdHMGhtWV9hY3FLNXZ2MFpuY25HRVg4NnNqMnptcmd2MW1aUjlaV0JOaXdweU9zZDl1anNYWmE4cWJWazB2NWtvaWR3eXc3dVA2a1BCaVdpd0ZDOVVu?oc=5"
-    },
-    {
-      "headline": "Meta planned to scan and destroy millions of books for AI, court docs reveal - Lee News Central",
-      "source": "Lee News Central",
-      "timestamp": "2026-12-26T16:30:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Meta planned to scan and destroy millions of books for AI, court docs reveal &nbsp;&nbsp; Lee News Central",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNclpwaU0taUVia3BOaXZnUUstVy1vcklQeUJ3dkgtaTBtNlBSckxHbHc1aUw0UUdFUWZ0UDA3RGZtY0piRGxXYmxPaUxGWXZ1WmdZTWdHOEpmM293LTJmSW1OazM4NXg5c2lpRjZQSi02WEF5SlRZS2VzQmZQYVc4eUplTlMwMEIwT2FHUG5Od3pwSXpUd29QT0Y2VTZyV2lyRHFBSlpmYWdiWUJsWUhnZkNsc0Zab0JfNmFqS0d6WWxCR3JjajhLeVMxR013TnBKU3MwMWlCRGdUdl9xYTRjajJFOVJWbkswM3BKeDgteXNVZDlHTTBPZDhOYkwyRFNhY3JN?oc=5"
-    },
-    {
-      "headline": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\" - Futurism",
-      "source": "Futurism",
-      "timestamp": "2026-12-26T11:50:00.000Z",
-      "impact": "WATCH",
-      "category": "models",
-      "summary": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\" &nbsp;&nbsp; Futurism",
-      "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWGRCR0xyNUswLV9TWVpXVHhqdFpSSEpLdUFvTDlBM2p4NEFKeXQ3US12cS0tLVhVR25jWV9VVlRKUXFpWkFRNmlsSnFVQm1XTWs3cm4xTzRTRndkWUd1cmdJcDU2VFJDMzFtT01EUUZPTGxLS1JHX0JqZXFtVVFDRUhvR2lBWmRUMjVHQnZBZUZBVGgwLUhsREptV3FBQ1lQV3c?oc=5"
-    },
-    {
-      "headline": "2026 was the year AI pace-quitting became a thing - TechCrunch",
-      "source": "TechCrunch",
-      "timestamp": "2026-12-25T23:25:29.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "2026 was the year AI pace-quitting became a thing &nbsp;&nbsp; TechCrunch",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQM3hGOENucW0xaGxGMktuMzB4el9GaWV5eXh5b0FDc2JkNTlmYTFlT1RBRnlqQUZIZ2pzcU1McjM4bGZ6THluUDJmdkd6VGdxWF9WSUpIRk01Yl9XdFNFV3Y0VnByNFRhQ0lseno5Q2kyR0NGdnVmUUh5eTk0YWNNNnc0SlVOTW9Lc3BmRw?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "Sam Altman's Apparent Doomsday Bunker Reportedly Got Bigger - Gizmodo",
-        "source": "Gizmodo",
-        "timestamp": "2026-12-27T18:17:46.000Z",
+        "headline": "Google rolls out Gemini safeguards to curb cryptography risks - Reuters",
+        "source": "Reuters",
+        "timestamp": "2026-12-27T21:37:46.000Z",
         "impact": "LOW",
-        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSHdkRDZtWTMwakNKV2lDM0hwRG9vMXJiQmY5NE9Yd29YZnRra2czT3dNcUpGZHgwY1ZtV1lzdHVKTzZBQWRiX3V4X0F6RGI0bmhMQjBJUFZFdFY2SXJrTHhZLWhKaHd6UlJKMnpNVFBGQUgxSVlMQVdyV0E4N0R0cEJWQUJCRUZIN3RlX0VoRzR1cGN0Vy1vNWhNVkdjaThDNWg4am1tampIUQ?oc=5",
-        "summary": "Sam Altman's Apparent Doomsday Bunker Reportedly Got Bigger &nbsp;&nbsp; Gizmodo"
+        "whyItMatters": "Google DeepMind item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNdjF2RVdsdlg0TVhHUHo1cmt3aWZzQzkzOEl5U2NEd0V6MXhZdFd0bFk4akVBUElNOUhRaFJVUGQ5ajBwUHVFcGFMNEFRbmhPZ1U5UDl1dXFRUGQ4ZGxOaGRMMXdjOUNaVjNGRzhpdThES0dvdERWOEtnX1pFX09IVmlnRE83di1PMGNQNmFGcXNwQU9hVnJGbmJPSGRTQTJ4ZGxXb20tV21HWDBYZEFucg?oc=5",
+        "summary": "Google rolls out Gemini safeguards to curb cryptography risks &nbsp;&nbsp; Reuters"
       },
       {
-        "headline": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good - Engadget",
-        "source": "Engadget",
-        "timestamp": "2026-12-27T16:15:00.000Z",
+        "headline": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI - Business Insider",
+        "source": "Business Insider",
+        "timestamp": "2026-12-27T19:34:00.000Z",
+        "impact": "WATCH",
+        "whyItMatters": "OpenAI item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN05mUFdPSlM5ME1CNG1aLVAwdjhnWDNPY2l2RUFmTi1QQmp5ekRaeFJ3NkhOYzdrX2R3YXlpaFh3ZWVVWFlpNVNMWFZJUS1xQ1gzakJoU2lOWlpaOS1wSWRSVXN6a3hOeWtxMWRycHlYV2tBeER2bXNnTEJzT2FmaU9IS1FQQzlqQzlINTVsdVdiaEVOMDNtSHQ0QmJIbmwySFd0SXpPemxXeFBSZGJV?oc=5",
+        "summary": "Google restricts cryptography research on Gemini, joining Anthropic and OpenAI &nbsp;&nbsp; Business Insider"
+      },
+      {
+        "headline": "Dedicated cryptanalysis safeguards for Gemini - Google DeepMind",
+        "source": "Google DeepMind",
+        "timestamp": "2026-12-27T14:53:54.000Z",
         "impact": "LOW",
-        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DSTE2aE5LZ2k0WGhZZThwcUZkM1A4OXlOQWJWeGVIc2dpVXo3QXYycUdlSnc0UkVrLVNEcGVtRlpCRkdVOEdQMl80WkVoT0NfbEg2Y21kQ2lCbm1jWFl3cUIzbWNUQi1CRGowemdSZnFrOWhwLXFlN0ZPUXBvQQ?oc=5",
-        "summary": "Claude May Seem A Little Meaner Than ChatGPT, But It's For Your Own Good &nbsp;&nbsp; Engadget"
+        "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVG9qZUYtQzluUU43cndfNThqZ3pmQml1ZWpmRWVmMkFRS3FfeGwxb2RtLVV5QmI4bWthLTJIOGVtWTE2UlRhRDRHcFMzMlAzeWZ6eVBlNWxnS1gwMFVsdnpLUkJ1Z1dWVzFhRFF4TnpoZUJ0cEZXbUNLZ0RhamRwUg?oc=5",
+        "summary": "Dedicated cryptanalysis safeguards for Gemini &nbsp;&nbsp; Google DeepMind"
+      },
+      {
+        "headline": "The AI that uncovered more than 130,000 security flaws - Scientific American",
+        "source": "Scientific American",
+        "timestamp": "2026-12-27T11:00:00.000Z",
+        "impact": "LOW",
+        "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjVyQ2x3d0dXczVxaUdlcHJOV1ZTdlIyMHMyNHBhWU9URXVOSWpidDNTUTlpbTIyRUtTTjd1QXU5Zkt0XzJ1WmtHT196UDNfai1iMDIxcjRxLUFzRHpsZHp4TVpBR2lHeWR4R28yeDB0NEZXZFJnY1dTMEx3UG5qVW1uT1RtZnBGZU9taXE0aUFLb2pKVy1JVlh1NGlXTHVsWjF3QXU3bEdEWU96dVE?oc=5",
+        "summary": "The AI that uncovered more than 130,000 security flaws &nbsp;&nbsp; Scientific American"
       },
       {
         "headline": "Meta AI Chief Officer Impressed By Muse Concept Video, Invites Designer For Interview - NDTV",
@@ -142,31 +160,13 @@
         "summary": "Meta AI Chief Officer Impressed By Muse Concept Video, Invites Designer For Interview &nbsp;&nbsp; NDTV"
       },
       {
-        "headline": "2027 AI Investment Outlook: Microsoft and Hyperscalers Face Monetization Test as Azure Capacity Lags - Windows Forum",
-        "source": "Windows Forum",
-        "timestamp": "2026-12-27T09:14:26.000Z",
+        "headline": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem - The Decoder",
+        "source": "The Decoder",
+        "timestamp": "2026-12-27T10:45:24.000Z",
         "impact": "LOW",
-        "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxONTNNakRXZ1paNVdwNHRmQUlrZnBpX0I4XzA3S0RabTFaQlRFdk94TTFjQ1dqYkNnNC0xS0pFd0JLcXVETF9WMWZ5UzlET3locTJneHhpOTI0YkhmTkRDMDdXT280ODdjeFJORXJMVGF0Uzl6SXdsb0JTWkZLc3BmbGtaMmt6eHhOTW1SNndaUjk2M1AzX2xNNVU5RzFlZUYza0pvTDREbEx5WHBPaXc1QkpHNmo3X2taZkhWMzZxWS1haEtLdkNiOGN4WFhfM2JBWjI0?oc=5",
-        "summary": "2027 AI Investment Outlook: Microsoft and Hyperscalers Face Monetization Test as Azure Capacity Lags &nbsp;&nbsp; Windows Forum"
-      },
-      {
-        "headline": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 - The Motley Fool",
-        "source": "The Motley Fool",
-        "timestamp": "2026-12-27T02:00:00.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUnhkRGNpTVJZbWZ1QU9CNHVmT1JkZmdRZ0NMU29GYlYxd3JVYk5EOWdhU2U3LWprTHkxUG9PSWN3cVBHdWgtWjE4UDQ0MlRwNVZtTWVubjZaNFA3LVIwaW1JTzJ4QUI0YWlxTFpSZlNVR2E3WlRSTk1VRG80VnJCVXdxRlJ6VzRoQW5rQlNMTGJlOTRVUVQtNzduTVhXS0JfcElHN2Nzc3lTU1gzWjl0VGp4OTNuTmYtSkNJbHVmcTU?oc=5",
-        "summary": "Here's What $500 Invested in Anthropic Stock Could Be Worth by the End of 2027 &nbsp;&nbsp; The Motley Fool"
-      },
-      {
-        "headline": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide - Scripps News",
-        "source": "Scripps News",
-        "timestamp": "2026-12-26T20:35:50.000Z",
-        "impact": "HIGH",
-        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaUxXbUt4dWVoRGxJYk5ubzNIX1hkUFhoVUE4US1ZTWMtcldTWXlQTWVPcGZWdkY3azcyWExha2puYkRrYlBSbGRrWVZZTEx1Zk5VaGhacU9PTnlwSi1UU0pVVUo0ekc3NlVpVjJsb1hsYjUxSU1JN1hQcWhKNHdzNndYbHRFeUZ3N3g2TVZTYlV3UXI5OXpWOFZWYmY0Y2JhZGNmNWhOa3hxRGNSdk1DbEZiZThaVjNqOTVmNV9WT2h0ZVRjVGNxb29Dd1hYeGpTcFNQSUh3?oc=5",
-        "summary": "Dutch court bans Meta smart glasses as privacy concerns grow worldwide &nbsp;&nbsp; Scripps News"
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOM3R5bHA0YzVxRnZBcGxuUVFoaHU0bVdTV3gwU1dlc2tZLTY2VGpqc21KVWxWMG9ZX1FoNFdnWjBEZUliNFFMRk95V3BSRDJJMEJQcnEwWDRxZEE5VU9FMldGRkppY3dnRnRFdkVneWFzU1J2VTB1czJBbzBIRFBLRUhkaGNlSE91Z0pnZHd2NlEzSU9DYUVnZnR0bDlVZWkyU0N6WnpGV2lKZzdpZGc?oc=5",
+        "summary": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem &nbsp;&nbsp; The Decoder"
       }
     ],
     "whyItMatters": [
@@ -184,9 +184,9 @@
       },
       {
         "topic": "Google DeepMind",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
         "topic": "Microsoft Azure AI",
@@ -196,8 +196,8 @@
       },
       {
         "topic": "Meta AI",
-        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
-        "urgency": "WATCH",
+        "assessment": "2 high-signal items in the latest cycle. Keep this provider on active watch.",
+        "urgency": "HIGH",
         "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       }
     ],
