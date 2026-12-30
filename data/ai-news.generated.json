@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T11:38:56.505Z",
+    "generatedAt": "2026-12-30T19:14:24.287Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,44 +12,74 @@
   },
   "newsFeed": [
     {
-      "headline": "Maybe that AI wedding that scared everyone wasn’t such a bad thing? - CNN",
-      "source": "CNN",
-      "timestamp": "2026-12-30T10:00:21.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Maybe that AI wedding that scared everyone wasn’t such a bad thing? &nbsp;&nbsp; CNN",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Eza3o3LXYzTjZ0bUxiVUNBWm1sMDRtSFBZa09kU0JiQlUtWWVSbGFKdEpLX01QdDdQS0Q0YVVOaUZIQWQwcHR5SzZ0VHc1S3B6bGpfOEVZY1dCamRjeHV3ZDVZbmRsWlVWcTdoVFh2dDI2NTNQV3B2bGVKRlVld3JCQnp6UVE?oc=5"
-    },
-    {
-      "headline": "AcroMeta advances AI commercialisation through Microsoft Azure OpenAI agreement - CXO Digitalpulse",
-      "source": "CXO Digitalpulse",
-      "timestamp": "2026-12-30T09:21:14.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "AcroMeta advances AI commercialisation through Microsoft Azure OpenAI agreement &nbsp;&nbsp; CXO Digitalpulse",
-      "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGFpd1JBbnhYNjJ3NEQ4X2gtaW5VZHU0SS0zWXN5Ym1EQ2pVRE4zRDdEQmttdTJiR05YZmxabjNvMWVpUDZvSlc4M3RHQW1pZC05MV9QMEpMRjIzSGRtb1Zlenp2VXpES0hXOEF2ZlMtUVdtMHZIbkhfZjFqOE10WnpyOFVGOWFhRUlIMFMySVJxRm9iQnhMVzdabFFFV0JfbUF3STFPSVllOVlaSE9IaHRR?oc=5"
-    },
-    {
-      "headline": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context' - CNN",
-      "source": "CNN",
-      "timestamp": "2026-12-30T06:54:04.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context' &nbsp;&nbsp; CNN",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5"
-    },
-    {
-      "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
+      "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
       "source": "Reuters",
-      "timestamp": "2026-12-30T03:48:26.000Z",
+      "timestamp": "2026-12-30T18:43:15.000Z",
       "impact": "LOW",
       "category": "regulation",
-      "summary": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports &nbsp;&nbsp; Reuters",
-      "whyItMatters": "OpenAI item may affect compliance timing, governance, or customer requirements.",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5"
+      "summary": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says &nbsp;&nbsp; Reuters",
+      "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5"
+    },
+    {
+      "headline": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+      "source": "The New York Times",
+      "timestamp": "2026-12-30T18:35:08.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught &nbsp;&nbsp; The New York Times SpaceX covertly used Anthropic AI to train Grok, New York Times reports &nbsp;&nbsp; Reuters Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok &nbsp;&nbsp; Yahoo Finance",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5"
+    },
+    {
+      "headline": "10 AI Predictions For 2027 - Forbes",
+      "source": "Forbes",
+      "timestamp": "2026-12-30T18:18:06.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "10 AI Predictions For 2027 &nbsp;&nbsp; Forbes",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVFpmQUozeDZFUUhZOGZFUzhGUThVVlNUbkhKeGJUQkRISFRtLTNzN05DSGl3OU1mMHhDVXpaVzZvcllIYTFHNTdRTHFzUDBNcWpORm5XcldMeXRhNFBzc2ZRanVaQkkzWXBQOWUzemhRQWt0VlBuZG14aElSemNlb2dB?oc=5"
+    },
+    {
+      "headline": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans - WSJ",
+      "source": "WSJ",
+      "timestamp": "2026-12-30T16:44:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans &nbsp;&nbsp; WSJ",
+      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGxvOXIxb2Rla1RLZDlwcHd6b2Y2eUtTSUZiN0pqanVQUU1tb3VaTDlwZXBfTnRUYTVmQ1RZTzhrcFFZRUhVTDFFOUFQQ3BuakFWSkZVSENLMVp1VlRDbXFVR3NJcW1pczlETGlUYlpkeDhpdkFmLTNNRkgwN3dDb2JFdmxaZTNCUU42MkFWN3FNZS0xcExzVg?oc=5"
+    },
+    {
+      "headline": "OpenAI’s chip guru considers going ‘full vertical’ - Semafor",
+      "source": "Semafor",
+      "timestamp": "2026-12-30T16:25:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "OpenAI’s chip guru considers going ‘full vertical’ &nbsp;&nbsp; Semafor",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTAwOTlndHNXODN5aUc2OUM0bnJVWE01X09BdC15TVp0NzZFMDViZWtzbGZLWE5sWmJoZlhkX2pyaFpvTXdVWGpURzF2aW1xbmhBSTlNWmNwQ2hjRDlvVmZMekpQZ1dCSEhqTjJwVEhvTmJfYVlRMFFOSlNaV2F2aS1Hakg0STRhYWphWUFNXzY1eG5s?oc=5"
+    },
+    {
+      "headline": "Microsoft Options Price a 35% Swing as Delayed AI Capacity Clouds Azure Outlook - BigGo Finance",
+      "source": "BigGo Finance",
+      "timestamp": "2026-12-30T15:43:36.000Z",
+      "impact": "HIGH",
+      "category": "market",
+      "summary": "Microsoft Options Price a 35% Swing as Delayed AI Capacity Clouds Azure Outlook &nbsp;&nbsp; BigGo Finance",
+      "whyItMatters": "Microsoft Azure AI item may shift vendor pricing, buyer expectations, or stack selection.",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vYjNHbXYzZ19ia2VBcDNoVGExRFg0TkozNG1DWW9Eejh3Y0cxUVprbjBfbFR6MmFsaVNoM1pOcklYODJfTWJNMmVFbmxTTm5Gb1dlRkt5cnZnRThsWnZHVndITG9ES3ZhVFQ0cEp0NkppX1RsR1E?oc=5"
+    },
+    {
+      "headline": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio - BBC",
+      "source": "BBC",
+      "timestamp": "2026-12-30T15:32:19.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio &nbsp;&nbsp; BBC",
+      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zYUxrRDdOeEdSTWFyVWNNVk9YQzFLY3VtaVNlRlphNFNQVjhSRFZONWJSQ0NjWWRxV2JYR2V6eEdSdmlvYVFpaHFMSm5tRGdwYmIyQnhZbTI4c28?oc=5"
     },
     {
       "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch - CNBC",
@@ -57,39 +87,9 @@
       "timestamp": "2026-12-30T03:26:00.000Z",
       "impact": "HIGH",
       "category": "models",
-      "summary": "Claude Desktop privacy backlash tests Anthropic’s safety pitch &nbsp;&nbsp; CNBC What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool &nbsp;&nbsp; Forbes Claude users are canceling in fury over Anthropic's hidden tracking tool &nbsp;&nbsp; Axios",
+      "summary": "Claude Desktop privacy backlash tests Anthropic’s safety pitch &nbsp;&nbsp; CNBC Claude users are canceling in fury over Anthropic's hidden tracking tool &nbsp;&nbsp; Axios Anthropic Pulls Hidden Tracking Code After User Backlash &nbsp;&nbsp; Bloomberg",
       "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5"
-    },
-    {
-      "headline": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It - Inc.com",
-      "source": "Inc.com",
-      "timestamp": "2026-12-30T01:29:32.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It &nbsp;&nbsp; Inc.com",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE9EX25zQ21YVFNmVHExUU9zVFBaNmk1NWZXamlnWGVFeU9fdUl1cVBqb2VjZVZhSGtxYXlYNXV5NmhfY3lDUk9BR3Bud2JVZWYtYUFEMEE4M1UxVVR3UzFrMDNNTWNtQWpZWHlNRFJxUnpScFJmNDE4N2lJUjJ4YVBjSHUwQV9sMjNrQ3JQQ2dGZTByWkIxWHdmc2tzRWRxSW9BOF92VDZiYkJiX0I5akhJdkcwbE9rMG51VkVBRFM5UQ?oc=5"
-    },
-    {
-      "headline": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books - WSJ",
-      "source": "WSJ",
-      "timestamp": "2026-12-30T01:00:00.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Inside Meta’s Billion-Dollar Push to Gobble Up the World’s Books &nbsp;&nbsp; WSJ",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5HR3VyT2lsVnoxWHd1VDlCYkh2dFY1RkJ5eTh6UWdzNFlrQ3d4ZW8yLTF0VXMwTW9mSEkwdHZQYmdRNHZLUVA3VVlEUHlBZFJOOGRTWFRCZ3pETVFBcW1EY2FhMGFEalRYRVY0a2NZeG5PWHVLeEswYk42eXQ?oc=5"
-    },
-    {
-      "headline": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News",
-      "source": "NBC News",
-      "timestamp": "2026-12-29T21:22:51.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Tech CEOs to testify in Democrats’ first major AI hearing for new Congress &nbsp;&nbsp; NBC News",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5"
     },
     {
       "headline": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant - The New York Times",
@@ -97,76 +97,76 @@
       "timestamp": "2026-12-29T20:42:51.000Z",
       "impact": "LOW",
       "category": "ecosystem",
-      "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant &nbsp;&nbsp; The New York Times Meta AI chief apologizes after using a slur to describe ‘stupid’ humans &nbsp;&nbsp; CNN Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces &nbsp;&nbsp; Fox Business Meta AI Chief Apologizes for ‘Totally Dumb’ Remarks to Founders &nbsp;&nbsp; Bloomberg.com Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report &nbsp;&nbsp; The Hill Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work &nbsp;&nbsp; The Verge At private retreat, Meta AI chief called humans ‘so stupid’ whom AI will supplant &nbsp;&nbsp; The Seattle Times Meta Chief AI Officer Apologizes for Using Slur at Private Tech Retreat: “Totally Dumb and Wrong” &nbsp;&nbsp; The Hollywood Reporter Meta's AI chief reportedly called humans 'stupid,' a slur, and said AI will replace them &nbsp;&nbsp; Mashable",
+      "summary": "At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant &nbsp;&nbsp; The New York Times Meta AI chief apologizes after using a slur to describe ‘stupid’ humans &nbsp;&nbsp; CNN Meta's AI chief apologizes for using slur to describe humans &nbsp;&nbsp; NBC News Meta AI chief apologizes for using a slur at a private event &nbsp;&nbsp; AP News Meta exec said AI tech will slowly hollow out ‘the entirety of human society’: Report &nbsp;&nbsp; The Hill Meta AI Chief Alexandr Wang Reportedly Called Humans ‘Retards’—Said AI Will Replace Us &nbsp;&nbsp; Forbes Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces &nbsp;&nbsp; Fox Business ‘Humans are so stupid’: Meta’s AI chief Alexandr Wang apologizes as the industry’s trust problem grows &nbsp;&nbsp; Fortune Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It &nbsp;&nbsp; Inc.com",
       "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONWpXdVlzc3p0OHNFSXFIM0U2dGY4N2JUdVdZYm9hS0VNYUdraTRncUZ0WUtMWEFrSk5EczM3SE9LWVRyZlhvWHVadnl4MW5KMnFtTWRubXUzTTN3cFN1ejRGbmVrVTg1Qy0yZWJtOFNSQll6YnBab1VMYWlRTUd4NEtpdmJZQQ?oc=5"
     },
     {
-      "headline": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model - Decrypt",
-      "source": "Decrypt",
-      "timestamp": "2026-12-29T20:34:57.000Z",
-      "impact": "HIGH",
-      "category": "models",
-      "summary": "FBI Investigates Hack That Stole Code From Google’s Most Powerful AI Model &nbsp;&nbsp; Decrypt",
-      "whyItMatters": "Google DeepMind item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUkkyNlA2VlVRQ0ptUjRfWFpIUlNyOWFlZl93bE1qdlVQbkx0UHpSQ1lsd2pWTnJLOWNYOG5pOUlDRXBZNzMybXk5N0E2VHJ5elZtUUZpRDNYQ1RuNE8wc2xHVTZvUUZDRktvRVZhRnluYW93b21QbWtKVTBGZ1hfc3lzZ3VsZ2lkQ2ZkTDluNU9VZw?oc=5"
+      "headline": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing - The Information",
+      "source": "The Information",
+      "timestamp": "2026-12-29T20:02:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Anthropic, OpenAI and Other AI CEOs to Appear at February Hearing &nbsp;&nbsp; The Information",
+      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnhqUVZDZzd6UzNFbmRMdjlsRUg5TnV6dXBpdUdFN1lsUmoxU3ZoUnpwUjkyVjV1R01ma0NKZHpua2lXZGRtcVZsVlhZeUJfQUN6UGctSzdQeVdXbk5UUm8wcDZfQnlwaXhWODRlVXhIWVVuWXc3QjhNSFprbENUeWQ5SHphbnU2c1hUYWxWbXNQc0E?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
-        "headline": "Maybe that AI wedding that scared everyone wasn’t such a bad thing? - CNN",
-        "source": "CNN",
-        "timestamp": "2026-12-30T10:00:21.000Z",
+        "headline": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
+        "source": "Reuters",
+        "timestamp": "2026-12-30T18:43:15.000Z",
+        "impact": "LOW",
+        "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+        "summary": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says &nbsp;&nbsp; Reuters"
+      },
+      {
+        "headline": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
+        "source": "The New York Times",
+        "timestamp": "2026-12-30T18:35:08.000Z",
+        "impact": "LOW",
+        "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+        "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught &nbsp;&nbsp; The New York Times SpaceX covertly used Anthropic AI to train Grok, New York Times reports &nbsp;&nbsp; Reuters Musk reveals long-term Tesla deal with Anthropic after report SpaceX secretly used its AI to train Grok &nbsp;&nbsp; Yahoo Finance"
+      },
+      {
+        "headline": "10 AI Predictions For 2027 - Forbes",
+        "source": "Forbes",
+        "timestamp": "2026-12-30T18:18:06.000Z",
         "impact": "LOW",
         "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY1Eza3o3LXYzTjZ0bUxiVUNBWm1sMDRtSFBZa09kU0JiQlUtWWVSbGFKdEpLX01QdDdQS0Q0YVVOaUZIQWQwcHR5SzZ0VHc1S3B6bGpfOEVZY1dCamRjeHV3ZDVZbmRsWlVWcTdoVFh2dDI2NTNQV3B2bGVKRlVld3JCQnp6UVE?oc=5",
-        "summary": "Maybe that AI wedding that scared everyone wasn’t such a bad thing? &nbsp;&nbsp; CNN"
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVFpmQUozeDZFUUhZOGZFUzhGUThVVlNUbkhKeGJUQkRISFRtLTNzN05DSGl3OU1mMHhDVXpaVzZvcllIYTFHNTdRTHFzUDBNcWpORm5XcldMeXRhNFBzc2ZRanVaQkkzWXBQOWUzemhRQWt0VlBuZG14aElSemNlb2dB?oc=5",
+        "summary": "10 AI Predictions For 2027 &nbsp;&nbsp; Forbes"
       },
       {
-        "headline": "AcroMeta advances AI commercialisation through Microsoft Azure OpenAI agreement - CXO Digitalpulse",
-        "source": "CXO Digitalpulse",
-        "timestamp": "2026-12-30T09:21:14.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRGFpd1JBbnhYNjJ3NEQ4X2gtaW5VZHU0SS0zWXN5Ym1EQ2pVRE4zRDdEQmttdTJiR05YZmxabjNvMWVpUDZvSlc4M3RHQW1pZC05MV9QMEpMRjIzSGRtb1Zlenp2VXpES0hXOEF2ZlMtUVdtMHZIbkhfZjFqOE10WnpyOFVGOWFhRUlIMFMySVJxRm9iQnhMVzdabFFFV0JfbUF3STFPSVllOVlaSE9IaHRR?oc=5",
-        "summary": "AcroMeta advances AI commercialisation through Microsoft Azure OpenAI agreement &nbsp;&nbsp; CXO Digitalpulse"
-      },
-      {
-        "headline": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context' - CNN",
-        "source": "CNN",
-        "timestamp": "2026-12-30T06:54:04.000Z",
+        "headline": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans - WSJ",
+        "source": "WSJ",
+        "timestamp": "2026-12-30T16:44:00.000Z",
         "impact": "LOW",
         "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV2J4eDhVMm0zZkFxMHJ2SXMwclN5MUktczJkYzlYQ2I1elRVWjlaR2FrZTVOXzVzam1wdUlpeEhoeEpYeHRXV3hxLVFUOUVONWVvcE93NDNDYzJ6cGNaU2cwZUcxZlhPclNJVHhUdHFlLTdtbHFIUXhCQWFUVVdPME9hODZZY3Y2UVpRVkQ3aU9qNjJqZUNXS2xXUGt4bFFNNm1kT05LS1h5YmREd0UxRlRBelhOVWcx?oc=5",
-        "summary": "Meta AI chief apologizes for using a slur to describe humans, says comments 'taken out of context' &nbsp;&nbsp; CNN"
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRGxvOXIxb2Rla1RLZDlwcHd6b2Y2eUtTSUZiN0pqanVQUU1tb3VaTDlwZXBfTnRUYTVmQ1RZTzhrcFFZRUhVTDFFOUFQQ3BuakFWSkZVSENLMVp1VlRDbXFVR3NJcW1pczlETGlUYlpkeDhpdkFmLTNNRkgwN3dDb2JFdmxaZTNCUU42MkFWN3FNZS0xcExzVg?oc=5",
+        "summary": "Meta’s AI Chief Under Fire for Remarks Disparaging Humans &nbsp;&nbsp; WSJ"
       },
       {
-        "headline": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports - Reuters",
-        "source": "Reuters",
-        "timestamp": "2026-12-30T03:48:26.000Z",
+        "headline": "OpenAI’s chip guru considers going ‘full vertical’ - Semafor",
+        "source": "Semafor",
+        "timestamp": "2026-12-30T16:25:00.000Z",
         "impact": "LOW",
-        "whyItMatters": "OpenAI item may affect compliance timing, governance, or customer requirements.",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYWE4UTVHdE9tWDYyRm8xOG5QTk9oOXFIYnZzXzY0a3VEbVRZUkZqWFFENmthTzRuWVdEUUQ0cEgzcTVaSzgtTVZnQmZjUmstd2JUajNoaHgweFhoNzZ3RWlLc2FCQXBINzhVV3I2d3lDdHlCRWxCampvNElTWi03dG05OUJ6ZVo4aHVPS1IxQlVZcmR1aldmZHVqaFpfcGRpakVnN2tVSjRzeGIxdjJGYXNrczhKWGZXN3RmUXFEM2o?oc=5",
-        "summary": "Oracle borrowing up to $16 billion to buy OpenAI's Jalapeño chips, the Information reports &nbsp;&nbsp; Reuters"
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZTAwOTlndHNXODN5aUc2OUM0bnJVWE01X09BdC15TVp0NzZFMDViZWtzbGZLWE5sWmJoZlhkX2pyaFpvTXdVWGpURzF2aW1xbmhBSTlNWmNwQ2hjRDlvVmZMekpQZ1dCSEhqTjJwVEhvTmJfYVlRMFFOSlNaV2F2aS1Hakg0STRhYWphWUFNXzY1eG5s?oc=5",
+        "summary": "OpenAI’s chip guru considers going ‘full vertical’ &nbsp;&nbsp; Semafor"
       },
       {
-        "headline": "Claude Desktop privacy backlash tests Anthropic’s safety pitch - CNBC",
-        "source": "CNBC",
-        "timestamp": "2026-12-30T03:26:00.000Z",
+        "headline": "Microsoft Options Price a 35% Swing as Delayed AI Capacity Clouds Azure Outlook - BigGo Finance",
+        "source": "BigGo Finance",
+        "timestamp": "2026-12-30T15:43:36.000Z",
         "impact": "HIGH",
-        "whyItMatters": "Anthropic item may change capability tradeoffs, evaluation priorities, or near-term tooling choices.",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
-        "summary": "Claude Desktop privacy backlash tests Anthropic’s safety pitch &nbsp;&nbsp; CNBC What Is Umber Finch? Anthropic Shuts Down Claude Desktop Tracking Tool &nbsp;&nbsp; Forbes Claude users are canceling in fury over Anthropic's hidden tracking tool &nbsp;&nbsp; Axios"
-      },
-      {
-        "headline": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It - Inc.com",
-        "source": "Inc.com",
-        "timestamp": "2026-12-30T01:29:32.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObE9EX25zQ21YVFNmVHExUU9zVFBaNmk1NWZXamlnWGVFeU9fdUl1cVBqb2VjZVZhSGtxYXlYNXV5NmhfY3lDUk9BR3Bud2JVZWYtYUFEMEE4M1UxVVR3UzFrMDNNTWNtQWpZWHlNRFJxUnpScFJmNDE4N2lJUjJ4YVBjSHUwQV9sMjNrQ3JQQ2dGZTByWkIxWHdmc2tzRWRxSW9BOF92VDZiYkJiX0I5akhJdkcwbE9rMG51VkVBRFM5UQ?oc=5",
-        "summary": "Meta’s AI Chief Just Apologized for Calling You Stupid. That’s Not Even the Worst of It &nbsp;&nbsp; Inc.com"
+        "whyItMatters": "Microsoft Azure AI item may shift vendor pricing, buyer expectations, or stack selection.",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1vYjNHbXYzZ19ia2VBcDNoVGExRFg0TkozNG1DWW9Eejh3Y0cxUVprbjBfbFR6MmFsaVNoM1pOcklYODJfTWJNMmVFbmxTTm5Gb1dlRkt5cnZnRThsWnZHVndITG9ES3ZhVFQ0cEp0NkppX1RsR1E?oc=5",
+        "summary": "Microsoft Options Price a 35% Swing as Delayed AI Capacity Clouds Azure Outlook &nbsp;&nbsp; BigGo Finance"
       }
     ],
     "whyItMatters": [
@@ -178,27 +178,27 @@
       },
       {
         "topic": "OpenAI",
+        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
+        "urgency": "LOW",
+        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+      },
+      {
+        "topic": "Google DeepMind",
         "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
         "urgency": "WATCH",
         "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
-        "topic": "Google DeepMind",
-        "assessment": "2 high-signal items in the latest cycle. Keep this provider on active watch.",
-        "urgency": "HIGH",
+        "topic": "Microsoft Azure AI",
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
         "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       },
       {
-        "topic": "Microsoft Azure AI",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
-      },
-      {
         "topic": "Meta AI",
-        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
-        "urgency": "LOW",
-        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
+        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
+        "urgency": "WATCH",
+        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
       }
     ],
     "watchlist": [
