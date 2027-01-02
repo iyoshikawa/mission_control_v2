@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generatedAt": "2027-01-02T01:51:43.890Z",
+    "generatedAt": "2027-01-02T08:54:13.158Z",
     "refreshCadence": "hourly",
     "sources": [
       "Anthropic",
@@ -12,12 +12,32 @@
   },
   "newsFeed": [
     {
-      "headline": "Anthropic's data scandal grows as more tracking tools surface - Axios",
-      "source": "Axios",
-      "timestamp": "2027-01-01T11:36:20.000Z",
+      "headline": "AI Companies Face Backlash Over Mishandling of User Data - WSJ",
+      "source": "WSJ",
+      "timestamp": "2027-01-02T04:22:00.000Z",
       "impact": "LOW",
       "category": "ecosystem",
-      "summary": "Anthropic's data scandal grows as more tracking tools surface &nbsp;&nbsp; Axios Anthropic says it ‘unintentionally’ sent chat and location data to a third party &nbsp;&nbsp; The Verge Anthropic Apologizes for Sharing Claude Chat and Location Data &nbsp;&nbsp; Bloomberg.com",
+      "summary": "AI Companies Face Backlash Over Mishandling of User Data &nbsp;&nbsp; WSJ",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5"
+    },
+    {
+      "headline": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The \"Safe\" Giant Might Crack First - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "timestamp": "2027-01-01T13:45:00.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The \"Safe\" Giant Might Crack First &nbsp;&nbsp; 24/7 Wall St.",
+      "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmZUdU8tdmZjM2l5eTVaYUNLeHhSU296aFhYVE9yNlNMcmo5alBwWm5sNDk0b3BuRjF1WXpoQzlmem9lS3JFM0tpTTdhbmwwSlFjbHZMOUs4TVBqY1FKeTNXMnF5bjZtTFBLNDRidXk3UEZhSHRHcmg0YkJsczdleVlrZzVYYUFZX2ZZS3F5NlNHY0RFN3dBYnY4NUxseDdkRXdrNzFSelVkQm5fSklBN3pHSDF4bFE3U1VZbEN6M0txNEJzT19Sby1fNVEtb3E3UkZ4aS1R?oc=5"
+    },
+    {
+      "headline": "Anthropic's data scandal grows as more tracking tools surface - Axios",
+      "source": "Axios",
+      "timestamp": "2027-01-01T11:36:06.000Z",
+      "impact": "LOW",
+      "category": "ecosystem",
+      "summary": "Anthropic's data scandal grows as more tracking tools surface &nbsp;&nbsp; Axios Anthropic says it ‘unintentionally’ sent chat and location data to a third party &nbsp;&nbsp; The Verge AI Companies Face Backlash Over Mishandling of User Data &nbsp;&nbsp; WSJ",
       "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
       "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5"
     },
@@ -30,6 +50,16 @@
       "summary": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 &nbsp;&nbsp; CNBC",
       "whyItMatters": "Anthropic item may affect compliance timing, governance, or customer requirements.",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5"
+    },
+    {
+      "headline": "OpenAI posts 55 AI-written maths papers, one on a Hawking bet - The Next Web",
+      "source": "The Next Web",
+      "timestamp": "2027-01-01T10:47:47.000Z",
+      "impact": "WATCH",
+      "category": "ecosystem",
+      "summary": "OpenAI posts 55 AI-written maths papers, one on a Hawking bet &nbsp;&nbsp; The Next Web",
+      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHVWR2JoRnNPblJReDBKdTdoZE9OWDJBM2xaVXhpRDZzdFFiX3lpQllWTnBzUGdlcUZtazlDdnE1QlBVTEVkTWJsb21FTDlxWTFKTXJZd2tzWnhhSmNUWnR2X1FsZlpDVXVjT2doNkFZYjREZmFMeUVDZkNHZE9BRUpMel9HSzQxWEhad3VUUUdTeHN6WnhCSVhoUQ?oc=5"
     },
     {
       "headline": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance",
@@ -62,16 +92,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHUzbnFXNDJub0lhdE4tNmVka21QWUhweW5vYWxySUU2RWxzNWk2T3pJZU4tajJLeFE3d0VKekZBMFhWLWNuU18zS3Y0T3B3bEQwVTNyNnZORW5OZDdRN2o1V0UxZ2k1a1c4U3BvM0N0RmFTLXNjSjJqX0JGNkUxaUhoNGxWbkZrcjQtZkMwVmp4Nkk1ZGhyanJNaDllZTVpVGFtR0thYUpkQVN0OG5XaGRvc2x5ZEhp?oc=5"
     },
     {
-      "headline": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. - The New York Times",
-      "source": "The New York Times",
-      "timestamp": "2026-12-31T10:01:21.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. &nbsp;&nbsp; The New York Times",
-      "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5"
-    },
-    {
       "headline": "Microsoft Maia 200 Runs Copilot as Nvidia Rubin Racks Reach Azure: AI Inference Chip Competition Grows - Windows Forum",
       "source": "Windows Forum",
       "timestamp": "2026-12-31T01:12:35.000Z",
@@ -90,38 +110,36 @@
       "summary": "Meta AI chief apologizes for disparaging humans &nbsp;&nbsp; CNN",
       "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1kwNkhoX1U3MjJwRWNubzV3NEVzN05BZnNoRi1VY2JnLUM2TXRzUkJqQnFpQUxmVVpSTUJuZ1FkeHlIVUYtOUtaa0h0RkMxWUg0SXhCYWlVQ1dmY3ZDNl82aFNCd3pPSFIzMXQ2cWppWmgxMnNsb0FfNU5WVFlOa05UaWlUeGNCWmlNQkxSLUxXU0FqZG1GM1JsYUVMeEI5Y2U5emtaMGI4b013MnlUSHRjMmVlcnlfYkFXNUZR?oc=5"
-    },
-    {
-      "headline": "How Elon Musk Copied Anthropic’s A.I. and Got Caught - The New York Times",
-      "source": "The New York Times",
-      "timestamp": "2026-12-30T15:27:25.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "How Elon Musk Copied Anthropic’s A.I. and Got Caught &nbsp;&nbsp; The New York Times",
-      "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5"
-    },
-    {
-      "headline": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces - Fox Business",
-      "source": "Fox Business",
-      "timestamp": "2026-12-30T01:17:32.000Z",
-      "impact": "LOW",
-      "category": "ecosystem",
-      "summary": "Meta AI chief apologizes for 'dumb and wrong' language after leaked audio surfaces &nbsp;&nbsp; Fox Business Meta AI chief apologizes after using a slur to describe ‘stupid’ humans &nbsp;&nbsp; CNN Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers &nbsp;&nbsp; The New York Times",
-      "whyItMatters": "Meta AI item is worth monitoring for competitive or ecosystem drift.",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPb3VTRmw0LWZ5YUZGRkNKbzNiVUhhblU1Z2FZMnNfX1FuMWpkeXgzb3hOYklrellKemxQNWxrZnVFNEJaZmFJcGFnVk5wZGJUYVNvVjVOb2ZWZFdoRVVnZUpVMkpoS3FMTWlNa3BUUlhOYzdnTENSNFJzSnVIZVhaYVJqRmNiS3ZOLVhMWkNiLVhtSHctd0xxLVI4XzBmX1poNlRIMk5mdXZKVm9tZ3BkMtIBtgFBVV95cUxPbGNqdjcwVWxCTHFWN243WWNUWG5hRFBYUUYybHMxZVNuaDdWUlZHWFI5eTRtOUFsXzVYZ01PVkxRTWZkcVJRY3NvYkRRenNhdmUtdVBHbmhldmR4SVcxMURhTV9SUzhsd0lDV0VnalpmTllwYnVXbW4tUWMzbEk4bVMzcnhuUWFhclZvQzNmMW9mdFZxeFFMd2NwNGNZY0Jha0dpcUlHNVVtUzZob2hOT3dUOTBkUQ?oc=5"
     }
   ],
   "aiNews": {
     "topStories": [
       {
+        "headline": "AI Companies Face Backlash Over Mishandling of User Data - WSJ",
+        "source": "WSJ",
+        "timestamp": "2027-01-02T04:22:00.000Z",
+        "impact": "LOW",
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNREprdlZMcHV4NU5tc0dYU0o3Mk5RWUx6RWlWdDZhRVpRSHpUMXoxTTYxRnJlUklhcmladlF5c0d2Z01OZ2RMOTlBdndkVHQxUUhSRDFOSUx2OXVOeG1KbzlPWUkxQ2NnaXY4YXdJcmhIQ3JFWHh4Q1NfR0F2NkNiVWx1b3F4RV8zdTZEaFFkam5hTnJPSWg3RA?oc=5",
+        "summary": "AI Companies Face Backlash Over Mishandling of User Data &nbsp;&nbsp; WSJ"
+      },
+      {
+        "headline": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The \"Safe\" Giant Might Crack First - 24/7 Wall St.",
+        "source": "24/7 Wall St.",
+        "timestamp": "2027-01-01T13:45:00.000Z",
+        "impact": "LOW",
+        "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdmZUdU8tdmZjM2l5eTVaYUNLeHhSU296aFhYVE9yNlNMcmo5alBwWm5sNDk0b3BuRjF1WXpoQzlmem9lS3JFM0tpTTdhbmwwSlFjbHZMOUs4TVBqY1FKeTNXMnF5bjZtTFBLNDRidXk3UEZhSHRHcmg0YkJsczdleVlrZzVYYUFZX2ZZS3F5NlNHY0RFN3dBYnY4NUxseDdkRXdrNzFSelVkQm5fSklBN3pHSDF4bFE3U1VZbEN6M0txNEJzT19Sby1fNVEtb3E3UkZ4aS1R?oc=5",
+        "summary": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover—The \"Safe\" Giant Might Crack First &nbsp;&nbsp; 24/7 Wall St."
+      },
+      {
         "headline": "Anthropic's data scandal grows as more tracking tools surface - Axios",
         "source": "Axios",
-        "timestamp": "2027-01-01T11:36:20.000Z",
+        "timestamp": "2027-01-01T11:36:06.000Z",
         "impact": "LOW",
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
         "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9aX0ZsV1JCTXBDb3pjT3E0Z3JXLVJIRUg0RGpmZGl4N1VKZEhyOGtrS3BHektpS19BSzA1czhGNllWRll6ZWQ2X24tTjdCZDRRektUOEJXSHBobVNIQ2JvSVdORFlTcHppTnhCbk5qOGJCQUF6OW1KelRfejk?oc=5",
-        "summary": "Anthropic's data scandal grows as more tracking tools surface &nbsp;&nbsp; Axios Anthropic says it ‘unintentionally’ sent chat and location data to a third party &nbsp;&nbsp; The Verge Anthropic Apologizes for Sharing Claude Chat and Location Data &nbsp;&nbsp; Bloomberg.com"
+        "summary": "Anthropic's data scandal grows as more tracking tools surface &nbsp;&nbsp; Axios Anthropic says it ‘unintentionally’ sent chat and location data to a third party &nbsp;&nbsp; The Verge AI Companies Face Backlash Over Mishandling of User Data &nbsp;&nbsp; WSJ"
       },
       {
         "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
@@ -133,6 +151,15 @@
         "summary": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 &nbsp;&nbsp; CNBC"
       },
       {
+        "headline": "OpenAI posts 55 AI-written maths papers, one on a Hawking bet - The Next Web",
+        "source": "The Next Web",
+        "timestamp": "2027-01-01T10:47:47.000Z",
+        "impact": "WATCH",
+        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZHVWR2JoRnNPblJReDBKdTdoZE9OWDJBM2xaVXhpRDZzdFFiX3lpQllWTnBzUGdlcUZtazlDdnE1QlBVTEVkTWJsb21FTDlxWTFKTXJZd2tzWnhhSmNUWnR2X1FsZlpDVXVjT2doNkFZYjREZmFMeUVDZkNHZE9BRUpMel9HSzQxWEhad3VUUUdTeHN6WnhCSVhoUQ?oc=5",
+        "summary": "OpenAI posts 55 AI-written maths papers, one on a Hawking bet &nbsp;&nbsp; The Next Web"
+      },
+      {
         "headline": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. - Yahoo Finance",
         "source": "Yahoo Finance",
         "timestamp": "2027-01-01T10:34:01.000Z",
@@ -140,33 +167,6 @@
         "whyItMatters": "Anthropic item is worth monitoring for competitive or ecosystem drift.",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVVHLTBGQzd0enphekswdzNINS1EdDh2UTZ2V0I0SFRVM0hCRHFhNG01bG1wc2dveUVSc1ZfYk9ZbW92TE1WLUFqal9XQ1lFeGZmd0dodk9QbEdEOW1WV2dRbFQ1M3c0by1GQlZOenJwTjkybTRYWWk4aEpNSWJ1YmpXWjc4SVVqRW9mLTZIS1phTlozSWtRYVI5TQ?oc=5",
         "summary": "OpenAI, Anthropic, and Meta Just Went All In on Voice AI. Here's What That Means for SoundHound AI in 2027. &nbsp;&nbsp; Yahoo Finance"
-      },
-      {
-        "headline": "DeepMind just built AI tools that reroute power grid bottlenecks - TechRadar",
-        "source": "TechRadar",
-        "timestamp": "2027-01-01T00:20:00.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Google DeepMind item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPZUpaMkcyZWFuM2hPWThWMmV6NnA3TE5EXzltWjVwZzQ3LUd1LXRQSUktR1dGZjduUjByVG56VFhITFBxTGM3WUZpUkxHTkp0NFcwTFlZV3hnc0xEZE05dk5ad2xCaVpyR2gxWWVmQVd2V2NRQ2owN0Vsem9BU1hXVGhfRjlyTEo0aUM5R0tfQUh0SUJlSDR3UlBFN251UGdGd3U5bFRyWHhHaDBxRDR5OEU1dURlTVpaYnF1a3F1VG1jOVZhU0dLTVlRRnQxQkNsVDdZc0F3?oc=5",
-        "summary": "DeepMind just built AI tools that reroute power grid bottlenecks &nbsp;&nbsp; TechRadar"
-      },
-      {
-        "headline": "AI Infrastructure Spending: Microsoft Cash Flow, Oracle Cash Burn and Azure Risks - Windows Forum",
-        "source": "Windows Forum",
-        "timestamp": "2026-12-31T22:13:59.000Z",
-        "impact": "LOW",
-        "whyItMatters": "Microsoft Azure AI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORHUzbnFXNDJub0lhdE4tNmVka21QWUhweW5vYWxySUU2RWxzNWk2T3pJZU4tajJLeFE3d0VKekZBMFhWLWNuU18zS3Y0T3B3bEQwVTNyNnZORW5OZDdRN2o1V0UxZ2k1a1c4U3BvM0N0RmFTLXNjSjJqX0JGNkUxaUhoNGxWbkZrcjQtZkMwVmp4Nkk1ZGhyanJNaDllZTVpVGFtR0thYUpkQVN0OG5XaGRvc2x5ZEhp?oc=5",
-        "summary": "AI Infrastructure Spending: Microsoft Cash Flow, Oracle Cash Burn and Azure Risks &nbsp;&nbsp; Windows Forum"
-      },
-      {
-        "headline": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. - The New York Times",
-        "source": "The New York Times",
-        "timestamp": "2026-12-31T10:01:21.000Z",
-        "impact": "LOW",
-        "whyItMatters": "OpenAI item is worth monitoring for competitive or ecosystem drift.",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5",
-        "summary": "Is A.I. Generating New Ideas? Even Skeptics Now Say It Might Be. &nbsp;&nbsp; The New York Times"
       }
     ],
     "whyItMatters": [
@@ -184,9 +184,9 @@
       },
       {
         "topic": "Google DeepMind",
-        "assessment": "1 high-signal item in the latest cycle. Keep this provider on active watch.",
-        "urgency": "WATCH",
-        "recommendedAction": "Review the linked items and decide whether any stack, pricing, or compliance follow-up is needed."
+        "assessment": "No top-tier signal in the latest cycle, but it remains part of the monitored competitive set.",
+        "urgency": "LOW",
+        "recommendedAction": "No immediate action. Keep monitoring on the hourly refresh cadence."
       },
       {
         "topic": "Microsoft Azure AI",
